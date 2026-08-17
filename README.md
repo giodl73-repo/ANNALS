@@ -40,6 +40,19 @@ explicit refusal boundaries.
 | Picking first cases | [`research/seed-corpus.md`](research/seed-corpus.md) |
 | Building clue dossiers | [`docs/mystery-dossier-method.md`](docs/mystery-dossier-method.md) |
 
+## Package validation
+
+RUINS keeps research judgment in its paper and role-review workflow, but package
+completeness is executable:
+
+```powershell
+.\scripts\validate-publication-package.ps1 -Path research\publications\panel-epistemology-of-ruins
+.\scripts\validate-publication-package.ps1 -Path fixtures\proof-depth\incomplete-publication
+```
+
+See [`docs\proof-depth.md`](docs\proof-depth.md) for the accepted and structured
+failure paths.
+
 ## Current Paper Chain
 
 | Track | Paper | Status |
