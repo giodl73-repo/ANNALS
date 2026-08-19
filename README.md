@@ -197,3 +197,13 @@ explicit rubric, then let repeated findings improve the process.
   design material.
 - No implementation work until the paper method survives at least five unlike
   case studies.
+
+## License
+
+RUINS uses separate licenses for software and content. Source code,
+executable scripts, tests, configuration, and ordinary software
+documentation are MIT-licensed (copyright Gio Della-Libera). Original
+non-software content is licensed CC BY-NC 4.0 (copyright Gio Della-Libera);
+commercial use of that content requires separate written permission.
+Third-party material remains under its own terms.
+See [LICENSE.md](./LICENSE.md) for the complete notice.
