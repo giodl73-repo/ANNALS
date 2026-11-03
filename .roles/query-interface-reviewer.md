@@ -22,6 +22,10 @@ for DUCHY.
 - Do fixtures cover both direct control and de jure parentage queries?
 - Are question surfaces documented before CLI or API behavior is treated as
   stable?
+- Do graph-health or answer summaries carry coverage, rank-skip, orphan,
+  conflict, and cycle metrics before using readiness language?
+- Is every reusable interface backed by a versioned contract rather than a
+  copied fixture format?
 
 ## Decision Labels
 

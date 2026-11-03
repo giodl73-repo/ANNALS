@@ -4,7 +4,8 @@ Work is organized into small waves and pulses.
 
 ## Active Wave
 
-- `2026-06-19-source-custody`
+- `2026-11-03-private-wasm` — private browser inspection; source-custody imports stay gated.
+- `2026-06-19-source-custody` — retained historical import/review record.
 
 ## Protocol
 

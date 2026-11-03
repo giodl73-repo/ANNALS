@@ -1,5 +1,21 @@
 # DUCHY
 
+## Private Rust/WASM timeline desk
+
+The browser inspector runs DUCHY's original Rust timeline core in WebAssembly.
+Ask about a seed title or area, compare intermediate transfers, inspect the
+existing reviewed title packet, and download full native answers and traces.
+Historical data stays in an exact, separately scoped packet; new source review,
+import and promotion remain native custody workflows. This private repository
+does not deploy a public Pages site.
+
+Build and artifact instructions: [timeline workbench](browser/timeline-workbench/BUILD.md).
+Data/access/license scope: [source custody](browser/timeline-workbench/SOURCE-SCOPE.md).
+Implementation evidence: [private WASM wave](context/waves/2026-11-03-private-wasm/WAVE.md).
+Original native code, accepted/staging data, source grants and PITFALL gates are
+retained. A valid graph is not complete history; inspect coverage and gap metrics.
+
+
 DUCHY is a historical-title timeline lab for game design. It tracks counties,
 duchies, kingdoms, and empires across years so strategy and world-building
 projects can ask CK-style questions about title rank, continuity, control, and

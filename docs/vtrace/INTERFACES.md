@@ -52,3 +52,11 @@ Lineage answers should eventually include:
 - Non-parentage relation facts must not silently alter title paths. They may
   explain rank skips, dependency, membership, subdivision, or transition context
   in the trace only when source-backed and typed.
+- Graph-health interfaces must publish edge fill, weighted span coverage,
+  rank-skip, orphan, conflict, and cycle metrics together. Zero conflicts or
+  zero cycle years are validity signals, not complete-hierarchy or production
+  readiness claims.
+- DUCHY fixtures, identifiers, reviewed facts, and lineage rules are not a
+  shared API. Downstream reuse requires a versioned timeline contract, a
+  downstream manifest, source-custody and migration rules, and consumer-owned
+  compatibility tests.

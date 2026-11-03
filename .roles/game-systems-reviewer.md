@@ -22,6 +22,10 @@ becoming a clone, renderer, or mechanics sink.
 - Can downstream games consume scenario packets without linking to DUCHY
   internals?
 - Is a proposed shared primitive backed by at least two consumer needs?
+- Does a game-facing summary avoid treating valid graph structure as complete
+  historical coverage?
+- Does any downstream reuse depend on a manifest and consumer-owned
+  compatibility tests instead of copied DUCHY fixture rows?
 
 ## Decision Labels
 

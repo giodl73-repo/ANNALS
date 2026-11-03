@@ -1,0 +1,39 @@
+{
+  "schema": "pitfall-boundaries.v1",
+  "repo": "DUCHY",
+  "updated": "2026-09-02",
+  "boundaries": [
+    {
+      "id": "DUCHY-PB-01",
+      "pitfalls": ["DUCHY-PF-04"],
+      "name": "valid-graph-is-not-complete-hierarchy",
+      "rule": "DUCHY may publish graph health only with coverage, rank-skip, orphan, conflict, and cycle metrics. Zero conflicts or zero cycle years do not authorize complete-history, production-ready, or solved-hierarchy claims.",
+      "required_reviewers": [
+        "Query Interface Reviewer",
+        "Territorial Lineage Reviewer",
+        "Game Systems Reviewer"
+      ],
+      "required_evidence": [
+        "data/staging/parentage-graph-report.md",
+        "docs/vtrace/INTERFACES.md",
+        "tests/check-pitfall-policy.ps1"
+      ]
+    },
+    {
+      "id": "DUCHY-PB-02",
+      "pitfalls": ["DUCHY-PF-05"],
+      "name": "fixtures-are-not-a-shared-api",
+      "rule": "DUCHY fixture formats, reviewed facts, identifiers, and lineage rules remain repo-owned until a versioned timeline contract, downstream manifest, migration rules, source-custody rules, and consumer-owned compatibility tests exist.",
+      "required_reviewers": [
+        "Game Systems Reviewer",
+        "Source Custody Reviewer",
+        "Query Interface Reviewer"
+      ],
+      "required_evidence": [
+        "README.md",
+        "docs/vtrace/INTERFACES.md",
+        "tests/check-pitfall-policy.ps1"
+      ]
+    }
+  ]
+}

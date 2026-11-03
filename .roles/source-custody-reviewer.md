@@ -22,6 +22,8 @@ uncertainty labeling.
 - Are conflicting sources represented as uncertainty or alternatives, not
   overwritten silently?
 - Is derived data separated from raw source custody?
+- Are DUCHY facts, identifiers, and fixture formats kept repo-owned until a
+  versioned contract defines rights, migration, and citation responsibilities?
 
 ## Decision Labels
 

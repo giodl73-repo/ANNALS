@@ -1,0 +1,2 @@
+# Keep frozen controls and delivered workbench source identical across checkouts.
+browser/timeline-workbench/** text eol=lf

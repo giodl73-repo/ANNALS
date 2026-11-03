@@ -30,3 +30,10 @@ custody, query traceability, and game-design usability.
 4. Game Systems Reviewer evaluates bounded design utility.
 
 Real historical capability is blocked until source, fixture, and VTRACE evidence agree.
+
+## PITFALL Gates
+
+| Gate | Required roles | Blocks |
+|---|---|---|
+| Graph-health publication | Query Interface Reviewer, Territorial Lineage Reviewer, Game Systems Reviewer | Complete-hierarchy or production-ready claims that omit coverage, rank-skip, orphan, conflict, and cycle metrics. |
+| Portfolio reuse or dependency handoff | Game Systems Reviewer, Source Custody Reviewer, Query Interface Reviewer | Copying DUCHY facts, identifiers, fixture formats, or lineage rules into another repo as a stable API without a versioned contract and consumer-owned tests. |
