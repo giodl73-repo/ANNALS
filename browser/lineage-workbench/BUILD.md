@@ -129,3 +129,8 @@ with downloaded --site and --base-url http://127.0.0.1:8787/LEXIS/.
 See SOURCE-SCOPE.md. Implementation is not qualification; expired artifacts need
 rebuild and requalification. Source/custody/graph/chronicle publication remains
 private and separate from developer demo delivery.
+
+
+The frozen original-cli-controls.json has a file-specific Git eol=lf attribute.
+Its strict byte hash must match even when Windows autocrlf is enabled; do not
+rewrite controls or relax the guard to accommodate outer JSON checkout endings.
