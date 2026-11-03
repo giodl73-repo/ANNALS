@@ -17,6 +17,22 @@ defines entity build order and slice sequence. The first `scribere` fixture is
 source-accepted for a bounded pointer-only slice; the other planned slices remain
 candidate or blocked.
 
+A private Rust/WASM development workbench now exposes the existing fixture,
+graph and trace review operations over own YAML input. It preserves original/
+current source bytes, exact stdout/stderr and preview/custody gates. Follow
+[`browser/lineage-workbench/BUILD.md`](browser/lineage-workbench/BUILD.md) to build
+and serve it on loopback. The
+[private preview workflow](https://github.com/giodl73-repo/LEXIS/actions/workflows/lineage-workbench.yml)
+checks core and browser behavior; its diagnostics are not a final qualified demo.
+Full source/notices/replay/authenticated delivery gates remain open. Repository,
+source, content and artifacts remain private; no public Pages is published.
+
+Current implementation status is summarized in
+[`docs/vtrace/CURRENT_STATE.md`](docs/vtrace/CURRENT_STATE.md). Treat older
+settled VTRACE foundation statements about no code, blocked fixtures, absent
+source decisions, graph output, or chronicle output as historical foundation
+custody, not current repo status.
+
 Concrete repeatable slice work packages are in
 [`LANGUAGE_SLICE_PACKAGES.md`](LANGUAGE_SLICE_PACKAGES.md).
 
@@ -167,6 +183,14 @@ should not copy candidate fixtures, source records, generated artifacts, or
 diagnostic vocabulary as stable APIs. Revisit direct reuse only after an
 accepted versioned contract, a real downstream manifest, and consumer-owned
 compatibility tests exist.
+
+## PITFALL doctrine
+
+LEXIS's reusable language-history failure memory is indexed at
+[`.pitfall/PITFALL.md`](.pitfall/PITFALL.md). It keeps dictionary-certainty
+overclaims, candidate-source promotion, script/lineage conflation, graph-reuse
+drift, and historical VTRACE/current-state mismatch visible before fixture,
+graph, chronicle, publisher, or portfolio-readiness claims expand.
 
 ## Non-goals
 

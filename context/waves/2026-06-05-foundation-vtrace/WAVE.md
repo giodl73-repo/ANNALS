@@ -81,6 +81,7 @@ small, reviewable, and evidence-backed.
 | 57 | Scenario inventory output | complete | Added planned scenario inventory command listing actors, slice packages, diagnostics, work-package counts, and fixture candidates; command evidence passed. |
 | 58 | Scenario review packet | complete | Added focused scenario review command listing purpose, specs, positive/negative paths, expected diagnostics, evidence, and fixture candidates; command evidence passed. |
 | 59 | Work-package inventory output | complete | Added VTRACE work-package inventory command listing outcomes, gates, and planned scenario references; command evidence passed. |
+| 60 | PITFALL doctrine integration | complete | Indexed LEXIS failure memory and recorded the current-state/VTRACE-history boundary for tracker scoring. |
 
 ## VTRACE stage ledger
 
@@ -127,6 +128,8 @@ small, reviewable, and evidence-backed.
 - VTRACE stage files exist with pending stages clearly marked.
 - Dependency posture records RLINE as intended graph runtime support, not a
   linguistics owner.
+- PITFALL doctrine records current language-history failure modes and keeps
+  implementation-state updates separate from historical VTRACE stage evidence.
 - `git diff --check` passes.
 
 ## Validation

@@ -11,6 +11,11 @@ LEXIS is ready for future implementation planning through work packages. It is
 not yet implementation-ready as a released repo because no code, fixtures,
 source-custody decisions, tests, graph output, or chronicle output exist.
 
+Historical-status note: this foundation decision is a point-in-time record.
+Current implementation evidence is maintained in `CURRENT_STATE.md`,
+`EVIDENCE.md`, `README.md`, `source-custody/README.md`, and validation output.
+Do not use this paragraph alone as current repo status.
+
 ## Ready
 
 - Mission, CONOPS, communications strategy, requirements, specification

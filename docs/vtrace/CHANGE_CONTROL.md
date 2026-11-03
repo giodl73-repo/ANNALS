@@ -36,3 +36,16 @@ Update this file before changing:
 
 CHANGE_CONTROL is settled for the foundation wave.
 
+
+
+## Active implementation follow-up: portable review boundary
+
+DCR-005 (prototype, not release acceptance): expose the existing fixture review
+workflow over supplied YAML text for the private Rust/WASM workbench. Parent:
+CURRENT_STATE bridge and existing fixture/graph/source/readiness diagnostics.
+Evidence and open gates live in
+`context/waves/2026-11-02-private-lineage-workbench/`. Existing CLI output,
+source-custody decisions, linguistic semantics and historical foundation custody
+are preserved. No new source acceptance, RLINE contract, public chronicle or
+publication-readiness claim follows. Full browser/source/private-delivery gates
+remain open before any release or portfolio adoption claim.

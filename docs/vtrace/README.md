@@ -31,6 +31,7 @@ and what evidence supports the current foundation-readiness claim.
 
 ## Current Claim
 
-LEXIS is VTRACE-ready as a docs-first foundation. It is not implementation-ready
-or release-ready: no code, fixtures, source-custody decisions, graph outputs, or
-chronicles exist yet.
+LEXIS is VTRACE-ready as a historical docs-first foundation and now has a
+bounded Rust implementation scaffold. Current implementation status is recorded
+in `CURRENT_STATE.md`; do not use this foundation package alone to claim code,
+fixture, source-custody, graph, chronicle, or release status.

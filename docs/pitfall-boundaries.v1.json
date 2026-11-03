@@ -1,0 +1,30 @@
+{
+  "schema": "pitfall-boundaries.v1",
+  "repo": "LEXIS",
+  "updated": "2026-09-02",
+  "boundaries": [
+    {
+      "id": "LEXIS-PB-01",
+      "pitfalls": ["LEXIS-PF-05"],
+      "name": "historical-vtrace-is-not-current-implementation-status",
+      "rule": "Settled foundation VTRACE docs remain point-in-time governance evidence. Current onboarding, portfolio scoring, and implementation summaries must use docs/vtrace/CURRENT_STATE.md, README.md, EVIDENCE.md, source custody records, reports, and validation output before claiming code, fixture, source, graph, chronicle, or readiness status.",
+      "required_reviewers": [
+        "Linguistic Evidence Steward",
+        "Source Custody Reviewer",
+        "Graph Semantics Reviewer",
+        "Chronicle and Assurance Reviewer"
+      ],
+      "required_evidence": [
+        "AGENTS.md",
+        "README.md",
+        "docs/vtrace/CURRENT_STATE.md",
+        "docs/vtrace/REVIEW.md",
+        "docs/vtrace/STAGE_EXECUTION.md",
+        "docs/vtrace/EVIDENCE.md",
+        "source-custody/README.md",
+        "reports/candidate-latin-english-100/README.md",
+        "tests/check-current-state-boundary.ps1"
+      ]
+    }
+  ]
+}

@@ -49,3 +49,11 @@ Repo: LEXIS foundation VTRACE adoption.
 STAGE_EXECUTION is settled for the foundation wave. It records that LEXIS has a
 complete docs-first VTRACE control package and that implementation execution
 remains blocked.
+
+## Current-State Boundary
+
+This stage board is historical foundation evidence. Later LEXIS work added a
+bounded Rust implementation scaffold, accepted pointer-only `scribere` source
+decisions, generated fixtures, graph preview/emission paths, chronicle preview,
+and command-backed evidence. Use `CURRENT_STATE.md` and `EVIDENCE.md` for
+current repo status before portfolio scoring or implementation handoff.

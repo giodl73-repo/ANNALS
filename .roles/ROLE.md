@@ -38,3 +38,9 @@ review support for repository work; it is not external peer review.
 A stage is settled only when no critical or major actionable finding remains.
 Minor findings may be fixed immediately or deferred to a named later VTRACE
 stage or work package.
+
+## PITFALL Gates
+
+| Gate | Required roles | Blocks |
+|---|---|---|
+| Current-state VTRACE bridge | Linguistic Evidence Steward, Source Custody Reviewer, Graph Semantics Reviewer, Chronicle and Assurance Reviewer | Using settled foundation VTRACE text as current repo status for code, fixtures, source custody, graph output, chronicle output, RLINE adoption, publication readiness, or portfolio scoring without checking `docs/vtrace/CURRENT_STATE.md`, `docs/vtrace/EVIDENCE.md`, source custody records, reports, and validation output. |
