@@ -17,3 +17,5 @@ Each workspace preserves its own entry points, license, and evidence. Verify the
 | [RUINS](../projects/ruins/) | [5d1cbcf3289b](https://github.com/giodl73-repo/RUINS/commit/5d1cbcf3289bb73519efd77ff0c5da49c09c9f6e) |
 
 Each workspace preserves its own entry points, license, and evidence. Verify the project's original build, deployment, and downstream consumers before retiring the original repository.
+
+RUINS validation accepted the complete publication packet and rejected the incomplete fixture.

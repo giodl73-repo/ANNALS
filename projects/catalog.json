@@ -25,6 +25,13 @@
       "source": "https://github.com/giodl73-repo/ANNALS/tree/main/projects/lexis",
       "workbench": null,
       "build": "https://github.com/giodl73-repo/ANNALS/blob/main/projects/lexis/browser/lineage-workbench/BUILD.md"
+    },
+    {
+      "id": "RUINS",
+      "label": "Fragmentary evidence and responsible reconstruction",
+      "path": "projects/ruins",
+      "source": "https://github.com/giodl73-repo/ANNALS/tree/main/projects/ruins",
+      "workbench": null
     }
   ]
 }
