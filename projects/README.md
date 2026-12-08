@@ -8,4 +8,12 @@
 
 Each workspace preserves its own entry points, license, and evidence. Verify the project's original build, deployment, and downstream consumers before retiring the original repository.
 
-[Open the portfolio workbenches](https://giodl73-repo.github.io/NETWORK/?portfolio=annals) · [Project catalog data](catalog.json)
+[Open the portfolio workbenches](https://giodl73-repo.github.io/NETWORK/?portfolio=annals) Â· [Project catalog data](catalog.json)
+
+## Additional project imports
+
+| Imported project | Pinned source |
+| --- | --- |
+| [RUINS](../projects/ruins/) | [5d1cbcf3289b](https://github.com/giodl73-repo/RUINS/commit/5d1cbcf3289bb73519efd77ff0c5da49c09c9f6e) |
+
+Each workspace preserves its own entry points, license, and evidence. Verify the project's original build, deployment, and downstream consumers before retiring the original repository.
