@@ -1,0 +1,5176 @@
+# Reviewed packet for remaining 500-candidate title import.
+
+fact_id: fact-q173082-name
+subject_id: title-q173082
+claim_kind: name
+value: Dacia
+source_ids: src-wikidata-q173082
+confidence: single_source
+---
+fact_id: fact-q173082-rank
+subject_id: title-q173082
+claim_kind: rank
+value: Kingdom
+source_ids: src-wikidata-q173082
+confidence: single_source
+---
+fact_id: fact-q173082-exists
+subject_id: title-q173082
+claim_kind: title_exists
+span: -60..106
+value: exists
+source_ids: src-wikidata-q173082
+confidence: single_source
+---
+
+fact_id: fact-q62651-name
+subject_id: title-q62651
+claim_kind: name
+value: Denmark-Norway
+source_ids: src-wikidata-q62651
+confidence: single_source
+---
+fact_id: fact-q62651-rank
+subject_id: title-q62651
+claim_kind: rank
+value: Empire
+source_ids: src-wikidata-q62651
+confidence: single_source
+---
+fact_id: fact-q62651-exists
+subject_id: title-q62651
+claim_kind: title_exists
+span: 1536..1814
+value: exists
+source_ids: src-wikidata-q62651
+confidence: single_source
+---
+
+fact_id: fact-q95950649-name
+subject_id: title-q95950649
+claim_kind: name
+value: Duchy of Alsace
+source_ids: src-wikidata-q95950649
+confidence: single_source
+---
+fact_id: fact-q95950649-rank
+subject_id: title-q95950649
+claim_kind: rank
+value: Duchy
+source_ids: src-wikidata-q95950649
+confidence: single_source
+---
+fact_id: fact-q95950649-exists
+subject_id: title-q95950649
+claim_kind: title_exists
+span: 700..800
+value: exists
+source_ids: src-wikidata-q95950649
+confidence: single_source
+---
+
+fact_id: fact-q686312-name
+subject_id: title-q686312
+claim_kind: name
+value: Duchy of Amalfi
+source_ids: src-wikidata-q686312
+confidence: single_source
+---
+fact_id: fact-q686312-rank
+subject_id: title-q686312
+claim_kind: rank
+value: Duchy
+source_ids: src-wikidata-q686312
+confidence: single_source
+---
+fact_id: fact-q686312-exists
+subject_id: title-q686312
+claim_kind: title_exists
+span: 839..1137
+value: exists
+source_ids: src-wikidata-q686312
+confidence: single_source
+---
+
+fact_id: fact-q7703611-name
+subject_id: title-q7703611
+claim_kind: name
+value: Duchy of Aquitaine
+source_ids: src-wikidata-q7703611
+confidence: single_source
+---
+fact_id: fact-q7703611-rank
+subject_id: title-q7703611
+claim_kind: rank
+value: Duchy
+source_ids: src-wikidata-q7703611
+confidence: single_source
+---
+fact_id: fact-q7703611-exists
+subject_id: title-q7703611
+claim_kind: title_exists
+span: 841..1449
+value: exists
+source_ids: src-wikidata-q7703611
+confidence: single_source
+---
+
+fact_id: fact-q334714-name
+subject_id: title-q334714
+claim_kind: name
+value: Duchy of Athens
+source_ids: src-wikidata-q334714
+confidence: single_source
+---
+fact_id: fact-q334714-rank
+subject_id: title-q334714
+claim_kind: rank
+value: Duchy
+source_ids: src-wikidata-q334714
+confidence: single_source
+---
+fact_id: fact-q334714-exists
+subject_id: title-q334714
+claim_kind: title_exists
+span: 1205..1458
+value: exists
+source_ids: src-wikidata-q334714
+confidence: single_source
+---
+
+fact_id: fact-q3624335-name
+subject_id: title-q3624335
+claim_kind: name
+value: Duchy of Austria
+source_ids: src-wikidata-q3624335
+confidence: single_source
+---
+fact_id: fact-q3624335-rank
+subject_id: title-q3624335
+claim_kind: rank
+value: Duchy
+source_ids: src-wikidata-q3624335
+confidence: single_source
+---
+fact_id: fact-q3624335-exists
+subject_id: title-q3624335
+claim_kind: title_exists
+span: 1156..1453
+value: exists
+source_ids: src-wikidata-q3624335
+confidence: single_source
+---
+
+fact_id: fact-q47261-name
+subject_id: title-q47261
+claim_kind: name
+value: Duchy of Bavaria
+source_ids: src-wikidata-q47261
+confidence: single_source
+---
+fact_id: fact-q47261-rank
+subject_id: title-q47261
+claim_kind: rank
+value: Duchy
+source_ids: src-wikidata-q47261
+confidence: single_source
+---
+fact_id: fact-q47261-exists
+subject_id: title-q47261
+claim_kind: title_exists
+span: 907..1805
+value: exists
+source_ids: src-wikidata-q47261
+confidence: single_source
+---
+
+fact_id: fact-q2183293-name
+subject_id: title-q2183293
+claim_kind: name
+value: Duchy of Belz
+source_ids: src-wikidata-q2183293
+confidence: single_source
+---
+fact_id: fact-q2183293-rank
+subject_id: title-q2183293
+claim_kind: rank
+value: Duchy
+source_ids: src-wikidata-q2183293
+confidence: single_source
+---
+fact_id: fact-q2183293-exists
+subject_id: title-q2183293
+claim_kind: title_exists
+span: 1170..1462
+value: exists
+source_ids: src-wikidata-q2183293
+confidence: single_source
+---
+
+fact_id: fact-q151095-name
+subject_id: title-q151095
+claim_kind: name
+value: Duchy of Berg
+source_ids: src-wikidata-q151095
+confidence: single_source
+---
+fact_id: fact-q151095-rank
+subject_id: title-q151095
+claim_kind: rank
+value: Duchy
+source_ids: src-wikidata-q151095
+confidence: single_source
+---
+fact_id: fact-q151095-exists
+subject_id: title-q151095
+claim_kind: title_exists
+span: 1380..1806
+value: exists
+source_ids: src-wikidata-q151095
+confidence: single_source
+---
+
+fact_id: fact-q2162698-name
+subject_id: title-q2162698
+claim_kind: name
+value: Duchy of Bohemia
+source_ids: src-wikidata-q2162698
+confidence: single_source
+---
+fact_id: fact-q2162698-rank
+subject_id: title-q2162698
+claim_kind: rank
+value: Duchy
+source_ids: src-wikidata-q2162698
+confidence: single_source
+---
+fact_id: fact-q2162698-exists
+subject_id: title-q2162698
+claim_kind: title_exists
+span: 870..1198
+value: exists
+source_ids: src-wikidata-q2162698
+confidence: single_source
+---
+
+fact_id: fact-q159856-name
+subject_id: title-q159856
+claim_kind: name
+value: Duchy of Brabant
+source_ids: src-wikidata-q159856
+confidence: single_source
+---
+fact_id: fact-q159856-rank
+subject_id: title-q159856
+claim_kind: rank
+value: Duchy
+source_ids: src-wikidata-q159856
+confidence: single_source
+---
+fact_id: fact-q159856-exists
+subject_id: title-q159856
+claim_kind: title_exists
+span: 1183..1795
+value: exists
+source_ids: src-wikidata-q159856
+confidence: single_source
+---
+
+fact_id: fact-q694594-name
+subject_id: title-q694594
+claim_kind: name
+value: Duchy of Bremen and Verden
+source_ids: src-wikidata-q694594
+confidence: single_source
+---
+fact_id: fact-q694594-rank
+subject_id: title-q694594
+claim_kind: rank
+value: Duchy
+source_ids: src-wikidata-q694594
+confidence: single_source
+---
+fact_id: fact-q694594-exists
+subject_id: title-q694594
+claim_kind: title_exists
+span: 1648..1823
+value: exists
+source_ids: src-wikidata-q694594
+confidence: single_source
+---
+
+fact_id: fact-q71747-name
+subject_id: title-q71747
+claim_kind: name
+value: Duchy of Brittany
+source_ids: src-wikidata-q71747
+confidence: single_source
+---
+fact_id: fact-q71747-rank
+subject_id: title-q71747
+claim_kind: rank
+value: Duchy
+source_ids: src-wikidata-q71747
+confidence: single_source
+---
+fact_id: fact-q71747-exists
+subject_id: title-q71747
+claim_kind: title_exists
+span: 939..1547
+value: exists
+source_ids: src-wikidata-q71747
+confidence: single_source
+---
+
+fact_id: fact-q4712-name
+subject_id: title-q4712
+claim_kind: name
+value: Duchy of Burgundy
+source_ids: src-wikidata-q4712
+confidence: single_source
+---
+fact_id: fact-q4712-rank
+subject_id: title-q4712
+claim_kind: rank
+value: Duchy
+source_ids: src-wikidata-q4712
+confidence: single_source
+---
+fact_id: fact-q4712-exists
+subject_id: title-q4712
+claim_kind: title_exists
+span: 880..1477
+value: exists
+source_ids: src-wikidata-q4712
+confidence: single_source
+---
+
+fact_id: fact-q682001-name
+subject_id: title-q682001
+claim_kind: name
+value: Duchy of Bytom
+source_ids: src-wikidata-q682001
+confidence: single_source
+---
+fact_id: fact-q682001-rank
+subject_id: title-q682001
+claim_kind: rank
+value: Duchy
+source_ids: src-wikidata-q682001
+confidence: single_source
+---
+fact_id: fact-q682001-exists
+subject_id: title-q682001
+claim_kind: title_exists
+span: 1281..1498
+value: exists
+source_ids: src-wikidata-q682001
+confidence: single_source
+---
+
+fact_id: fact-q2360973-name
+subject_id: title-q2360973
+claim_kind: name
+value: Duchy of Carniola
+source_ids: src-wikidata-q2360973
+confidence: single_source
+---
+fact_id: fact-q2360973-rank
+subject_id: title-q2360973
+claim_kind: rank
+value: Duchy
+source_ids: src-wikidata-q2360973
+confidence: single_source
+---
+fact_id: fact-q2360973-exists
+subject_id: title-q2360973
+claim_kind: title_exists
+span: 1364..1918
+value: exists
+source_ids: src-wikidata-q2360973
+confidence: single_source
+---
+
+fact_id: fact-q641138-name
+subject_id: title-q641138
+claim_kind: name
+value: Duchy of Cleves
+source_ids: src-wikidata-q641138
+confidence: single_source
+---
+fact_id: fact-q641138-rank
+subject_id: title-q641138
+claim_kind: rank
+value: Duchy
+source_ids: src-wikidata-q641138
+confidence: single_source
+---
+fact_id: fact-q641138-exists
+subject_id: title-q641138
+claim_kind: title_exists
+span: 1092..1795
+value: exists
+source_ids: src-wikidata-q641138
+confidence: single_source
+---
+
+fact_id: fact-q1991540-name
+subject_id: title-q1991540
+claim_kind: name
+value: Duchy of Courland and Semigallia
+source_ids: src-wikidata-q1991540
+confidence: single_source
+---
+fact_id: fact-q1991540-rank
+subject_id: title-q1991540
+claim_kind: rank
+value: Duchy
+source_ids: src-wikidata-q1991540
+confidence: single_source
+---
+fact_id: fact-q1991540-exists
+subject_id: title-q1991540
+claim_kind: title_exists
+span: 1918..1918
+value: exists
+source_ids: src-wikidata-q1991540
+confidence: single_source
+---
+
+fact_id: fact-q156038-name
+subject_id: title-q156038
+claim_kind: name
+value: Duchy of Courland and Semigallia
+source_ids: src-wikidata-q156038
+confidence: single_source
+---
+fact_id: fact-q156038-rank
+subject_id: title-q156038
+claim_kind: rank
+value: Duchy
+source_ids: src-wikidata-q156038
+confidence: single_source
+---
+fact_id: fact-q156038-exists
+subject_id: title-q156038
+claim_kind: title_exists
+span: 1561..1795
+value: exists
+source_ids: src-wikidata-q156038
+confidence: single_source
+---
+
+fact_id: fact-q16835712-name
+subject_id: title-q16835712
+claim_kind: name
+value: Duchy of Estonia
+source_ids: src-wikidata-q16835712
+confidence: single_source
+---
+fact_id: fact-q16835712-rank
+subject_id: title-q16835712
+claim_kind: rank
+value: Duchy
+source_ids: src-wikidata-q16835712
+confidence: single_source
+---
+fact_id: fact-q16835712-exists
+subject_id: title-q16835712
+claim_kind: title_exists
+span: 1561..1721
+value: exists
+source_ids: src-wikidata-q16835712
+confidence: single_source
+---
+
+fact_id: fact-q693570-name
+subject_id: title-q693570
+claim_kind: name
+value: Duchy of Ferrara
+source_ids: src-wikidata-q693570
+confidence: single_source
+---
+fact_id: fact-q693570-rank
+subject_id: title-q693570
+claim_kind: rank
+value: Duchy
+source_ids: src-wikidata-q693570
+confidence: single_source
+---
+fact_id: fact-q693570-exists
+subject_id: title-q693570
+claim_kind: title_exists
+span: 1264..1597
+value: exists
+source_ids: src-wikidata-q693570
+confidence: single_source
+---
+
+fact_id: fact-q2252973-name
+subject_id: title-q2252973
+claim_kind: name
+value: Duchy of Florence
+source_ids: src-wikidata-q2252973
+confidence: single_source
+---
+fact_id: fact-q2252973-rank
+subject_id: title-q2252973
+claim_kind: rank
+value: Duchy
+source_ids: src-wikidata-q2252973
+confidence: single_source
+---
+fact_id: fact-q2252973-exists
+subject_id: title-q2252973
+claim_kind: title_exists
+span: 1532..1569
+value: exists
+source_ids: src-wikidata-q2252973
+confidence: single_source
+---
+
+fact_id: fact-q152420-name
+subject_id: title-q152420
+claim_kind: name
+value: Duchy of Guelders
+source_ids: src-wikidata-q152420
+confidence: single_source
+---
+fact_id: fact-q152420-rank
+subject_id: title-q152420
+claim_kind: rank
+value: County
+source_ids: src-wikidata-q152420
+confidence: single_source
+---
+fact_id: fact-q152420-exists
+subject_id: title-q152420
+claim_kind: title_exists
+span: 1096..1795
+value: exists
+source_ids: src-wikidata-q152420
+confidence: single_source
+---
+
+fact_id: fact-q836937-name
+subject_id: title-q836937
+claim_kind: name
+value: Duchy of Julich
+source_ids: src-wikidata-q836937
+confidence: single_source
+---
+fact_id: fact-q836937-rank
+subject_id: title-q836937
+claim_kind: rank
+value: Duchy
+source_ids: src-wikidata-q836937
+confidence: single_source
+---
+fact_id: fact-q836937-exists
+subject_id: title-q836937
+claim_kind: title_exists
+span: 1003..1794
+value: exists
+source_ids: src-wikidata-q836937
+confidence: single_source
+---
+
+fact_id: fact-q1352878-name
+subject_id: title-q1352878
+claim_kind: name
+value: Duchy of Livonia
+source_ids: src-wikidata-q1352878
+confidence: single_source
+---
+fact_id: fact-q1352878-rank
+subject_id: title-q1352878
+claim_kind: rank
+value: Duchy
+source_ids: src-wikidata-q1352878
+confidence: single_source
+---
+fact_id: fact-q1352878-exists
+subject_id: title-q1352878
+claim_kind: title_exists
+span: 1561..1621
+value: exists
+source_ids: src-wikidata-q1352878
+confidence: single_source
+---
+
+fact_id: fact-q155019-name
+subject_id: title-q155019
+claim_kind: name
+value: Duchy of Lorraine
+source_ids: src-wikidata-q155019
+confidence: single_source
+---
+fact_id: fact-q155019-rank
+subject_id: title-q155019
+claim_kind: rank
+value: Duchy
+source_ids: src-wikidata-q155019
+confidence: single_source
+---
+fact_id: fact-q155019-exists
+subject_id: title-q155019
+claim_kind: title_exists
+span: 959..1766
+value: exists
+source_ids: src-wikidata-q155019
+confidence: single_source
+---
+
+fact_id: fact-q2719360-name
+subject_id: title-q2719360
+claim_kind: name
+value: Duchy of Luxembourg
+source_ids: src-wikidata-q2719360
+confidence: single_source
+---
+fact_id: fact-q2719360-rank
+subject_id: title-q2719360
+claim_kind: rank
+value: Duchy
+source_ids: src-wikidata-q2719360
+confidence: single_source
+---
+fact_id: fact-q2719360-exists
+subject_id: title-q2719360
+claim_kind: title_exists
+span: 1353..1795
+value: exists
+source_ids: src-wikidata-q2719360
+confidence: single_source
+---
+
+fact_id: fact-q766501-name
+subject_id: title-q766501
+claim_kind: name
+value: Duchy of Mantua
+source_ids: src-wikidata-q766501
+confidence: single_source
+---
+fact_id: fact-q766501-rank
+subject_id: title-q766501
+claim_kind: rank
+value: Duchy
+source_ids: src-wikidata-q766501
+confidence: single_source
+---
+fact_id: fact-q766501-exists
+subject_id: title-q766501
+claim_kind: title_exists
+span: 1530..1797
+value: exists
+source_ids: src-wikidata-q766501
+confidence: single_source
+---
+
+fact_id: fact-q933592-name
+subject_id: title-q933592
+claim_kind: name
+value: Duchy of Massa and Carrara
+source_ids: src-wikidata-q933592
+confidence: single_source
+---
+fact_id: fact-q933592-rank
+subject_id: title-q933592
+claim_kind: rank
+value: Duchy
+source_ids: src-wikidata-q933592
+confidence: single_source
+---
+fact_id: fact-q933592-exists
+subject_id: title-q933592
+claim_kind: title_exists
+span: 1473..1829
+value: exists
+source_ids: src-wikidata-q933592
+confidence: single_source
+---
+
+fact_id: fact-q11024667-name
+subject_id: title-q11024667
+claim_kind: name
+value: Duchy of Mecklenburg-Schwerin
+source_ids: src-wikidata-q11024667
+confidence: single_source
+---
+fact_id: fact-q11024667-rank
+subject_id: title-q11024667
+claim_kind: rank
+value: Duchy
+source_ids: src-wikidata-q11024667
+confidence: single_source
+---
+fact_id: fact-q11024667-exists
+subject_id: title-q11024667
+claim_kind: title_exists
+span: 1701..1815
+value: exists
+source_ids: src-wikidata-q11024667
+confidence: single_source
+---
+
+fact_id: fact-q153529-name
+subject_id: title-q153529
+claim_kind: name
+value: Duchy of Milan
+source_ids: src-wikidata-q153529
+confidence: single_source
+---
+fact_id: fact-q153529-rank
+subject_id: title-q153529
+claim_kind: rank
+value: Duchy
+source_ids: src-wikidata-q153529
+confidence: single_source
+---
+fact_id: fact-q153529-exists
+subject_id: title-q153529
+claim_kind: title_exists
+span: 1395..1797
+value: exists
+source_ids: src-wikidata-q153529
+confidence: single_source
+---
+
+fact_id: fact-q1615455-name
+subject_id: title-q1615455
+claim_kind: name
+value: Duchy of Mirandola
+source_ids: src-wikidata-q1615455
+confidence: single_source
+---
+fact_id: fact-q1615455-rank
+subject_id: title-q1615455
+claim_kind: rank
+value: County
+source_ids: src-wikidata-q1615455
+confidence: single_source
+---
+fact_id: fact-q1615455-exists
+subject_id: title-q1615455
+claim_kind: title_exists
+span: 1310..1710
+value: exists
+source_ids: src-wikidata-q1615455
+confidence: single_source
+---
+
+fact_id: fact-q842091-name
+subject_id: title-q842091
+claim_kind: name
+value: Duchy of Normandy
+source_ids: src-wikidata-q842091
+confidence: single_source
+---
+fact_id: fact-q842091-rank
+subject_id: title-q842091
+claim_kind: rank
+value: Duchy
+source_ids: src-wikidata-q842091
+confidence: single_source
+---
+fact_id: fact-q842091-exists
+subject_id: title-q842091
+claim_kind: title_exists
+span: 911..1259
+value: exists
+source_ids: src-wikidata-q842091
+confidence: single_source
+---
+
+fact_id: fact-q570702-name
+subject_id: title-q570702
+claim_kind: name
+value: Duchy of Nysa
+source_ids: src-wikidata-q570702
+confidence: single_source
+---
+fact_id: fact-q570702-rank
+subject_id: title-q570702
+claim_kind: rank
+value: Duchy
+source_ids: src-wikidata-q570702
+confidence: single_source
+---
+fact_id: fact-q570702-exists
+subject_id: title-q570702
+claim_kind: title_exists
+span: 1290..1850
+value: exists
+source_ids: src-wikidata-q570702
+confidence: single_source
+---
+
+fact_id: fact-q566639-name
+subject_id: title-q566639
+claim_kind: name
+value: Duchy of Opava
+source_ids: src-wikidata-q566639
+confidence: single_source
+---
+fact_id: fact-q566639-rank
+subject_id: title-q566639
+claim_kind: rank
+value: Duchy
+source_ids: src-wikidata-q566639
+confidence: single_source
+---
+fact_id: fact-q566639-exists
+subject_id: title-q566639
+claim_kind: title_exists
+span: 1269..1918
+value: exists
+source_ids: src-wikidata-q566639
+confidence: single_source
+---
+
+fact_id: fact-q702327-name
+subject_id: title-q702327
+claim_kind: name
+value: Duchy of Oswiecim
+source_ids: src-wikidata-q702327
+confidence: single_source
+---
+fact_id: fact-q702327-rank
+subject_id: title-q702327
+claim_kind: rank
+value: Duchy
+source_ids: src-wikidata-q702327
+confidence: single_source
+---
+fact_id: fact-q702327-exists
+subject_id: title-q702327
+claim_kind: title_exists
+span: 1315..1564
+value: exists
+source_ids: src-wikidata-q702327
+confidence: single_source
+---
+
+fact_id: fact-q104863335-name
+subject_id: title-q104863335
+claim_kind: name
+value: Duchy of Poland
+source_ids: src-wikidata-q104863335
+confidence: single_source
+---
+fact_id: fact-q104863335-rank
+subject_id: title-q104863335
+claim_kind: rank
+value: Duchy
+source_ids: src-wikidata-q104863335
+confidence: single_source
+---
+fact_id: fact-q104863335-exists
+subject_id: title-q104863335
+claim_kind: title_exists
+span: 966..1025
+value: exists
+source_ids: src-wikidata-q104863335
+confidence: single_source
+---
+
+fact_id: fact-q696640-name
+subject_id: title-q696640
+claim_kind: name
+value: Duchy of Pomerania
+source_ids: src-wikidata-q696640
+confidence: single_source
+---
+fact_id: fact-q696640-rank
+subject_id: title-q696640
+claim_kind: rank
+value: Duchy
+source_ids: src-wikidata-q696640
+confidence: single_source
+---
+fact_id: fact-q696640-exists
+subject_id: title-q696640
+claim_kind: title_exists
+span: 1121..1637
+value: exists
+source_ids: src-wikidata-q696640
+confidence: single_source
+---
+
+fact_id: fact-q153091-name
+subject_id: title-q153091
+claim_kind: name
+value: Duchy of Prussia
+source_ids: src-wikidata-q153091
+confidence: single_source
+---
+fact_id: fact-q153091-rank
+subject_id: title-q153091
+claim_kind: rank
+value: Duchy
+source_ids: src-wikidata-q153091
+confidence: single_source
+---
+fact_id: fact-q153091-exists
+subject_id: title-q153091
+claim_kind: title_exists
+span: 1525..1618
+value: exists
+source_ids: src-wikidata-q153091
+confidence: single_source
+---
+
+fact_id: fact-q661340-name
+subject_id: title-q661340
+claim_kind: name
+value: Duchy of Salzburg
+source_ids: src-wikidata-q661340
+confidence: single_source
+---
+fact_id: fact-q661340-rank
+subject_id: title-q661340
+claim_kind: rank
+value: Duchy
+source_ids: src-wikidata-q661340
+confidence: single_source
+---
+fact_id: fact-q661340-exists
+subject_id: title-q661340
+claim_kind: title_exists
+span: 1849..1918
+value: exists
+source_ids: src-wikidata-q661340
+confidence: single_source
+---
+
+fact_id: fact-q426025-name
+subject_id: title-q426025
+claim_kind: name
+value: Duchy of Savoy
+source_ids: src-wikidata-q426025
+confidence: single_source
+---
+fact_id: fact-q426025-rank
+subject_id: title-q426025
+claim_kind: rank
+value: Duchy
+source_ids: src-wikidata-q426025
+confidence: single_source
+---
+fact_id: fact-q426025-exists
+subject_id: title-q426025
+claim_kind: title_exists
+span: 1416..1860
+value: exists
+source_ids: src-wikidata-q426025
+confidence: single_source
+---
+
+fact_id: fact-q164092-name
+subject_id: title-q164092
+claim_kind: name
+value: Duchy of Saxony
+source_ids: src-wikidata-q164092
+confidence: single_source
+---
+fact_id: fact-q164092-rank
+subject_id: title-q164092
+claim_kind: rank
+value: Duchy
+source_ids: src-wikidata-q164092
+confidence: single_source
+---
+fact_id: fact-q164092-exists
+subject_id: title-q164092
+claim_kind: title_exists
+span: 804..1296
+value: exists
+source_ids: src-wikidata-q164092
+confidence: single_source
+---
+
+fact_id: fact-q568638-name
+subject_id: title-q568638
+claim_kind: name
+value: Duchy of Silesia
+source_ids: src-wikidata-q568638
+confidence: single_source
+---
+fact_id: fact-q568638-rank
+subject_id: title-q568638
+claim_kind: rank
+value: Duchy
+source_ids: src-wikidata-q568638
+confidence: single_source
+---
+fact_id: fact-q568638-exists
+subject_id: title-q568638
+claim_kind: title_exists
+span: 1138..1742
+value: exists
+source_ids: src-wikidata-q568638
+confidence: single_source
+---
+
+fact_id: fact-q693980-name
+subject_id: title-q693980
+claim_kind: name
+value: Duchy of Swabia
+source_ids: src-wikidata-q693980
+confidence: single_source
+---
+fact_id: fact-q693980-rank
+subject_id: title-q693980
+claim_kind: rank
+value: Duchy
+source_ids: src-wikidata-q693980
+confidence: single_source
+---
+fact_id: fact-q693980-exists
+subject_id: title-q693980
+claim_kind: title_exists
+span: 917..1313
+value: exists
+source_ids: src-wikidata-q693980
+confidence: single_source
+---
+
+fact_id: fact-q671899-name
+subject_id: title-q671899
+claim_kind: name
+value: Duchy of Teschen
+source_ids: src-wikidata-q671899
+confidence: single_source
+---
+fact_id: fact-q671899-rank
+subject_id: title-q671899
+claim_kind: rank
+value: Duchy
+source_ids: src-wikidata-q671899
+confidence: single_source
+---
+fact_id: fact-q671899-exists
+subject_id: title-q671899
+claim_kind: title_exists
+span: 1281..1918
+value: exists
+source_ids: src-wikidata-q671899
+confidence: single_source
+---
+
+fact_id: fact-q649202-name
+subject_id: title-q649202
+claim_kind: name
+value: Duchy of Urbino
+source_ids: src-wikidata-q649202
+confidence: single_source
+---
+fact_id: fact-q649202-rank
+subject_id: title-q649202
+claim_kind: rank
+value: Duchy
+source_ids: src-wikidata-q649202
+confidence: single_source
+---
+fact_id: fact-q649202-exists
+subject_id: title-q649202
+claim_kind: title_exists
+span: 1443..1631
+value: exists
+source_ids: src-wikidata-q649202
+confidence: single_source
+---
+
+fact_id: fact-q657241-name
+subject_id: title-q657241
+claim_kind: name
+value: Duchy of Westphalia
+source_ids: src-wikidata-q657241
+confidence: single_source
+---
+fact_id: fact-q657241-rank
+subject_id: title-q657241
+claim_kind: rank
+value: Duchy
+source_ids: src-wikidata-q657241
+confidence: single_source
+---
+fact_id: fact-q657241-exists
+subject_id: title-q657241
+claim_kind: title_exists
+span: 1180..1803
+value: exists
+source_ids: src-wikidata-q657241
+confidence: single_source
+---
+
+fact_id: fact-q2227570-name
+subject_id: title-q2227570
+claim_kind: name
+value: Duchy of Wurttemberg
+source_ids: src-wikidata-q2227570
+confidence: single_source
+---
+fact_id: fact-q2227570-rank
+subject_id: title-q2227570
+claim_kind: rank
+value: Duchy
+source_ids: src-wikidata-q2227570
+confidence: single_source
+---
+fact_id: fact-q2227570-exists
+subject_id: title-q2227570
+claim_kind: title_exists
+span: 1495..1803
+value: exists
+source_ids: src-wikidata-q2227570
+confidence: single_source
+---
+
+fact_id: fact-q1252942-name
+subject_id: title-q1252942
+claim_kind: name
+value: Duklja
+source_ids: src-wikidata-q1252942
+confidence: single_source
+---
+fact_id: fact-q1252942-rank
+subject_id: title-q1252942
+claim_kind: rank
+value: Duchy
+source_ids: src-wikidata-q1252942
+confidence: single_source
+---
+fact_id: fact-q1252942-exists
+subject_id: title-q1252942
+claim_kind: title_exists
+span: 854..1252
+value: exists
+source_ids: src-wikidata-q1252942
+confidence: single_source
+---
+
+fact_id: fact-q153080-name
+subject_id: title-q153080
+claim_kind: name
+value: East Francia
+source_ids: src-wikidata-q153080
+confidence: single_source
+---
+fact_id: fact-q153080-rank
+subject_id: title-q153080
+claim_kind: rank
+value: Kingdom
+source_ids: src-wikidata-q153080
+confidence: single_source
+---
+fact_id: fact-q153080-exists
+subject_id: title-q153080
+claim_kind: title_exists
+span: 843..962
+value: exists
+source_ids: src-wikidata-q153080
+confidence: single_source
+---
+
+fact_id: fact-q625380-name
+subject_id: title-q625380
+claim_kind: name
+value: Eastern Hungarian Kingdom
+source_ids: src-wikidata-q625380
+confidence: single_source
+---
+fact_id: fact-q625380-rank
+subject_id: title-q625380
+claim_kind: rank
+value: Kingdom
+source_ids: src-wikidata-q625380
+confidence: single_source
+---
+fact_id: fact-q625380-exists
+subject_id: title-q625380
+claim_kind: title_exists
+span: 1526..1570
+value: exists
+source_ids: src-wikidata-q625380
+confidence: single_source
+---
+
+fact_id: fact-q22880-name
+subject_id: title-q22880
+claim_kind: name
+value: Electoral Palatinate
+source_ids: src-wikidata-q22880
+confidence: single_source
+---
+fact_id: fact-q22880-rank
+subject_id: title-q22880
+claim_kind: rank
+value: Empire
+source_ids: src-wikidata-q22880
+confidence: single_source
+---
+fact_id: fact-q22880-exists
+subject_id: title-q22880
+claim_kind: title_exists
+span: 1085..1803
+value: exists
+source_ids: src-wikidata-q22880
+confidence: single_source
+---
+
+fact_id: fact-q637238-name
+subject_id: title-q637238
+claim_kind: name
+value: Electorate of Baden
+source_ids: src-wikidata-q637238
+confidence: single_source
+---
+fact_id: fact-q637238-rank
+subject_id: title-q637238
+claim_kind: rank
+value: Duchy
+source_ids: src-wikidata-q637238
+confidence: single_source
+---
+fact_id: fact-q637238-exists
+subject_id: title-q637238
+claim_kind: title_exists
+span: 1803..1806
+value: exists
+source_ids: src-wikidata-q637238
+confidence: single_source
+---
+
+fact_id: fact-q256961-name
+subject_id: title-q256961
+claim_kind: name
+value: Electorate of Bavaria
+source_ids: src-wikidata-q256961
+confidence: single_source
+---
+fact_id: fact-q256961-rank
+subject_id: title-q256961
+claim_kind: rank
+value: Duchy
+source_ids: src-wikidata-q256961
+confidence: single_source
+---
+fact_id: fact-q256961-exists
+subject_id: title-q256961
+claim_kind: title_exists
+span: 1623..1805
+value: exists
+source_ids: src-wikidata-q256961
+confidence: single_source
+---
+
+fact_id: fact-q7904317-name
+subject_id: title-q7904317
+claim_kind: name
+value: Electorate of Cologne
+source_ids: src-wikidata-q7904317
+confidence: single_source
+---
+fact_id: fact-q7904317-rank
+subject_id: title-q7904317
+claim_kind: rank
+value: Duchy
+source_ids: src-wikidata-q7904317
+confidence: single_source
+---
+fact_id: fact-q7904317-exists
+subject_id: title-q7904317
+claim_kind: title_exists
+span: 953..1803
+value: exists
+source_ids: src-wikidata-q7904317
+confidence: single_source
+---
+
+fact_id: fact-q706018-name
+subject_id: title-q706018
+claim_kind: name
+value: Electorate of Hanover
+source_ids: src-wikidata-q706018
+confidence: single_source
+---
+fact_id: fact-q706018-rank
+subject_id: title-q706018
+claim_kind: rank
+value: Duchy
+source_ids: src-wikidata-q706018
+confidence: single_source
+---
+fact_id: fact-q706018-exists
+subject_id: title-q706018
+claim_kind: title_exists
+span: 1692..1814
+value: exists
+source_ids: src-wikidata-q706018
+confidence: single_source
+---
+
+fact_id: fact-q284667-name
+subject_id: title-q284667
+claim_kind: name
+value: Electorate of Mainz
+source_ids: src-wikidata-q284667
+confidence: single_source
+---
+fact_id: fact-q284667-rank
+subject_id: title-q284667
+claim_kind: rank
+value: Duchy
+source_ids: src-wikidata-q284667
+confidence: single_source
+---
+fact_id: fact-q284667-exists
+subject_id: title-q284667
+claim_kind: title_exists
+span: 780..1803
+value: exists
+source_ids: src-wikidata-q284667
+confidence: single_source
+---
+
+fact_id: fact-q156199-name
+subject_id: title-q156199
+claim_kind: name
+value: Electorate of Saxony
+source_ids: src-wikidata-q156199
+confidence: single_source
+---
+fact_id: fact-q156199-rank
+subject_id: title-q156199
+claim_kind: rank
+value: Duchy
+source_ids: src-wikidata-q156199
+confidence: single_source
+---
+fact_id: fact-q156199-exists
+subject_id: title-q156199
+claim_kind: title_exists
+span: 1356..1806
+value: exists
+source_ids: src-wikidata-q156199
+confidence: single_source
+---
+
+fact_id: fact-q2172530-name
+subject_id: title-q2172530
+claim_kind: name
+value: Electorate of Wurttemberg
+source_ids: src-wikidata-q2172530
+confidence: single_source
+---
+fact_id: fact-q2172530-rank
+subject_id: title-q2172530
+claim_kind: rank
+value: Duchy
+source_ids: src-wikidata-q2172530
+confidence: single_source
+---
+fact_id: fact-q2172530-exists
+subject_id: title-q2172530
+claim_kind: title_exists
+span: 1803..1806
+value: exists
+source_ids: src-wikidata-q2172530
+confidence: single_source
+---
+
+fact_id: fact-q1333032-name
+subject_id: title-q1333032
+claim_kind: name
+value: Elmet
+source_ids: src-wikidata-q1333032
+confidence: single_source
+---
+fact_id: fact-q1333032-rank
+subject_id: title-q1333032
+claim_kind: rank
+value: Kingdom
+source_ids: src-wikidata-q1333032
+confidence: single_source
+---
+fact_id: fact-q1333032-exists
+subject_id: title-q1333032
+claim_kind: title_exists
+span: 500..627
+value: exists
+source_ids: src-wikidata-q1333032
+confidence: single_source
+---
+
+fact_id: fact-q603771-name
+subject_id: title-q603771
+claim_kind: name
+value: Emirate of Crete
+source_ids: src-wikidata-q603771
+confidence: single_source
+---
+fact_id: fact-q603771-rank
+subject_id: title-q603771
+claim_kind: rank
+value: Empire
+source_ids: src-wikidata-q603771
+confidence: single_source
+---
+fact_id: fact-q603771-exists
+subject_id: title-q603771
+claim_kind: title_exists
+span: 820..961
+value: exists
+source_ids: src-wikidata-q603771
+confidence: single_source
+---
+
+fact_id: fact-q181254-name
+subject_id: title-q181254
+claim_kind: name
+value: Empire of Nicaea
+source_ids: src-wikidata-q181254
+confidence: single_source
+---
+fact_id: fact-q181254-rank
+subject_id: title-q181254
+claim_kind: rank
+value: Empire
+source_ids: src-wikidata-q181254
+confidence: single_source
+---
+fact_id: fact-q181254-exists
+subject_id: title-q181254
+claim_kind: title_exists
+span: 1204..1261
+value: exists
+source_ids: src-wikidata-q181254
+confidence: single_source
+---
+
+fact_id: fact-q48742118-name
+subject_id: title-q48742118
+claim_kind: name
+value: Fascist Italy
+source_ids: src-wikidata-q48742118
+confidence: single_source
+---
+fact_id: fact-q48742118-rank
+subject_id: title-q48742118
+claim_kind: rank
+value: Kingdom
+source_ids: src-wikidata-q48742118
+confidence: single_source
+---
+fact_id: fact-q48742118-exists
+subject_id: title-q48742118
+claim_kind: title_exists
+span: 1922..1943
+value: exists
+source_ids: src-wikidata-q48742118
+confidence: single_source
+---
+
+fact_id: fact-q12714608-name
+subject_id: title-q12714608
+claim_kind: name
+value: Fascist Romania
+source_ids: src-wikidata-q12714608
+confidence: single_source
+---
+fact_id: fact-q12714608-rank
+subject_id: title-q12714608
+claim_kind: rank
+value: Kingdom
+source_ids: src-wikidata-q12714608
+confidence: single_source
+---
+fact_id: fact-q12714608-exists
+subject_id: title-q12714608
+claim_kind: title_exists
+span: 1937..1938
+value: exists
+source_ids: src-wikidata-q12714608
+confidence: single_source
+---
+
+fact_id: fact-q160307-name
+subject_id: title-q160307
+claim_kind: name
+value: Fatimid Egyptian Caliphate
+source_ids: src-wikidata-q160307
+confidence: single_source
+---
+fact_id: fact-q160307-rank
+subject_id: title-q160307
+claim_kind: rank
+value: Empire
+source_ids: src-wikidata-q160307
+confidence: single_source
+---
+fact_id: fact-q160307-exists
+subject_id: title-q160307
+claim_kind: title_exists
+span: 909..1171
+value: exists
+source_ids: src-wikidata-q160307
+confidence: single_source
+---
+
+fact_id: fact-q203817-name
+subject_id: title-q203817
+claim_kind: name
+value: First Bulgarian Empire
+source_ids: src-wikidata-q203817
+confidence: single_source
+---
+fact_id: fact-q203817-rank
+subject_id: title-q203817
+claim_kind: rank
+value: Empire
+source_ids: src-wikidata-q203817
+confidence: single_source
+---
+fact_id: fact-q203817-exists
+subject_id: title-q203817
+claim_kind: title_exists
+span: 681..1018
+value: exists
+source_ids: src-wikidata-q203817
+confidence: single_source
+---
+
+fact_id: fact-q71084-name
+subject_id: title-q71084
+claim_kind: name
+value: First French Empire
+source_ids: src-wikidata-q71084
+confidence: single_source
+---
+fact_id: fact-q71084-rank
+subject_id: title-q71084
+claim_kind: rank
+value: Empire
+source_ids: src-wikidata-q71084
+confidence: single_source
+---
+fact_id: fact-q71084-exists
+subject_id: title-q71084
+claim_kind: title_exists
+span: 1804..1815
+value: exists
+source_ids: src-wikidata-q71084
+confidence: single_source
+---
+
+fact_id: fact-q146246-name
+subject_id: title-q146246
+claim_kind: name
+value: Francia
+source_ids: src-wikidata-q146246
+confidence: single_source
+---
+fact_id: fact-q146246-rank
+subject_id: title-q146246
+claim_kind: rank
+value: Kingdom
+source_ids: src-wikidata-q146246
+confidence: single_source
+---
+fact_id: fact-q146246-exists
+subject_id: title-q146246
+claim_kind: title_exists
+span: 481..843
+value: exists
+source_ids: src-wikidata-q146246
+confidence: single_source
+---
+
+fact_id: fact-q2629137-name
+subject_id: title-q2629137
+claim_kind: name
+value: Free Imperial City of Aachen
+source_ids: src-wikidata-q2629137
+confidence: single_source
+---
+fact_id: fact-q2629137-rank
+subject_id: title-q2629137
+claim_kind: rank
+value: Empire
+source_ids: src-wikidata-q2629137
+confidence: single_source
+---
+fact_id: fact-q2629137-exists
+subject_id: title-q2629137
+claim_kind: title_exists
+span: 1306..1801
+value: exists
+source_ids: src-wikidata-q2629137
+confidence: single_source
+---
+
+fact_id: fact-q179023-name
+subject_id: title-q179023
+claim_kind: name
+value: French colonial empire
+source_ids: src-wikidata-q179023
+confidence: single_source
+---
+fact_id: fact-q179023-rank
+subject_id: title-q179023
+claim_kind: rank
+value: Empire
+source_ids: src-wikidata-q179023
+confidence: single_source
+---
+fact_id: fact-q179023-exists
+subject_id: title-q179023
+claim_kind: title_exists
+span: 1534..1980
+value: exists
+source_ids: src-wikidata-q179023
+confidence: single_source
+---
+
+fact_id: fact-q87791-name
+subject_id: title-q87791
+claim_kind: name
+value: Frisian Kingdom
+source_ids: src-wikidata-q87791
+confidence: single_source
+---
+fact_id: fact-q87791-rank
+subject_id: title-q87791
+claim_kind: rank
+value: Kingdom
+source_ids: src-wikidata-q87791
+confidence: single_source
+---
+fact_id: fact-q87791-exists
+subject_id: title-q87791
+claim_kind: title_exists
+span: 500..734
+value: exists
+source_ids: src-wikidata-q87791
+confidence: single_source
+---
+
+fact_id: fact-q18285930-name
+subject_id: title-q18285930
+claim_kind: name
+value: German Empire of 1848/1849
+source_ids: src-wikidata-q18285930
+confidence: single_source
+---
+fact_id: fact-q18285930-rank
+subject_id: title-q18285930
+claim_kind: rank
+value: Empire
+source_ids: src-wikidata-q18285930
+confidence: single_source
+---
+fact_id: fact-q18285930-exists
+subject_id: title-q18285930
+claim_kind: title_exists
+span: 1848..1849
+value: exists
+source_ids: src-wikidata-q18285930
+confidence: single_source
+---
+
+fact_id: fact-q692946-name
+subject_id: title-q692946
+claim_kind: name
+value: Gorizia and Gradisca
+source_ids: src-wikidata-q692946
+confidence: single_source
+---
+fact_id: fact-q692946-rank
+subject_id: title-q692946
+claim_kind: rank
+value: Empire
+source_ids: src-wikidata-q692946
+confidence: single_source
+---
+fact_id: fact-q692946-exists
+subject_id: title-q692946
+claim_kind: title_exists
+span: 1754..1919
+value: exists
+source_ids: src-wikidata-q692946
+confidence: single_source
+---
+
+fact_id: fact-q62633-name
+subject_id: title-q62633
+claim_kind: name
+value: Grand Duchy of Finland
+source_ids: src-wikidata-q62633
+confidence: single_source
+---
+fact_id: fact-q62633-rank
+subject_id: title-q62633
+claim_kind: rank
+value: Duchy
+source_ids: src-wikidata-q62633
+confidence: single_source
+---
+fact_id: fact-q62633-exists
+subject_id: title-q62633
+claim_kind: title_exists
+span: 1809..1917
+value: exists
+source_ids: src-wikidata-q62633
+confidence: single_source
+---
+
+fact_id: fact-q49683-name
+subject_id: title-q49683
+claim_kind: name
+value: Grand Duchy of Lithuania
+source_ids: src-wikidata-q49683
+confidence: single_source
+---
+fact_id: fact-q49683-rank
+subject_id: title-q49683
+claim_kind: rank
+value: Duchy
+source_ids: src-wikidata-q49683
+confidence: single_source
+---
+fact_id: fact-q49683-exists
+subject_id: title-q49683
+claim_kind: title_exists
+span: 1236..1795
+value: exists
+source_ids: src-wikidata-q49683
+confidence: single_source
+---
+
+fact_id: fact-q170770-name
+subject_id: title-q170770
+claim_kind: name
+value: Grand Principality of Moscow
+source_ids: src-wikidata-q170770
+confidence: single_source
+---
+fact_id: fact-q170770-rank
+subject_id: title-q170770
+claim_kind: rank
+value: Duchy
+source_ids: src-wikidata-q170770
+confidence: single_source
+---
+fact_id: fact-q170770-exists
+subject_id: title-q170770
+claim_kind: title_exists
+span: 1263..1478
+value: exists
+source_ids: src-wikidata-q170770
+confidence: single_source
+---
+
+fact_id: fact-q83546-name
+subject_id: title-q83546
+claim_kind: name
+value: Grand Principality of Vladimir
+source_ids: src-wikidata-q83546
+confidence: single_source
+---
+fact_id: fact-q83546-rank
+subject_id: title-q83546
+claim_kind: rank
+value: Duchy
+source_ids: src-wikidata-q83546
+confidence: single_source
+---
+fact_id: fact-q83546-exists
+subject_id: title-q83546
+claim_kind: title_exists
+span: 1125..1389
+value: exists
+source_ids: src-wikidata-q83546
+confidence: single_source
+---
+
+fact_id: fact-q673865-name
+subject_id: title-q673865
+claim_kind: name
+value: Hohenzollern-Hechingen
+source_ids: src-wikidata-q673865
+confidence: single_source
+---
+fact_id: fact-q673865-rank
+subject_id: title-q673865
+claim_kind: rank
+value: Duchy
+source_ids: src-wikidata-q673865
+confidence: single_source
+---
+fact_id: fact-q673865-exists
+subject_id: title-q673865
+claim_kind: title_exists
+span: 1576..1850
+value: exists
+source_ids: src-wikidata-q673865
+confidence: single_source
+---
+
+fact_id: fact-q157013-name
+subject_id: title-q157013
+claim_kind: name
+value: Hohenzollern-Sigmaringen
+source_ids: src-wikidata-q157013
+confidence: single_source
+---
+fact_id: fact-q157013-rank
+subject_id: title-q157013
+claim_kind: rank
+value: Duchy
+source_ids: src-wikidata-q157013
+confidence: single_source
+---
+fact_id: fact-q157013-exists
+subject_id: title-q157013
+claim_kind: title_exists
+span: 1576..1850
+value: exists
+source_ids: src-wikidata-q157013
+confidence: single_source
+---
+
+fact_id: fact-q12548-name
+subject_id: title-q12548
+claim_kind: name
+value: Holy Roman Empire
+source_ids: src-wikidata-q12548
+confidence: single_source
+---
+fact_id: fact-q12548-rank
+subject_id: title-q12548
+claim_kind: rank
+value: Empire
+source_ids: src-wikidata-q12548
+confidence: single_source
+---
+fact_id: fact-q12548-exists
+subject_id: title-q12548
+claim_kind: title_exists
+span: 962..1806
+value: exists
+source_ids: src-wikidata-q12548
+confidence: single_source
+---
+
+fact_id: fact-q10295972-name
+subject_id: title-q10295972
+claim_kind: name
+value: Hunnic Empire
+source_ids: src-wikidata-q10295972
+confidence: single_source
+---
+fact_id: fact-q10295972-rank
+subject_id: title-q10295972
+claim_kind: rank
+value: Empire
+source_ids: src-wikidata-q10295972
+confidence: single_source
+---
+fact_id: fact-q10295972-exists
+subject_id: title-q10295972
+claim_kind: title_exists
+span: 316..484
+value: exists
+source_ids: src-wikidata-q10295972
+confidence: single_source
+---
+
+fact_id: fact-q377350-name
+subject_id: title-q377350
+claim_kind: name
+value: Iberian Union
+source_ids: src-wikidata-q377350
+confidence: single_source
+---
+fact_id: fact-q377350-rank
+subject_id: title-q377350
+claim_kind: rank
+value: Empire
+source_ids: src-wikidata-q377350
+confidence: single_source
+---
+fact_id: fact-q377350-exists
+subject_id: title-q377350
+claim_kind: title_exists
+span: 1580..1640
+value: exists
+source_ids: src-wikidata-q377350
+confidence: single_source
+---
+
+fact_id: fact-q699923-name
+subject_id: title-q699923
+claim_kind: name
+value: Illyrian Provinces
+source_ids: src-wikidata-q699923
+confidence: single_source
+---
+fact_id: fact-q699923-rank
+subject_id: title-q699923
+claim_kind: rank
+value: Empire
+source_ids: src-wikidata-q699923
+confidence: single_source
+---
+fact_id: fact-q699923-exists
+subject_id: title-q699923
+claim_kind: title_exists
+span: 1809..1816
+value: exists
+source_ids: src-wikidata-q699923
+confidence: single_source
+---
+
+fact_id: fact-q16084290-name
+subject_id: title-q16084290
+claim_kind: name
+value: Illyrian kingdom
+source_ids: src-wikidata-q16084290
+confidence: single_source
+---
+fact_id: fact-q16084290-rank
+subject_id: title-q16084290
+claim_kind: rank
+value: Kingdom
+source_ids: src-wikidata-q16084290
+confidence: single_source
+---
+fact_id: fact-q16084290-exists
+subject_id: title-q16084290
+claim_kind: title_exists
+span: -700..-135
+value: exists
+source_ids: src-wikidata-q16084290
+confidence: single_source
+---
+
+fact_id: fact-q1448131-name
+subject_id: title-q1448131
+claim_kind: name
+value: Italian protectorate of Albania
+source_ids: src-wikidata-q1448131
+confidence: single_source
+---
+fact_id: fact-q1448131-rank
+subject_id: title-q1448131
+claim_kind: rank
+value: Kingdom
+source_ids: src-wikidata-q1448131
+confidence: single_source
+---
+fact_id: fact-q1448131-exists
+subject_id: title-q1448131
+claim_kind: title_exists
+span: 1939..1943
+value: exists
+source_ids: src-wikidata-q1448131
+confidence: single_source
+---
+
+fact_id: fact-q1241847-name
+subject_id: title-q1241847
+claim_kind: name
+value: Judicate of Arborea
+source_ids: src-wikidata-q1241847
+confidence: single_source
+---
+fact_id: fact-q1241847-rank
+subject_id: title-q1241847
+claim_kind: rank
+value: Kingdom
+source_ids: src-wikidata-q1241847
+confidence: single_source
+---
+fact_id: fact-q1241847-exists
+subject_id: title-q1241847
+claim_kind: title_exists
+span: 800..1420
+value: exists
+source_ids: src-wikidata-q1241847
+confidence: single_source
+---
+
+fact_id: fact-q58202-name
+subject_id: title-q58202
+claim_kind: name
+value: July Monarchy
+source_ids: src-wikidata-q58202
+confidence: single_source
+---
+fact_id: fact-q58202-rank
+subject_id: title-q58202
+claim_kind: rank
+value: Kingdom
+source_ids: src-wikidata-q58202
+confidence: single_source
+---
+fact_id: fact-q58202-exists
+subject_id: title-q58202
+claim_kind: title_exists
+span: 1830..1848
+value: exists
+source_ids: src-wikidata-q58202
+confidence: single_source
+---
+
+fact_id: fact-q62623-name
+subject_id: title-q62623
+claim_kind: name
+value: Kalmar Union
+source_ids: src-wikidata-q62623
+confidence: single_source
+---
+fact_id: fact-q62623-rank
+subject_id: title-q62623
+claim_kind: rank
+value: Kingdom
+source_ids: src-wikidata-q62623
+confidence: single_source
+---
+fact_id: fact-q62623-exists
+subject_id: title-q62623
+claim_kind: title_exists
+span: 1397..1523
+value: exists
+source_ids: src-wikidata-q62623
+confidence: single_source
+---
+
+fact_id: fact-q4208290-name
+subject_id: title-q4208290
+claim_kind: name
+value: Kazikumukh Khanate
+source_ids: src-wikidata-q4208290
+confidence: single_source
+---
+fact_id: fact-q4208290-rank
+subject_id: title-q4208290
+claim_kind: rank
+value: Empire
+source_ids: src-wikidata-q4208290
+confidence: single_source
+---
+fact_id: fact-q4208290-exists
+subject_id: title-q4208290
+claim_kind: title_exists
+span: 1642..1860
+value: exists
+source_ids: src-wikidata-q4208290
+confidence: single_source
+---
+
+fact_id: fact-q186537-name
+subject_id: title-q186537
+claim_kind: name
+value: Khanate of Qazan
+source_ids: src-wikidata-q186537
+confidence: single_source
+---
+fact_id: fact-q186537-rank
+subject_id: title-q186537
+claim_kind: rank
+value: Empire
+source_ids: src-wikidata-q186537
+confidence: single_source
+---
+fact_id: fact-q186537-exists
+subject_id: title-q186537
+claim_kind: title_exists
+span: 1438..1552
+value: exists
+source_ids: src-wikidata-q186537
+confidence: single_source
+---
+
+fact_id: fact-q2090473-name
+subject_id: title-q2090473
+claim_kind: name
+value: Khazar Khaganate
+source_ids: src-wikidata-q2090473
+confidence: single_source
+---
+fact_id: fact-q2090473-rank
+subject_id: title-q2090473
+claim_kind: rank
+value: Empire
+source_ids: src-wikidata-q2090473
+confidence: single_source
+---
+fact_id: fact-q2090473-exists
+subject_id: title-q2090473
+claim_kind: title_exists
+span: 650..969
+value: exists
+source_ids: src-wikidata-q2090473
+confidence: single_source
+---
+
+fact_id: fact-q199442-name
+subject_id: title-q199442
+claim_kind: name
+value: Kingdom of Aragon
+source_ids: src-wikidata-q199442
+confidence: single_source
+---
+fact_id: fact-q199442-rank
+subject_id: title-q199442
+claim_kind: rank
+value: Kingdom
+source_ids: src-wikidata-q199442
+confidence: single_source
+---
+fact_id: fact-q199442-exists
+subject_id: title-q199442
+claim_kind: title_exists
+span: 1035..1707
+value: exists
+source_ids: src-wikidata-q199442
+confidence: single_source
+---
+
+fact_id: fact-q231392-name
+subject_id: title-q231392
+claim_kind: name
+value: Kingdom of Asturias
+source_ids: src-wikidata-q231392
+confidence: single_source
+---
+fact_id: fact-q231392-rank
+subject_id: title-q231392
+claim_kind: rank
+value: Kingdom
+source_ids: src-wikidata-q231392
+confidence: single_source
+---
+fact_id: fact-q231392-exists
+subject_id: title-q231392
+claim_kind: title_exists
+span: 718..910
+value: exists
+source_ids: src-wikidata-q231392
+confidence: single_source
+---
+
+fact_id: fact-q623751-name
+subject_id: title-q623751
+claim_kind: name
+value: Kingdom of Bernicia
+source_ids: src-wikidata-q623751
+confidence: single_source
+---
+fact_id: fact-q623751-rank
+subject_id: title-q623751
+claim_kind: rank
+value: Kingdom
+source_ids: src-wikidata-q623751
+confidence: single_source
+---
+fact_id: fact-q623751-exists
+subject_id: title-q623751
+claim_kind: title_exists
+span: 420..634
+value: exists
+source_ids: src-wikidata-q623751
+confidence: single_source
+---
+
+fact_id: fact-q42585-name
+subject_id: title-q42585
+claim_kind: name
+value: Kingdom of Bohemia
+source_ids: src-wikidata-q42585
+confidence: single_source
+---
+fact_id: fact-q42585-rank
+subject_id: title-q42585
+claim_kind: rank
+value: Kingdom
+source_ids: src-wikidata-q42585
+confidence: single_source
+---
+fact_id: fact-q42585-exists
+subject_id: title-q42585
+claim_kind: title_exists
+span: 1198..1918
+value: exists
+source_ids: src-wikidata-q42585
+confidence: single_source
+---
+
+fact_id: fact-q2980623-name
+subject_id: title-q2980623
+claim_kind: name
+value: Kingdom of Bosnia
+source_ids: src-wikidata-q2980623
+confidence: single_source
+---
+fact_id: fact-q2980623-rank
+subject_id: title-q2980623
+claim_kind: rank
+value: Kingdom
+source_ids: src-wikidata-q2980623
+confidence: single_source
+---
+fact_id: fact-q2980623-exists
+subject_id: title-q2980623
+claim_kind: title_exists
+span: 1377..1463
+value: exists
+source_ids: src-wikidata-q2980623
+confidence: single_source
+---
+
+fact_id: fact-q905131-name
+subject_id: title-q905131
+claim_kind: name
+value: Kingdom of Breifne
+source_ids: src-wikidata-q905131
+confidence: single_source
+---
+fact_id: fact-q905131-rank
+subject_id: title-q905131
+claim_kind: rank
+value: Kingdom
+source_ids: src-wikidata-q905131
+confidence: single_source
+---
+fact_id: fact-q905131-exists
+subject_id: title-q905131
+claim_kind: title_exists
+span: 700..1256
+value: exists
+source_ids: src-wikidata-q905131
+confidence: single_source
+---
+
+fact_id: fact-q771193-name
+subject_id: title-q771193
+claim_kind: name
+value: Kingdom of Brittany
+source_ids: src-wikidata-q771193
+confidence: single_source
+---
+fact_id: fact-q771193-rank
+subject_id: title-q771193
+claim_kind: rank
+value: Kingdom
+source_ids: src-wikidata-q771193
+confidence: single_source
+---
+fact_id: fact-q771193-exists
+subject_id: title-q771193
+claim_kind: title_exists
+span: 851..939
+value: exists
+source_ids: src-wikidata-q771193
+confidence: single_source
+---
+
+fact_id: fact-q147909-name
+subject_id: title-q147909
+claim_kind: name
+value: Kingdom of Bulgaria
+source_ids: src-wikidata-q147909
+confidence: single_source
+---
+fact_id: fact-q147909-rank
+subject_id: title-q147909
+claim_kind: rank
+value: Kingdom
+source_ids: src-wikidata-q147909
+confidence: single_source
+---
+fact_id: fact-q147909-exists
+subject_id: title-q147909
+claim_kind: title_exists
+span: 1908..1946
+value: exists
+source_ids: src-wikidata-q147909
+confidence: single_source
+---
+
+fact_id: fact-q179293-name
+subject_id: title-q179293
+claim_kind: name
+value: Kingdom of Castile
+source_ids: src-wikidata-q179293
+confidence: single_source
+---
+fact_id: fact-q179293-rank
+subject_id: title-q179293
+claim_kind: rank
+value: Kingdom
+source_ids: src-wikidata-q179293
+confidence: single_source
+---
+fact_id: fact-q179293-exists
+subject_id: title-q179293
+claim_kind: title_exists
+span: 1065..1715
+value: exists
+source_ids: src-wikidata-q179293
+confidence: single_source
+---
+
+fact_id: fact-q858841-name
+subject_id: title-q858841
+claim_kind: name
+value: Kingdom of Croatia
+source_ids: src-wikidata-q858841
+confidence: single_source
+---
+fact_id: fact-q858841-rank
+subject_id: title-q858841
+claim_kind: rank
+value: Kingdom
+source_ids: src-wikidata-q858841
+confidence: single_source
+---
+fact_id: fact-q858841-exists
+subject_id: title-q858841
+claim_kind: title_exists
+span: 925..1102
+value: exists
+source_ids: src-wikidata-q858841
+confidence: single_source
+---
+
+fact_id: fact-q533558-name
+subject_id: title-q533558
+claim_kind: name
+value: Kingdom of Croatia-Slavonia
+source_ids: src-wikidata-q533558
+confidence: single_source
+---
+fact_id: fact-q533558-rank
+subject_id: title-q533558
+claim_kind: rank
+value: Kingdom
+source_ids: src-wikidata-q533558
+confidence: single_source
+---
+fact_id: fact-q533558-exists
+subject_id: title-q533558
+claim_kind: title_exists
+span: 1868..1918
+value: exists
+source_ids: src-wikidata-q533558
+confidence: single_source
+---
+
+fact_id: fact-q837136-name
+subject_id: title-q837136
+claim_kind: name
+value: Kingdom of Deheubarth
+source_ids: src-wikidata-q837136
+confidence: single_source
+---
+fact_id: fact-q837136-rank
+subject_id: title-q837136
+claim_kind: rank
+value: Kingdom
+source_ids: src-wikidata-q837136
+confidence: single_source
+---
+fact_id: fact-q837136-exists
+subject_id: title-q837136
+claim_kind: title_exists
+span: 920..1197
+value: exists
+source_ids: src-wikidata-q837136
+confidence: single_source
+---
+
+fact_id: fact-q506008-name
+subject_id: title-q506008
+claim_kind: name
+value: Kingdom of Deira
+source_ids: src-wikidata-q506008
+confidence: single_source
+---
+fact_id: fact-q506008-rank
+subject_id: title-q506008
+claim_kind: rank
+value: Kingdom
+source_ids: src-wikidata-q506008
+confidence: single_source
+---
+fact_id: fact-q506008-exists
+subject_id: title-q506008
+claim_kind: title_exists
+span: 450..655
+value: exists
+source_ids: src-wikidata-q506008
+confidence: single_source
+---
+
+fact_id: fact-q436994-name
+subject_id: title-q436994
+claim_kind: name
+value: Kingdom of Dublin
+source_ids: src-wikidata-q436994
+confidence: single_source
+---
+fact_id: fact-q436994-rank
+subject_id: title-q436994
+claim_kind: rank
+value: Kingdom
+source_ids: src-wikidata-q436994
+confidence: single_source
+---
+fact_id: fact-q436994-exists
+subject_id: title-q436994
+claim_kind: title_exists
+span: 839..1171
+value: exists
+source_ids: src-wikidata-q436994
+confidence: single_source
+---
+
+fact_id: fact-q956451-name
+subject_id: title-q956451
+claim_kind: name
+value: Kingdom of Dyfed
+source_ids: src-wikidata-q956451
+confidence: single_source
+---
+fact_id: fact-q956451-rank
+subject_id: title-q956451
+claim_kind: rank
+value: Kingdom
+source_ids: src-wikidata-q956451
+confidence: single_source
+---
+fact_id: fact-q956451-exists
+subject_id: title-q956451
+claim_kind: title_exists
+span: 410..920
+value: exists
+source_ids: src-wikidata-q956451
+confidence: single_source
+---
+
+fact_id: fact-q837998-name
+subject_id: title-q837998
+claim_kind: name
+value: Kingdom of East Anglia
+source_ids: src-wikidata-q837998
+confidence: single_source
+---
+fact_id: fact-q837998-rank
+subject_id: title-q837998
+claim_kind: rank
+value: Kingdom
+source_ids: src-wikidata-q837998
+confidence: single_source
+---
+fact_id: fact-q837998-exists
+subject_id: title-q837998
+claim_kind: title_exists
+span: 501..917
+value: exists
+source_ids: src-wikidata-q837998
+confidence: single_source
+---
+
+fact_id: fact-q179876-name
+subject_id: title-q179876
+claim_kind: name
+value: Kingdom of England
+source_ids: src-wikidata-q179876
+confidence: single_source
+---
+fact_id: fact-q179876-rank
+subject_id: title-q179876
+claim_kind: rank
+value: Kingdom
+source_ids: src-wikidata-q179876
+confidence: single_source
+---
+fact_id: fact-q179876-exists
+subject_id: title-q179876
+claim_kind: title_exists
+span: 927..1707
+value: exists
+source_ids: src-wikidata-q179876
+confidence: single_source
+---
+
+fact_id: fact-q110888-name
+subject_id: title-q110888
+claim_kind: name
+value: Kingdom of Essex
+source_ids: src-wikidata-q110888
+confidence: single_source
+---
+fact_id: fact-q110888-rank
+subject_id: title-q110888
+claim_kind: rank
+value: Kingdom
+source_ids: src-wikidata-q110888
+confidence: single_source
+---
+fact_id: fact-q110888-exists
+subject_id: title-q110888
+claim_kind: title_exists
+span: 527..825
+value: exists
+source_ids: src-wikidata-q110888
+confidence: single_source
+---
+
+fact_id: fact-q70972-name
+subject_id: title-q70972
+claim_kind: name
+value: Kingdom of France
+source_ids: src-wikidata-q70972
+confidence: single_source
+---
+fact_id: fact-q70972-rank
+subject_id: title-q70972
+claim_kind: rank
+value: Kingdom
+source_ids: src-wikidata-q70972
+confidence: single_source
+---
+fact_id: fact-q70972-exists
+subject_id: title-q70972
+claim_kind: title_exists
+span: 987..1791
+value: exists
+source_ids: src-wikidata-q70972
+confidence: single_source
+---
+
+fact_id: fact-q303421-name
+subject_id: title-q303421
+claim_kind: name
+value: Kingdom of Galicia
+source_ids: src-wikidata-q303421
+confidence: single_source
+---
+fact_id: fact-q303421-rank
+subject_id: title-q303421
+claim_kind: rank
+value: Kingdom
+source_ids: src-wikidata-q303421
+confidence: single_source
+---
+fact_id: fact-q303421-exists
+subject_id: title-q303421
+claim_kind: title_exists
+span: 910..1833
+value: exists
+source_ids: src-wikidata-q303421
+confidence: single_source
+---
+
+fact_id: fact-q154667-name
+subject_id: title-q154667
+claim_kind: name
+value: Kingdom of Georgia
+source_ids: src-wikidata-q154667
+confidence: single_source
+---
+fact_id: fact-q154667-rank
+subject_id: title-q154667
+claim_kind: rank
+value: Kingdom
+source_ids: src-wikidata-q154667
+confidence: single_source
+---
+fact_id: fact-q154667-exists
+subject_id: title-q154667
+claim_kind: title_exists
+span: 1008..1466
+value: exists
+source_ids: src-wikidata-q154667
+confidence: single_source
+---
+
+fact_id: fact-q2253783-name
+subject_id: title-q2253783
+claim_kind: name
+value: Kingdom of Glywysing
+source_ids: src-wikidata-q2253783
+confidence: single_source
+---
+fact_id: fact-q2253783-rank
+subject_id: title-q2253783
+claim_kind: rank
+value: Kingdom
+source_ids: src-wikidata-q2253783
+confidence: single_source
+---
+fact_id: fact-q2253783-exists
+subject_id: title-q2253783
+claim_kind: title_exists
+span: 500..1063
+value: exists
+source_ids: src-wikidata-q2253783
+confidence: single_source
+---
+
+fact_id: fact-q1796202-name
+subject_id: title-q1796202
+claim_kind: name
+value: Kingdom of Granada
+source_ids: src-wikidata-q1796202
+confidence: single_source
+---
+fact_id: fact-q1796202-rank
+subject_id: title-q1796202
+claim_kind: rank
+value: Kingdom
+source_ids: src-wikidata-q1796202
+confidence: single_source
+---
+fact_id: fact-q1796202-exists
+subject_id: title-q1796202
+claim_kind: title_exists
+span: 1492..1833
+value: exists
+source_ids: src-wikidata-q1796202
+confidence: single_source
+---
+
+fact_id: fact-q161885-name
+subject_id: title-q161885
+claim_kind: name
+value: Kingdom of Great Britain
+source_ids: src-wikidata-q161885
+confidence: single_source
+---
+fact_id: fact-q161885-rank
+subject_id: title-q161885
+claim_kind: rank
+value: Kingdom
+source_ids: src-wikidata-q161885
+confidence: single_source
+---
+fact_id: fact-q161885-exists
+subject_id: title-q161885
+claim_kind: title_exists
+span: 1707..1801
+value: exists
+source_ids: src-wikidata-q161885
+confidence: single_source
+---
+
+fact_id: fact-q209065-name
+subject_id: title-q209065
+claim_kind: name
+value: Kingdom of Greece
+source_ids: src-wikidata-q209065
+confidence: single_source
+---
+fact_id: fact-q209065-rank
+subject_id: title-q209065
+claim_kind: rank
+value: Kingdom
+source_ids: src-wikidata-q209065
+confidence: single_source
+---
+fact_id: fact-q209065-exists
+subject_id: title-q209065
+claim_kind: title_exists
+span: 1832..1973
+value: exists
+source_ids: src-wikidata-q209065
+confidence: single_source
+---
+
+fact_id: fact-q816814-name
+subject_id: title-q816814
+claim_kind: name
+value: Kingdom of Gwynedd
+source_ids: src-wikidata-q816814
+confidence: single_source
+---
+fact_id: fact-q816814-rank
+subject_id: title-q816814
+claim_kind: rank
+value: Kingdom
+source_ids: src-wikidata-q816814
+confidence: single_source
+---
+fact_id: fact-q816814-exists
+subject_id: title-q816814
+claim_kind: title_exists
+span: 401..1216
+value: exists
+source_ids: src-wikidata-q816814
+confidence: single_source
+---
+
+fact_id: fact-q187461-name
+subject_id: title-q187461
+claim_kind: name
+value: Kingdom of Hereti
+source_ids: src-wikidata-q187461
+confidence: single_source
+---
+fact_id: fact-q187461-rank
+subject_id: title-q187461
+claim_kind: rank
+value: Kingdom
+source_ids: src-wikidata-q187461
+confidence: single_source
+---
+fact_id: fact-q187461-exists
+subject_id: title-q187461
+claim_kind: title_exists
+span: 893..1020
+value: exists
+source_ids: src-wikidata-q187461
+confidence: single_source
+---
+
+fact_id: fact-q212278-name
+subject_id: title-q212278
+claim_kind: name
+value: Kingdom of Holland
+source_ids: src-wikidata-q212278
+confidence: single_source
+---
+fact_id: fact-q212278-rank
+subject_id: title-q212278
+claim_kind: rank
+value: Kingdom
+source_ids: src-wikidata-q212278
+confidence: single_source
+---
+fact_id: fact-q212278-exists
+subject_id: title-q212278
+claim_kind: title_exists
+span: 1806..1810
+value: exists
+source_ids: src-wikidata-q212278
+confidence: single_source
+---
+
+fact_id: fact-q253094-name
+subject_id: title-q253094
+claim_kind: name
+value: Kingdom of Hungary
+source_ids: src-wikidata-q253094
+confidence: single_source
+---
+fact_id: fact-q253094-rank
+subject_id: title-q253094
+claim_kind: rank
+value: Kingdom
+source_ids: src-wikidata-q253094
+confidence: single_source
+---
+fact_id: fact-q253094-exists
+subject_id: title-q253094
+claim_kind: title_exists
+span: 1526..1867
+value: exists
+source_ids: src-wikidata-q253094
+confidence: single_source
+---
+
+fact_id: fact-q600018-name
+subject_id: title-q600018
+claim_kind: name
+value: Kingdom of Hungary
+source_ids: src-wikidata-q600018
+confidence: single_source
+---
+fact_id: fact-q600018-rank
+subject_id: title-q600018
+claim_kind: rank
+value: Kingdom
+source_ids: src-wikidata-q600018
+confidence: single_source
+---
+fact_id: fact-q600018-exists
+subject_id: title-q600018
+claim_kind: title_exists
+span: 1920..1946
+value: exists
+source_ids: src-wikidata-q600018
+confidence: single_source
+---
+
+fact_id: fact-q171150-name
+subject_id: title-q171150
+claim_kind: name
+value: Kingdom of Hungary
+source_ids: src-wikidata-q171150
+confidence: single_source
+---
+fact_id: fact-q171150-rank
+subject_id: title-q171150
+claim_kind: rank
+value: Kingdom
+source_ids: src-wikidata-q171150
+confidence: single_source
+---
+fact_id: fact-q171150-exists
+subject_id: title-q171150
+claim_kind: title_exists
+span: 1000..1946
+value: exists
+source_ids: src-wikidata-q171150
+confidence: single_source
+---
+
+fact_id: fact-q16056854-name
+subject_id: title-q16056854
+claim_kind: name
+value: Kingdom of Hungary
+source_ids: src-wikidata-q16056854
+confidence: single_source
+---
+fact_id: fact-q16056854-rank
+subject_id: title-q16056854
+claim_kind: rank
+value: Kingdom
+source_ids: src-wikidata-q16056854
+confidence: single_source
+---
+fact_id: fact-q16056854-exists
+subject_id: title-q16056854
+claim_kind: title_exists
+span: 1301..1526
+value: exists
+source_ids: src-wikidata-q16056854
+confidence: single_source
+---
+
+fact_id: fact-q25395037-name
+subject_id: title-q25395037
+claim_kind: name
+value: Kingdom of Hungary
+source_ids: src-wikidata-q25395037
+confidence: single_source
+---
+fact_id: fact-q25395037-rank
+subject_id: title-q25395037
+claim_kind: rank
+value: Kingdom
+source_ids: src-wikidata-q25395037
+confidence: single_source
+---
+fact_id: fact-q25395037-exists
+subject_id: title-q25395037
+claim_kind: title_exists
+span: 1867..1918
+value: exists
+source_ids: src-wikidata-q25395037
+confidence: single_source
+---
+
+fact_id: fact-q1470101-name
+subject_id: title-q1470101
+claim_kind: name
+value: Kingdom of Hungary (1000-1301)
+source_ids: src-wikidata-q1470101
+confidence: single_source
+---
+fact_id: fact-q1470101-rank
+subject_id: title-q1470101
+claim_kind: rank
+value: Kingdom
+source_ids: src-wikidata-q1470101
+confidence: single_source
+---
+fact_id: fact-q1470101-exists
+subject_id: title-q1470101
+claim_kind: title_exists
+span: 1000..1301
+value: exists
+source_ids: src-wikidata-q1470101
+confidence: single_source
+---
+
+fact_id: fact-q19083-name
+subject_id: title-q19083
+claim_kind: name
+value: Kingdom of Iberia
+source_ids: src-wikidata-q19083
+confidence: single_source
+---
+fact_id: fact-q19083-rank
+subject_id: title-q19083
+claim_kind: rank
+value: Kingdom
+source_ids: src-wikidata-q19083
+confidence: single_source
+---
+fact_id: fact-q19083-exists
+subject_id: title-q19083
+claim_kind: title_exists
+span: -299..580
+value: exists
+source_ids: src-wikidata-q19083
+confidence: single_source
+---
+
+fact_id: fact-q62567-name
+subject_id: title-q62567
+claim_kind: name
+value: Kingdom of Iceland
+source_ids: src-wikidata-q62567
+confidence: single_source
+---
+fact_id: fact-q62567-rank
+subject_id: title-q62567
+claim_kind: rank
+value: Kingdom
+source_ids: src-wikidata-q62567
+confidence: single_source
+---
+fact_id: fact-q62567-exists
+subject_id: title-q62567
+claim_kind: title_exists
+span: 1918..1944
+value: exists
+source_ids: src-wikidata-q62567
+confidence: single_source
+---
+
+fact_id: fact-q1117051-name
+subject_id: title-q1117051
+claim_kind: name
+value: Kingdom of Illyria
+source_ids: src-wikidata-q1117051
+confidence: single_source
+---
+fact_id: fact-q1117051-rank
+subject_id: title-q1117051
+claim_kind: rank
+value: Kingdom
+source_ids: src-wikidata-q1117051
+confidence: single_source
+---
+fact_id: fact-q1117051-exists
+subject_id: title-q1117051
+claim_kind: title_exists
+span: 1816..1849
+value: exists
+source_ids: src-wikidata-q1117051
+confidence: single_source
+---
+
+fact_id: fact-q1069959-name
+subject_id: title-q1069959
+claim_kind: name
+value: Kingdom of Imereti
+source_ids: src-wikidata-q1069959
+confidence: single_source
+---
+fact_id: fact-q1069959-rank
+subject_id: title-q1069959
+claim_kind: rank
+value: Kingdom
+source_ids: src-wikidata-q1069959
+confidence: single_source
+---
+fact_id: fact-q1069959-exists
+subject_id: title-q1069959
+claim_kind: title_exists
+span: 1260..1810
+value: exists
+source_ids: src-wikidata-q1069959
+confidence: single_source
+---
+
+fact_id: fact-q215530-name
+subject_id: title-q215530
+claim_kind: name
+value: Kingdom of Ireland
+source_ids: src-wikidata-q215530
+confidence: single_source
+---
+fact_id: fact-q215530-rank
+subject_id: title-q215530
+claim_kind: rank
+value: Kingdom
+source_ids: src-wikidata-q215530
+confidence: single_source
+---
+fact_id: fact-q215530-exists
+subject_id: title-q215530
+claim_kind: title_exists
+span: 1542..1801
+value: exists
+source_ids: src-wikidata-q215530
+confidence: single_source
+---
+
+fact_id: fact-q223936-name
+subject_id: title-q223936
+claim_kind: name
+value: Kingdom of Italy
+source_ids: src-wikidata-q223936
+confidence: single_source
+---
+fact_id: fact-q223936-rank
+subject_id: title-q223936
+claim_kind: rank
+value: Kingdom
+source_ids: src-wikidata-q223936
+confidence: single_source
+---
+fact_id: fact-q223936-exists
+subject_id: title-q223936
+claim_kind: title_exists
+span: 1805..1814
+value: exists
+source_ids: src-wikidata-q223936
+confidence: single_source
+---
+
+fact_id: fact-q838931-name
+subject_id: title-q838931
+claim_kind: name
+value: Kingdom of Italy
+source_ids: src-wikidata-q838931
+confidence: single_source
+---
+fact_id: fact-q838931-rank
+subject_id: title-q838931
+claim_kind: rank
+value: Kingdom
+source_ids: src-wikidata-q838931
+confidence: single_source
+---
+fact_id: fact-q838931-exists
+subject_id: title-q838931
+claim_kind: title_exists
+span: 961..1806
+value: exists
+source_ids: src-wikidata-q838931
+confidence: single_source
+---
+
+fact_id: fact-q3755547-name
+subject_id: title-q3755547
+claim_kind: name
+value: Kingdom of Italy
+source_ids: src-wikidata-q3755547
+confidence: single_source
+---
+fact_id: fact-q3755547-rank
+subject_id: title-q3755547
+claim_kind: rank
+value: Kingdom
+source_ids: src-wikidata-q3755547
+confidence: single_source
+---
+fact_id: fact-q3755547-exists
+subject_id: title-q3755547
+claim_kind: title_exists
+span: 476..493
+value: exists
+source_ids: src-wikidata-q3755547
+confidence: single_source
+---
+
+fact_id: fact-q1617495-name
+subject_id: title-q1617495
+claim_kind: name
+value: Kingdom of Jaen
+source_ids: src-wikidata-q1617495
+confidence: single_source
+---
+fact_id: fact-q1617495-rank
+subject_id: title-q1617495
+claim_kind: rank
+value: Kingdom
+source_ids: src-wikidata-q1617495
+confidence: single_source
+---
+fact_id: fact-q1617495-exists
+subject_id: title-q1617495
+claim_kind: title_exists
+span: 1246..1833
+value: exists
+source_ids: src-wikidata-q1617495
+confidence: single_source
+---
+
+fact_id: fact-q1209822-name
+subject_id: title-q1209822
+claim_kind: name
+value: Kingdom of Kakheti
+source_ids: src-wikidata-q1209822
+confidence: single_source
+---
+fact_id: fact-q1209822-rank
+subject_id: title-q1209822
+claim_kind: rank
+value: Kingdom
+source_ids: src-wikidata-q1209822
+confidence: single_source
+---
+fact_id: fact-q1209822-exists
+subject_id: title-q1209822
+claim_kind: title_exists
+span: 1465..1762
+value: exists
+source_ids: src-wikidata-q1209822
+confidence: single_source
+---
+
+fact_id: fact-q195972-name
+subject_id: title-q195972
+claim_kind: name
+value: Kingdom of Kartli
+source_ids: src-wikidata-q195972
+confidence: single_source
+---
+fact_id: fact-q195972-rank
+subject_id: title-q195972
+claim_kind: rank
+value: Kingdom
+source_ids: src-wikidata-q195972
+confidence: single_source
+---
+fact_id: fact-q195972-exists
+subject_id: title-q195972
+claim_kind: title_exists
+span: 1466..1762
+value: exists
+source_ids: src-wikidata-q195972
+confidence: single_source
+---
+
+fact_id: fact-q328818-name
+subject_id: title-q328818
+claim_kind: name
+value: Kingdom of Kent
+source_ids: src-wikidata-q328818
+confidence: single_source
+---
+fact_id: fact-q328818-rank
+subject_id: title-q328818
+claim_kind: rank
+value: Kingdom
+source_ids: src-wikidata-q328818
+confidence: single_source
+---
+fact_id: fact-q328818-exists
+subject_id: title-q328818
+claim_kind: title_exists
+span: 450..871
+value: exists
+source_ids: src-wikidata-q328818
+confidence: single_source
+---
+
+fact_id: fact-q175276-name
+subject_id: title-q175276
+claim_kind: name
+value: Kingdom of Leon
+source_ids: src-wikidata-q175276
+confidence: single_source
+---
+fact_id: fact-q175276-rank
+subject_id: title-q175276
+claim_kind: rank
+value: Kingdom
+source_ids: src-wikidata-q175276
+confidence: single_source
+---
+fact_id: fact-q175276-exists
+subject_id: title-q175276
+claim_kind: title_exists
+span: 910..1833
+value: exists
+source_ids: src-wikidata-q175276
+confidence: single_source
+---
+
+fact_id: fact-q1656775-name
+subject_id: title-q1656775
+claim_kind: name
+value: Kingdom of Lithuania
+source_ids: src-wikidata-q1656775
+confidence: single_source
+---
+fact_id: fact-q1656775-rank
+subject_id: title-q1656775
+claim_kind: rank
+value: Kingdom
+source_ids: src-wikidata-q1656775
+confidence: single_source
+---
+fact_id: fact-q1656775-exists
+subject_id: title-q1656775
+claim_kind: title_exists
+span: 1251..1263
+value: exists
+source_ids: src-wikidata-q1656775
+confidence: single_source
+---
+
+fact_id: fact-q612359-name
+subject_id: title-q612359
+claim_kind: name
+value: Kingdom of Lithuania
+source_ids: src-wikidata-q612359
+confidence: single_source
+---
+fact_id: fact-q612359-rank
+subject_id: title-q612359
+claim_kind: rank
+value: Kingdom
+source_ids: src-wikidata-q612359
+confidence: single_source
+---
+fact_id: fact-q612359-exists
+subject_id: title-q612359
+claim_kind: title_exists
+span: 1918..1918
+value: exists
+source_ids: src-wikidata-q612359
+confidence: single_source
+---
+
+fact_id: fact-q2346056-name
+subject_id: title-q2346056
+claim_kind: name
+value: Kingdom of Livonia
+source_ids: src-wikidata-q2346056
+confidence: single_source
+---
+fact_id: fact-q2346056-rank
+subject_id: title-q2346056
+claim_kind: rank
+value: Kingdom
+source_ids: src-wikidata-q2346056
+confidence: single_source
+---
+fact_id: fact-q2346056-exists
+subject_id: title-q2346056
+claim_kind: title_exists
+span: 1570..1578
+value: exists
+source_ids: src-wikidata-q2346056
+confidence: single_source
+---
+
+fact_id: fact-q209857-name
+subject_id: title-q209857
+claim_kind: name
+value: Kingdom of Lombardy-Venetia
+source_ids: src-wikidata-q209857
+confidence: single_source
+---
+fact_id: fact-q209857-rank
+subject_id: title-q209857
+claim_kind: rank
+value: Kingdom
+source_ids: src-wikidata-q209857
+confidence: single_source
+---
+fact_id: fact-q209857-exists
+subject_id: title-q209857
+claim_kind: title_exists
+span: 1815..1866
+value: exists
+source_ids: src-wikidata-q209857
+confidence: single_source
+---
+
+fact_id: fact-q836676-name
+subject_id: title-q836676
+claim_kind: name
+value: Kingdom of Majorca
+source_ids: src-wikidata-q836676
+confidence: single_source
+---
+fact_id: fact-q836676-rank
+subject_id: title-q836676
+claim_kind: rank
+value: Kingdom
+source_ids: src-wikidata-q836676
+confidence: single_source
+---
+fact_id: fact-q836676-exists
+subject_id: title-q836676
+claim_kind: title_exists
+span: 1229..1715
+value: exists
+source_ids: src-wikidata-q836676
+confidence: single_source
+---
+
+fact_id: fact-q105092-name
+subject_id: title-q105092
+claim_kind: name
+value: Kingdom of Mercia
+source_ids: src-wikidata-q105092
+confidence: single_source
+---
+fact_id: fact-q105092-rank
+subject_id: title-q105092
+claim_kind: rank
+value: Kingdom
+source_ids: src-wikidata-q105092
+confidence: single_source
+---
+fact_id: fact-q105092-exists
+subject_id: title-q105092
+claim_kind: title_exists
+span: 527..918
+value: exists
+source_ids: src-wikidata-q105092
+confidence: single_source
+---
+
+fact_id: fact-q1164500-name
+subject_id: title-q1164500
+claim_kind: name
+value: Kingdom of Murcia
+source_ids: src-wikidata-q1164500
+confidence: single_source
+---
+fact_id: fact-q1164500-rank
+subject_id: title-q1164500
+claim_kind: rank
+value: Kingdom
+source_ids: src-wikidata-q1164500
+confidence: single_source
+---
+fact_id: fact-q1164500-exists
+subject_id: title-q1164500
+claim_kind: title_exists
+span: 1258..1833
+value: exists
+source_ids: src-wikidata-q1164500
+confidence: single_source
+---
+
+fact_id: fact-q173065-name
+subject_id: title-q173065
+claim_kind: name
+value: Kingdom of Naples
+source_ids: src-wikidata-q173065
+confidence: single_source
+---
+fact_id: fact-q173065-rank
+subject_id: title-q173065
+claim_kind: rank
+value: Kingdom
+source_ids: src-wikidata-q173065
+confidence: single_source
+---
+fact_id: fact-q173065-exists
+subject_id: title-q173065
+claim_kind: title_exists
+span: 1282..1816
+value: exists
+source_ids: src-wikidata-q173065
+confidence: single_source
+---
+
+fact_id: fact-q200262-name
+subject_id: title-q200262
+claim_kind: name
+value: Kingdom of Navarre
+source_ids: src-wikidata-q200262
+confidence: single_source
+---
+fact_id: fact-q200262-rank
+subject_id: title-q200262
+claim_kind: rank
+value: Kingdom
+source_ids: src-wikidata-q200262
+confidence: single_source
+---
+fact_id: fact-q200262-exists
+subject_id: title-q200262
+claim_kind: title_exists
+span: 1162..1841
+value: exists
+source_ids: src-wikidata-q200262
+confidence: single_source
+---
+
+fact_id: fact-q107299-name
+subject_id: title-q107299
+claim_kind: name
+value: Kingdom of Northumbria
+source_ids: src-wikidata-q107299
+confidence: single_source
+---
+fact_id: fact-q107299-rank
+subject_id: title-q107299
+claim_kind: rank
+value: Kingdom
+source_ids: src-wikidata-q107299
+confidence: single_source
+---
+fact_id: fact-q107299-exists
+subject_id: title-q107299
+claim_kind: title_exists
+span: 653..954
+value: exists
+source_ids: src-wikidata-q107299
+confidence: single_source
+---
+
+fact_id: fact-q2196956-name
+subject_id: title-q2196956
+claim_kind: name
+value: Kingdom of Norway
+source_ids: src-wikidata-q2196956
+confidence: single_source
+---
+fact_id: fact-q2196956-rank
+subject_id: title-q2196956
+claim_kind: rank
+value: Kingdom
+source_ids: src-wikidata-q2196956
+confidence: single_source
+---
+fact_id: fact-q2196956-exists
+subject_id: title-q2196956
+claim_kind: title_exists
+span: 872..1397
+value: exists
+source_ids: src-wikidata-q2196956
+confidence: single_source
+---
+
+fact_id: fact-q2597352-name
+subject_id: title-q2597352
+claim_kind: name
+value: Kingdom of Norway
+source_ids: src-wikidata-q2597352
+confidence: single_source
+---
+fact_id: fact-q2597352-rank
+subject_id: title-q2597352
+claim_kind: rank
+value: Kingdom
+source_ids: src-wikidata-q2597352
+confidence: single_source
+---
+fact_id: fact-q2597352-exists
+subject_id: title-q2597352
+claim_kind: title_exists
+span: 1814..1814
+value: exists
+source_ids: src-wikidata-q2597352
+confidence: single_source
+---
+
+fact_id: fact-q3446210-name
+subject_id: title-q3446210
+claim_kind: name
+value: Kingdom of Pamplona
+source_ids: src-wikidata-q3446210
+confidence: single_source
+---
+fact_id: fact-q3446210-rank
+subject_id: title-q3446210
+claim_kind: rank
+value: Kingdom
+source_ids: src-wikidata-q3446210
+confidence: single_source
+---
+fact_id: fact-q3446210-exists
+subject_id: title-q3446210
+claim_kind: title_exists
+span: 824..1162
+value: exists
+source_ids: src-wikidata-q3446210
+confidence: single_source
+---
+
+fact_id: fact-q1649871-name
+subject_id: title-q1649871
+claim_kind: name
+value: Kingdom of Poland
+source_ids: src-wikidata-q1649871
+confidence: single_source
+---
+fact_id: fact-q1649871-rank
+subject_id: title-q1649871
+claim_kind: rank
+value: Kingdom
+source_ids: src-wikidata-q1649871
+confidence: single_source
+---
+fact_id: fact-q1649871-exists
+subject_id: title-q1649871
+claim_kind: title_exists
+span: 1386..1569
+value: exists
+source_ids: src-wikidata-q1649871
+confidence: single_source
+---
+
+fact_id: fact-q696908-name
+subject_id: title-q696908
+claim_kind: name
+value: Kingdom of Poland
+source_ids: src-wikidata-q696908
+confidence: single_source
+---
+fact_id: fact-q696908-rank
+subject_id: title-q696908
+claim_kind: rank
+value: Kingdom
+source_ids: src-wikidata-q696908
+confidence: single_source
+---
+fact_id: fact-q696908-exists
+subject_id: title-q696908
+claim_kind: title_exists
+span: 1916..1918
+value: exists
+source_ids: src-wikidata-q696908
+confidence: single_source
+---
+
+fact_id: fact-q8890160-name
+subject_id: title-q8890160
+claim_kind: name
+value: Kingdom of Poland
+source_ids: src-wikidata-q8890160
+confidence: single_source
+---
+fact_id: fact-q8890160-rank
+subject_id: title-q8890160
+claim_kind: rank
+value: Kingdom
+source_ids: src-wikidata-q8890160
+confidence: single_source
+---
+fact_id: fact-q8890160-exists
+subject_id: title-q8890160
+claim_kind: title_exists
+span: 1025..1569
+value: exists
+source_ids: src-wikidata-q8890160
+confidence: single_source
+---
+
+fact_id: fact-q11750128-name
+subject_id: title-q11750128
+claim_kind: name
+value: Kingdom of Poland
+source_ids: src-wikidata-q11750128
+confidence: single_source
+---
+fact_id: fact-q11750128-rank
+subject_id: title-q11750128
+claim_kind: rank
+value: Kingdom
+source_ids: src-wikidata-q11750128
+confidence: single_source
+---
+fact_id: fact-q11750128-exists
+subject_id: title-q11750128
+claim_kind: title_exists
+span: 1830..1831
+value: exists
+source_ids: src-wikidata-q11750128
+confidence: single_source
+---
+
+fact_id: fact-q45670-name
+subject_id: title-q45670
+claim_kind: name
+value: Kingdom of Portugal
+source_ids: src-wikidata-q45670
+confidence: single_source
+---
+fact_id: fact-q45670-rank
+subject_id: title-q45670
+claim_kind: rank
+value: Kingdom
+source_ids: src-wikidata-q45670
+confidence: single_source
+---
+fact_id: fact-q45670-exists
+subject_id: title-q45670
+claim_kind: title_exists
+span: 1139..1910
+value: exists
+source_ids: src-wikidata-q45670
+confidence: single_source
+---
+
+fact_id: fact-q769782-name
+subject_id: title-q769782
+claim_kind: name
+value: Kingdom of Powys
+source_ids: src-wikidata-q769782
+confidence: single_source
+---
+fact_id: fact-q769782-rank
+subject_id: title-q769782
+claim_kind: rank
+value: Kingdom
+source_ids: src-wikidata-q769782
+confidence: single_source
+---
+fact_id: fact-q769782-exists
+subject_id: title-q769782
+claim_kind: title_exists
+span: 500..1160
+value: exists
+source_ids: src-wikidata-q769782
+confidence: single_source
+---
+
+fact_id: fact-q633573-name
+subject_id: title-q633573
+claim_kind: name
+value: Kingdom of Rheged
+source_ids: src-wikidata-q633573
+confidence: single_source
+---
+fact_id: fact-q633573-rank
+subject_id: title-q633573
+claim_kind: rank
+value: Kingdom
+source_ids: src-wikidata-q633573
+confidence: single_source
+---
+fact_id: fact-q633573-exists
+subject_id: title-q633573
+claim_kind: title_exists
+span: 500..650
+value: exists
+source_ids: src-wikidata-q633573
+confidence: single_source
+---
+
+fact_id: fact-q203493-name
+subject_id: title-q203493
+claim_kind: name
+value: Kingdom of Romania
+source_ids: src-wikidata-q203493
+confidence: single_source
+---
+fact_id: fact-q203493-rank
+subject_id: title-q203493
+claim_kind: rank
+value: Kingdom
+source_ids: src-wikidata-q203493
+confidence: single_source
+---
+fact_id: fact-q203493-exists
+subject_id: title-q203493
+claim_kind: title_exists
+span: 1881..1947
+value: exists
+source_ids: src-wikidata-q203493
+confidence: single_source
+---
+
+fact_id: fact-q2577303-name
+subject_id: title-q2577303
+claim_kind: name
+value: Kingdom of Sardinia
+source_ids: src-wikidata-q2577303
+confidence: single_source
+---
+fact_id: fact-q2577303-rank
+subject_id: title-q2577303
+claim_kind: rank
+value: Kingdom
+source_ids: src-wikidata-q2577303
+confidence: single_source
+---
+fact_id: fact-q2577303-exists
+subject_id: title-q2577303
+claim_kind: title_exists
+span: 1720..1861
+value: exists
+source_ids: src-wikidata-q2577303
+confidence: single_source
+---
+
+fact_id: fact-q55599391-name
+subject_id: title-q55599391
+claim_kind: name
+value: Kingdom of Sardinia
+source_ids: src-wikidata-q55599391
+confidence: single_source
+---
+fact_id: fact-q55599391-rank
+subject_id: title-q55599391
+claim_kind: rank
+value: Kingdom
+source_ids: src-wikidata-q55599391
+confidence: single_source
+---
+fact_id: fact-q55599391-exists
+subject_id: title-q55599391
+claim_kind: title_exists
+span: 1324..1713
+value: exists
+source_ids: src-wikidata-q55599391
+confidence: single_source
+---
+
+fact_id: fact-q230791-name
+subject_id: title-q230791
+claim_kind: name
+value: Kingdom of Scotland
+source_ids: src-wikidata-q230791
+confidence: single_source
+---
+fact_id: fact-q230791-rank
+subject_id: title-q230791
+claim_kind: rank
+value: Kingdom
+source_ids: src-wikidata-q230791
+confidence: single_source
+---
+fact_id: fact-q230791-exists
+subject_id: title-q230791
+claim_kind: title_exists
+span: 843..1707
+value: exists
+source_ids: src-wikidata-q230791
+confidence: single_source
+---
+
+fact_id: fact-q2415003-name
+subject_id: title-q2415003
+claim_kind: name
+value: Kingdom of Serbia
+source_ids: src-wikidata-q2415003
+confidence: single_source
+---
+fact_id: fact-q2415003-rank
+subject_id: title-q2415003
+claim_kind: rank
+value: Kingdom
+source_ids: src-wikidata-q2415003
+confidence: single_source
+---
+fact_id: fact-q2415003-exists
+subject_id: title-q2415003
+claim_kind: title_exists
+span: 1217..1346
+value: exists
+source_ids: src-wikidata-q2415003
+confidence: single_source
+---
+
+fact_id: fact-q188586-name
+subject_id: title-q188586
+claim_kind: name
+value: Kingdom of Sicily
+source_ids: src-wikidata-q188586
+confidence: single_source
+---
+fact_id: fact-q188586-rank
+subject_id: title-q188586
+claim_kind: rank
+value: Kingdom
+source_ids: src-wikidata-q188586
+confidence: single_source
+---
+fact_id: fact-q188586-exists
+subject_id: title-q188586
+claim_kind: title_exists
+span: 1130..1816
+value: exists
+source_ids: src-wikidata-q188586
+confidence: single_source
+---
+
+fact_id: fact-q15238138-name
+subject_id: title-q15238138
+claim_kind: name
+value: Kingdom of Spain
+source_ids: src-wikidata-q15238138
+confidence: single_source
+---
+fact_id: fact-q15238138-rank
+subject_id: title-q15238138
+claim_kind: rank
+value: Kingdom
+source_ids: src-wikidata-q15238138
+confidence: single_source
+---
+fact_id: fact-q15238138-exists
+subject_id: title-q15238138
+claim_kind: title_exists
+span: 1814..1833
+value: exists
+source_ids: src-wikidata-q15238138
+confidence: single_source
+---
+
+fact_id: fact-q676184-name
+subject_id: title-q676184
+claim_kind: name
+value: Kingdom of Sussex
+source_ids: src-wikidata-q676184
+confidence: single_source
+---
+fact_id: fact-q676184-rank
+subject_id: title-q676184
+claim_kind: rank
+value: Kingdom
+source_ids: src-wikidata-q676184
+confidence: single_source
+---
+fact_id: fact-q676184-exists
+subject_id: title-q676184
+claim_kind: title_exists
+span: 477..825
+value: exists
+source_ids: src-wikidata-q676184
+confidence: single_source
+---
+
+fact_id: fact-q325461-name
+subject_id: title-q325461
+claim_kind: name
+value: Kingdom of Thessalonica
+source_ids: src-wikidata-q325461
+confidence: single_source
+---
+fact_id: fact-q325461-rank
+subject_id: title-q325461
+claim_kind: rank
+value: Kingdom
+source_ids: src-wikidata-q325461
+confidence: single_source
+---
+fact_id: fact-q325461-exists
+subject_id: title-q325461
+claim_kind: title_exists
+span: 1204..1224
+value: exists
+source_ids: src-wikidata-q325461
+confidence: single_source
+---
+
+fact_id: fact-q2301372-name
+subject_id: title-q2301372
+claim_kind: name
+value: Kingdom of Toledo
+source_ids: src-wikidata-q2301372
+confidence: single_source
+---
+fact_id: fact-q2301372-rank
+subject_id: title-q2301372
+claim_kind: rank
+value: Kingdom
+source_ids: src-wikidata-q2301372
+confidence: single_source
+---
+fact_id: fact-q2301372-exists
+subject_id: title-q2301372
+claim_kind: title_exists
+span: 1085..1833
+value: exists
+source_ids: src-wikidata-q2301372
+confidence: single_source
+---
+
+fact_id: fact-q142417-name
+subject_id: title-q142417
+claim_kind: name
+value: Kingdom of Valencia
+source_ids: src-wikidata-q142417
+confidence: single_source
+---
+fact_id: fact-q142417-rank
+subject_id: title-q142417
+claim_kind: rank
+value: Kingdom
+source_ids: src-wikidata-q142417
+confidence: single_source
+---
+fact_id: fact-q142417-exists
+subject_id: title-q142417
+claim_kind: title_exists
+span: 1238..1707
+value: exists
+source_ids: src-wikidata-q142417
+confidence: single_source
+---
+
+fact_id: fact-q105313-name
+subject_id: title-q105313
+claim_kind: name
+value: Kingdom of Wessex
+source_ids: src-wikidata-q105313
+confidence: single_source
+---
+fact_id: fact-q105313-rank
+subject_id: title-q105313
+claim_kind: rank
+value: Kingdom
+source_ids: src-wikidata-q105313
+confidence: single_source
+---
+fact_id: fact-q105313-exists
+subject_id: title-q105313
+claim_kind: title_exists
+span: 519..927
+value: exists
+source_ids: src-wikidata-q105313
+confidence: single_source
+---
+
+fact_id: fact-q56089236-name
+subject_id: title-q56089236
+claim_kind: name
+value: Kingdom of Western Georgia
+source_ids: src-wikidata-q56089236
+confidence: single_source
+---
+fact_id: fact-q56089236-rank
+subject_id: title-q56089236
+claim_kind: rank
+value: Kingdom
+source_ids: src-wikidata-q56089236
+confidence: single_source
+---
+fact_id: fact-q56089236-exists
+subject_id: title-q56089236
+claim_kind: title_exists
+span: 1259..1330
+value: exists
+source_ids: src-wikidata-q56089236
+confidence: single_source
+---
+
+fact_id: fact-q191077-name
+subject_id: title-q191077
+claim_kind: name
+value: Kingdom of Yugoslavia
+source_ids: src-wikidata-q191077
+confidence: single_source
+---
+fact_id: fact-q191077-rank
+subject_id: title-q191077
+claim_kind: rank
+value: Kingdom
+source_ids: src-wikidata-q191077
+confidence: single_source
+---
+fact_id: fact-q191077-exists
+subject_id: title-q191077
+claim_kind: title_exists
+span: 1929..1945
+value: exists
+source_ids: src-wikidata-q191077
+confidence: single_source
+---
+
+fact_id: fact-q13590051-name
+subject_id: title-q13590051
+claim_kind: name
+value: Kingdom of the Burgundians
+source_ids: src-wikidata-q13590051
+confidence: single_source
+---
+fact_id: fact-q13590051-rank
+subject_id: title-q13590051
+claim_kind: rank
+value: Kingdom
+source_ids: src-wikidata-q13590051
+confidence: single_source
+---
+fact_id: fact-q13590051-exists
+subject_id: title-q13590051
+claim_kind: title_exists
+span: 411..534
+value: exists
+source_ids: src-wikidata-q13590051
+confidence: single_source
+---
+
+fact_id: fact-q733799-name
+subject_id: title-q733799
+claim_kind: name
+value: Kingdom of the Hwicce
+source_ids: src-wikidata-q733799
+confidence: single_source
+---
+fact_id: fact-q733799-rank
+subject_id: title-q733799
+claim_kind: rank
+value: Kingdom
+source_ids: src-wikidata-q733799
+confidence: single_source
+---
+fact_id: fact-q733799-exists
+subject_id: title-q733799
+claim_kind: title_exists
+span: 577..780
+value: exists
+source_ids: src-wikidata-q733799
+confidence: single_source
+---
+
+fact_id: fact-q854415-name
+subject_id: title-q854415
+claim_kind: name
+value: Kingdom of the Lombards
+source_ids: src-wikidata-q854415
+confidence: single_source
+---
+fact_id: fact-q854415-rank
+subject_id: title-q854415
+claim_kind: rank
+value: Kingdom
+source_ids: src-wikidata-q854415
+confidence: single_source
+---
+fact_id: fact-q854415-exists
+subject_id: title-q854415
+claim_kind: title_exists
+span: 568..774
+value: exists
+source_ids: src-wikidata-q854415
+confidence: single_source
+---
+
+fact_id: fact-q1048918-name
+subject_id: title-q1048918
+claim_kind: name
+value: Kingdom of the Suebi
+source_ids: src-wikidata-q1048918
+confidence: single_source
+---
+fact_id: fact-q1048918-rank
+subject_id: title-q1048918
+claim_kind: rank
+value: Kingdom
+source_ids: src-wikidata-q1048918
+confidence: single_source
+---
+fact_id: fact-q1048918-exists
+subject_id: title-q1048918
+claim_kind: title_exists
+span: 411..585
+value: exists
+source_ids: src-wikidata-q1048918
+confidence: single_source
+---
+
+fact_id: fact-q751868-name
+subject_id: title-q751868
+claim_kind: name
+value: Landgraviate of Brabant
+source_ids: src-wikidata-q751868
+confidence: single_source
+---
+fact_id: fact-q751868-rank
+subject_id: title-q751868
+claim_kind: rank
+value: Duchy
+source_ids: src-wikidata-q751868
+confidence: single_source
+---
+fact_id: fact-q751868-exists
+subject_id: title-q751868
+claim_kind: title_exists
+span: 1085..1183
+value: exists
+source_ids: src-wikidata-q751868
+confidence: single_source
+---
+
+fact_id: fact-q695322-name
+subject_id: title-q695322
+claim_kind: name
+value: Landgraviate of Hesse
+source_ids: src-wikidata-q695322
+confidence: single_source
+---
+fact_id: fact-q695322-rank
+subject_id: title-q695322
+claim_kind: rank
+value: Duchy
+source_ids: src-wikidata-q695322
+confidence: single_source
+---
+fact_id: fact-q695322-exists
+subject_id: title-q695322
+claim_kind: title_exists
+span: 1264..1567
+value: exists
+source_ids: src-wikidata-q695322
+confidence: single_source
+---
+
+fact_id: fact-q693551-name
+subject_id: title-q693551
+claim_kind: name
+value: Landgraviate of Hesse-Darmstadt
+source_ids: src-wikidata-q693551
+confidence: single_source
+---
+fact_id: fact-q693551-rank
+subject_id: title-q693551
+claim_kind: rank
+value: Duchy
+source_ids: src-wikidata-q693551
+confidence: single_source
+---
+fact_id: fact-q693551-exists
+subject_id: title-q693551
+claim_kind: title_exists
+span: 1567..1806
+value: exists
+source_ids: src-wikidata-q693551
+confidence: single_source
+---
+
+fact_id: fact-q168651-name
+subject_id: title-q168651
+claim_kind: name
+value: Landgraviate of Hesse-Kassel
+source_ids: src-wikidata-q168651
+confidence: single_source
+---
+fact_id: fact-q168651-rank
+subject_id: title-q168651
+claim_kind: rank
+value: Duchy
+source_ids: src-wikidata-q168651
+confidence: single_source
+---
+fact_id: fact-q168651-exists
+subject_id: title-q168651
+claim_kind: title_exists
+span: 1567..1803
+value: exists
+source_ids: src-wikidata-q168651
+confidence: single_source
+---
+
+fact_id: fact-q673837-name
+subject_id: title-q673837
+claim_kind: name
+value: Landgraviate of Hesse-Marburg
+source_ids: src-wikidata-q673837
+confidence: single_source
+---
+fact_id: fact-q673837-rank
+subject_id: title-q673837
+claim_kind: rank
+value: Duchy
+source_ids: src-wikidata-q673837
+confidence: single_source
+---
+fact_id: fact-q673837-exists
+subject_id: title-q673837
+claim_kind: title_exists
+span: 1458..1604
+value: exists
+source_ids: src-wikidata-q673837
+confidence: single_source
+---
+
+fact_id: fact-q58942549-name
+subject_id: title-q58942549
+claim_kind: name
+value: Landgraviate of Lower Alsace
+source_ids: src-wikidata-q58942549
+confidence: single_source
+---
+fact_id: fact-q58942549-rank
+subject_id: title-q58942549
+claim_kind: rank
+value: Duchy
+source_ids: src-wikidata-q58942549
+confidence: single_source
+---
+fact_id: fact-q58942549-exists
+subject_id: title-q58942549
+claim_kind: title_exists
+span: 1200..1700
+value: exists
+source_ids: src-wikidata-q58942549
+confidence: single_source
+---
+
+fact_id: fact-q178897-name
+subject_id: title-q178897
+claim_kind: name
+value: Latin Empire
+source_ids: src-wikidata-q178897
+confidence: single_source
+---
+fact_id: fact-q178897-rank
+subject_id: title-q178897
+claim_kind: rank
+value: Empire
+source_ids: src-wikidata-q178897
+confidence: single_source
+---
+fact_id: fact-q178897-exists
+subject_id: title-q178897
+claim_kind: title_exists
+span: 1204..1261
+value: exists
+source_ids: src-wikidata-q178897
+confidence: single_source
+---
+
+fact_id: fact-q6673921-name
+subject_id: title-q6673921
+claim_kind: name
+value: Lotharingia
+source_ids: src-wikidata-q6673921
+confidence: single_source
+---
+fact_id: fact-q6673921-rank
+subject_id: title-q6673921
+claim_kind: rank
+value: Duchy
+source_ids: src-wikidata-q6673921
+confidence: single_source
+---
+fact_id: fact-q6673921-exists
+subject_id: title-q6673921
+claim_kind: title_exists
+span: 855..959
+value: exists
+source_ids: src-wikidata-q6673921
+confidence: single_source
+---
+
+fact_id: fact-q660393-name
+subject_id: title-q660393
+claim_kind: name
+value: Lower Lotharingia
+source_ids: src-wikidata-q660393
+confidence: single_source
+---
+fact_id: fact-q660393-rank
+subject_id: title-q660393
+claim_kind: rank
+value: Duchy
+source_ids: src-wikidata-q660393
+confidence: single_source
+---
+fact_id: fact-q660393-exists
+subject_id: title-q660393
+claim_kind: title_exists
+span: 959..1190
+value: exists
+source_ids: src-wikidata-q660393
+confidence: single_source
+---
+
+fact_id: fact-q83958-name
+subject_id: title-q83958
+claim_kind: name
+value: Macedonia
+source_ids: src-wikidata-q83958
+confidence: single_source
+---
+fact_id: fact-q83958-rank
+subject_id: title-q83958
+claim_kind: rank
+value: Kingdom
+source_ids: src-wikidata-q83958
+confidence: single_source
+---
+fact_id: fact-q83958-exists
+subject_id: title-q83958
+claim_kind: title_exists
+span: -808..-167
+value: exists
+source_ids: src-wikidata-q83958
+confidence: single_source
+---
+
+fact_id: fact-q426488-name
+subject_id: title-q426488
+claim_kind: name
+value: March of Turin
+source_ids: src-wikidata-q426488
+confidence: single_source
+---
+fact_id: fact-q426488-rank
+subject_id: title-q426488
+claim_kind: rank
+value: Duchy
+source_ids: src-wikidata-q426488
+confidence: single_source
+---
+fact_id: fact-q426488-exists
+subject_id: title-q426488
+claim_kind: title_exists
+span: 964..1091
+value: exists
+source_ids: src-wikidata-q426488
+confidence: single_source
+---
+
+fact_id: fact-q1867844-name
+subject_id: title-q1867844
+claim_kind: name
+value: March of Tuscany
+source_ids: src-wikidata-q1867844
+confidence: single_source
+---
+fact_id: fact-q1867844-rank
+subject_id: title-q1867844
+claim_kind: rank
+value: Duchy
+source_ids: src-wikidata-q1867844
+confidence: single_source
+---
+fact_id: fact-q1867844-exists
+subject_id: title-q1867844
+claim_kind: title_exists
+span: 846..1197
+value: exists
+source_ids: src-wikidata-q1867844
+confidence: single_source
+---
+
+fact_id: fact-q283627-name
+subject_id: title-q283627
+claim_kind: name
+value: Margraviate of Austria
+source_ids: src-wikidata-q283627
+confidence: single_source
+---
+fact_id: fact-q283627-rank
+subject_id: title-q283627
+claim_kind: rank
+value: Duchy
+source_ids: src-wikidata-q283627
+confidence: single_source
+---
+fact_id: fact-q283627-exists
+subject_id: title-q283627
+claim_kind: title_exists
+span: 976..1156
+value: exists
+source_ids: src-wikidata-q283627
+confidence: single_source
+---
+
+fact_id: fact-q148499-name
+subject_id: title-q148499
+claim_kind: name
+value: Margraviate of Brandenburg
+source_ids: src-wikidata-q148499
+confidence: single_source
+---
+fact_id: fact-q148499-rank
+subject_id: title-q148499
+claim_kind: rank
+value: Duchy
+source_ids: src-wikidata-q148499
+confidence: single_source
+---
+fact_id: fact-q148499-exists
+subject_id: title-q148499
+claim_kind: title_exists
+span: 1157..1806
+value: exists
+source_ids: src-wikidata-q148499
+confidence: single_source
+---
+
+fact_id: fact-q170180-name
+subject_id: title-q170180
+claim_kind: name
+value: Margraviate of Meissen
+source_ids: src-wikidata-q170180
+confidence: single_source
+---
+fact_id: fact-q170180-rank
+subject_id: title-q170180
+claim_kind: rank
+value: Duchy
+source_ids: src-wikidata-q170180
+confidence: single_source
+---
+fact_id: fact-q170180-exists
+subject_id: title-q170180
+claim_kind: title_exists
+span: 965..1423
+value: exists
+source_ids: src-wikidata-q170180
+confidence: single_source
+---
+
+fact_id: fact-q2670751-name
+subject_id: title-q2670751
+claim_kind: name
+value: Margraviate of Moravia
+source_ids: src-wikidata-q2670751
+confidence: single_source
+---
+fact_id: fact-q2670751-rank
+subject_id: title-q2670751
+claim_kind: rank
+value: Duchy
+source_ids: src-wikidata-q2670751
+confidence: single_source
+---
+fact_id: fact-q2670751-exists
+subject_id: title-q2670751
+claim_kind: title_exists
+span: 1182..1918
+value: exists
+source_ids: src-wikidata-q2670751
+confidence: single_source
+---
+
+fact_id: fact-q552822-name
+subject_id: title-q552822
+claim_kind: name
+value: Mecklenburg-Gustrow
+source_ids: src-wikidata-q552822
+confidence: single_source
+---
+fact_id: fact-q552822-rank
+subject_id: title-q552822
+claim_kind: rank
+value: Duchy
+source_ids: src-wikidata-q552822
+confidence: single_source
+---
+fact_id: fact-q552822-exists
+subject_id: title-q552822
+claim_kind: title_exists
+span: 1520..1695
+value: exists
+source_ids: src-wikidata-q552822
+confidence: single_source
+---
+
+fact_id: fact-q2273304-name
+subject_id: title-q2273304
+claim_kind: name
+value: Moravian Serbia
+source_ids: src-wikidata-q2273304
+confidence: single_source
+---
+fact_id: fact-q2273304-rank
+subject_id: title-q2273304
+claim_kind: rank
+value: Duchy
+source_ids: src-wikidata-q2273304
+confidence: single_source
+---
+fact_id: fact-q2273304-exists
+subject_id: title-q2273304
+claim_kind: title_exists
+span: 1365..1403
+value: exists
+source_ids: src-wikidata-q2273304
+confidence: single_source
+---
+
+fact_id: fact-q736029-name
+subject_id: title-q736029
+claim_kind: name
+value: Nassau-Siegen
+source_ids: src-wikidata-q736029
+confidence: single_source
+---
+fact_id: fact-q736029-rank
+subject_id: title-q736029
+claim_kind: rank
+value: County
+source_ids: src-wikidata-q736029
+confidence: single_source
+---
+fact_id: fact-q736029-exists
+subject_id: title-q736029
+claim_kind: title_exists
+span: 1303..1743
+value: exists
+source_ids: src-wikidata-q736029
+confidence: single_source
+---
+
+fact_id: fact-q106577-name
+subject_id: title-q106577
+claim_kind: name
+value: Neustria
+source_ids: src-wikidata-q106577
+confidence: single_source
+---
+fact_id: fact-q106577-rank
+subject_id: title-q106577
+claim_kind: rank
+value: Kingdom
+source_ids: src-wikidata-q106577
+confidence: single_source
+---
+fact_id: fact-q106577-exists
+subject_id: title-q106577
+claim_kind: title_exists
+span: 511..977
+value: exists
+source_ids: src-wikidata-q106577
+confidence: single_source
+---
+
+fact_id: fact-q870517-name
+subject_id: title-q870517
+claim_kind: name
+value: Odrysian kingdom
+source_ids: src-wikidata-q870517
+confidence: single_source
+---
+fact_id: fact-q870517-rank
+subject_id: title-q870517
+claim_kind: rank
+value: Kingdom
+source_ids: src-wikidata-q870517
+confidence: single_source
+---
+fact_id: fact-q870517-exists
+subject_id: title-q870517
+claim_kind: title_exists
+span: -460..46
+value: exists
+source_ids: src-wikidata-q870517
+confidence: single_source
+---
+
+fact_id: fact-q191484-name
+subject_id: title-q191484
+claim_kind: name
+value: Old Great Bulgaria
+source_ids: src-wikidata-q191484
+confidence: single_source
+---
+fact_id: fact-q191484-rank
+subject_id: title-q191484
+claim_kind: rank
+value: Empire
+source_ids: src-wikidata-q191484
+confidence: single_source
+---
+fact_id: fact-q191484-exists
+subject_id: title-q191484
+claim_kind: title_exists
+span: 632..668
+value: exists
+source_ids: src-wikidata-q191484
+confidence: single_source
+---
+
+fact_id: fact-q435583-name
+subject_id: title-q435583
+claim_kind: name
+value: Old Swiss Confederacy
+source_ids: src-wikidata-q435583
+confidence: single_source
+---
+fact_id: fact-q435583-rank
+subject_id: title-q435583
+claim_kind: rank
+value: Empire
+source_ids: src-wikidata-q435583
+confidence: single_source
+---
+fact_id: fact-q435583-exists
+subject_id: title-q435583
+claim_kind: title_exists
+span: 1291..1798
+value: exists
+source_ids: src-wikidata-q435583
+confidence: single_source
+---
+
+fact_id: fact-q583038-name
+subject_id: title-q583038
+claim_kind: name
+value: Ostrogothic Kingdom
+source_ids: src-wikidata-q583038
+confidence: single_source
+---
+fact_id: fact-q583038-rank
+subject_id: title-q583038
+claim_kind: rank
+value: Kingdom
+source_ids: src-wikidata-q583038
+confidence: single_source
+---
+fact_id: fact-q583038-exists
+subject_id: title-q583038
+claim_kind: title_exists
+span: 493..553
+value: exists
+source_ids: src-wikidata-q583038
+confidence: single_source
+---
+
+fact_id: fact-q12560-name
+subject_id: title-q12560
+claim_kind: name
+value: Ottoman Empire
+source_ids: src-wikidata-q12560
+confidence: single_source
+---
+fact_id: fact-q12560-rank
+subject_id: title-q12560
+claim_kind: rank
+value: Empire
+source_ids: src-wikidata-q12560
+confidence: single_source
+---
+fact_id: fact-q12560-exists
+subject_id: title-q12560
+claim_kind: title_exists
+span: 1302..1922
+value: exists
+source_ids: src-wikidata-q12560
+confidence: single_source
+---
+
+fact_id: fact-q454436-name
+subject_id: title-q454436
+claim_kind: name
+value: Palatinate-Sulzbach
+source_ids: src-wikidata-q454436
+confidence: single_source
+---
+fact_id: fact-q454436-rank
+subject_id: title-q454436
+claim_kind: rank
+value: Duchy
+source_ids: src-wikidata-q454436
+confidence: single_source
+---
+fact_id: fact-q454436-exists
+subject_id: title-q454436
+claim_kind: title_exists
+span: 1557..1808
+value: exists
+source_ids: src-wikidata-q454436
+confidence: single_source
+---
+
+fact_id: fact-q701983-name
+subject_id: title-q701983
+claim_kind: name
+value: Palatinate-Zweibrucken
+source_ids: src-wikidata-q701983
+confidence: single_source
+---
+fact_id: fact-q701983-rank
+subject_id: title-q701983
+claim_kind: rank
+value: Empire
+source_ids: src-wikidata-q701983
+confidence: single_source
+---
+fact_id: fact-q701983-exists
+subject_id: title-q701983
+claim_kind: title_exists
+span: 1444..1801
+value: exists
+source_ids: src-wikidata-q701983
+confidence: single_source
+---
+
+fact_id: fact-q116080-name
+subject_id: title-q116080
+claim_kind: name
+value: Polish Underground State
+source_ids: src-wikidata-q116080
+confidence: single_source
+---
+fact_id: fact-q116080-rank
+subject_id: title-q116080
+claim_kind: rank
+value: Empire
+source_ids: src-wikidata-q116080
+confidence: single_source
+---
+fact_id: fact-q116080-exists
+subject_id: title-q116080
+claim_kind: title_exists
+span: 1939..1945
+value: exists
+source_ids: src-wikidata-q116080
+confidence: single_source
+---
+
+fact_id: fact-q172107-name
+subject_id: title-q172107
+claim_kind: name
+value: Polish-Lithuanian Commonwealth
+source_ids: src-wikidata-q172107
+confidence: single_source
+---
+fact_id: fact-q172107-rank
+subject_id: title-q172107
+claim_kind: rank
+value: Duchy
+source_ids: src-wikidata-q172107
+confidence: single_source
+---
+fact_id: fact-q172107-exists
+subject_id: title-q172107
+claim_kind: title_exists
+span: 1569..1795
+value: exists
+source_ids: src-wikidata-q172107
+confidence: single_source
+---
+
+fact_id: fact-q825902-name
+subject_id: title-q825902
+claim_kind: name
+value: Polish-Lithuanian union
+source_ids: src-wikidata-q825902
+confidence: single_source
+---
+fact_id: fact-q825902-rank
+subject_id: title-q825902
+claim_kind: rank
+value: Duchy
+source_ids: src-wikidata-q825902
+confidence: single_source
+---
+fact_id: fact-q825902-exists
+subject_id: title-q825902
+claim_kind: title_exists
+span: 1385..1569
+value: exists
+source_ids: src-wikidata-q825902
+confidence: single_source
+---
+
+fact_id: fact-q200464-name
+subject_id: title-q200464
+claim_kind: name
+value: Portuguese Empire
+source_ids: src-wikidata-q200464
+confidence: single_source
+---
+fact_id: fact-q200464-rank
+subject_id: title-q200464
+claim_kind: rank
+value: Empire
+source_ids: src-wikidata-q200464
+confidence: single_source
+---
+fact_id: fact-q200464-exists
+subject_id: title-q200464
+claim_kind: title_exists
+span: 1415..1999
+value: exists
+source_ids: src-wikidata-q200464
+confidence: single_source
+---
+
+fact_id: fact-q701614-name
+subject_id: title-q701614
+claim_kind: name
+value: Prince-Archbishopric of Salzburg
+source_ids: src-wikidata-q701614
+confidence: single_source
+---
+fact_id: fact-q701614-rank
+subject_id: title-q701614
+claim_kind: rank
+value: Duchy
+source_ids: src-wikidata-q701614
+confidence: single_source
+---
+fact_id: fact-q701614-exists
+subject_id: title-q701614
+claim_kind: title_exists
+span: 1278..1803
+value: exists
+source_ids: src-wikidata-q701614
+confidence: single_source
+---
+
+fact_id: fact-q173863-name
+subject_id: title-q173863
+claim_kind: name
+value: Prince-Bishopric of Augsburg
+source_ids: src-wikidata-q173863
+confidence: single_source
+---
+fact_id: fact-q173863-rank
+subject_id: title-q173863
+claim_kind: rank
+value: Duchy
+source_ids: src-wikidata-q173863
+confidence: single_source
+---
+fact_id: fact-q173863-exists
+subject_id: title-q173863
+claim_kind: title_exists
+span: 888..1803
+value: exists
+source_ids: src-wikidata-q173863
+confidence: single_source
+---
+
+fact_id: fact-q319586-name
+subject_id: title-q319586
+claim_kind: name
+value: Prince-Bishopric of Basel
+source_ids: src-wikidata-q319586
+confidence: single_source
+---
+fact_id: fact-q319586-rank
+subject_id: title-q319586
+claim_kind: rank
+value: Duchy
+source_ids: src-wikidata-q319586
+confidence: single_source
+---
+fact_id: fact-q319586-exists
+subject_id: title-q319586
+claim_kind: title_exists
+span: 1032..1803
+value: exists
+source_ids: src-wikidata-q319586
+confidence: single_source
+---
+
+fact_id: fact-q259511-name
+subject_id: title-q259511
+claim_kind: name
+value: Prince-Bishopric of Freising
+source_ids: src-wikidata-q259511
+confidence: single_source
+---
+fact_id: fact-q259511-rank
+subject_id: title-q259511
+claim_kind: rank
+value: Duchy
+source_ids: src-wikidata-q259511
+confidence: single_source
+---
+fact_id: fact-q259511-exists
+subject_id: title-q259511
+claim_kind: title_exists
+span: 1294..1803
+value: exists
+source_ids: src-wikidata-q259511
+confidence: single_source
+---
+
+fact_id: fact-q158835-name
+subject_id: title-q158835
+claim_kind: name
+value: Prince-Bishopric of Liege
+source_ids: src-wikidata-q158835
+confidence: single_source
+---
+fact_id: fact-q158835-rank
+subject_id: title-q158835
+claim_kind: rank
+value: Duchy
+source_ids: src-wikidata-q158835
+confidence: single_source
+---
+fact_id: fact-q158835-exists
+subject_id: title-q158835
+claim_kind: title_exists
+span: 985..1795
+value: exists
+source_ids: src-wikidata-q158835
+confidence: single_source
+---
+
+fact_id: fact-q650645-name
+subject_id: title-q650645
+claim_kind: name
+value: Prince-Bishopric of Minden
+source_ids: src-wikidata-q650645
+confidence: single_source
+---
+fact_id: fact-q650645-rank
+subject_id: title-q650645
+claim_kind: rank
+value: Duchy
+source_ids: src-wikidata-q650645
+confidence: single_source
+---
+fact_id: fact-q650645-exists
+subject_id: title-q650645
+claim_kind: title_exists
+span: 1180..1648
+value: exists
+source_ids: src-wikidata-q650645
+confidence: single_source
+---
+
+fact_id: fact-q3324486-name
+subject_id: title-q3324486
+claim_kind: name
+value: Prince-Bishopric of Montenegro
+source_ids: src-wikidata-q3324486
+confidence: single_source
+---
+fact_id: fact-q3324486-rank
+subject_id: title-q3324486
+claim_kind: rank
+value: Duchy
+source_ids: src-wikidata-q3324486
+confidence: single_source
+---
+fact_id: fact-q3324486-exists
+subject_id: title-q3324486
+claim_kind: title_exists
+span: 1516..1852
+value: exists
+source_ids: src-wikidata-q3324486
+confidence: single_source
+---
+
+fact_id: fact-q697254-name
+subject_id: title-q697254
+claim_kind: name
+value: Prince-Bishopric of Munster
+source_ids: src-wikidata-q697254
+confidence: single_source
+---
+fact_id: fact-q697254-rank
+subject_id: title-q697254
+claim_kind: rank
+value: Duchy
+source_ids: src-wikidata-q697254
+confidence: single_source
+---
+fact_id: fact-q697254-exists
+subject_id: title-q697254
+claim_kind: title_exists
+span: 1180..1802
+value: exists
+source_ids: src-wikidata-q697254
+confidence: single_source
+---
+
+fact_id: fact-q477035-name
+subject_id: title-q477035
+claim_kind: name
+value: Prince-Bishopric of Osnabruck
+source_ids: src-wikidata-q477035
+confidence: single_source
+---
+fact_id: fact-q477035-rank
+subject_id: title-q477035
+claim_kind: rank
+value: Duchy
+source_ids: src-wikidata-q477035
+confidence: single_source
+---
+fact_id: fact-q477035-exists
+subject_id: title-q477035
+claim_kind: title_exists
+span: 1225..1803
+value: exists
+source_ids: src-wikidata-q477035
+confidence: single_source
+---
+
+fact_id: fact-q649192-name
+subject_id: title-q649192
+claim_kind: name
+value: Prince-Bishopric of Paderborn
+source_ids: src-wikidata-q649192
+confidence: single_source
+---
+fact_id: fact-q649192-rank
+subject_id: title-q649192
+claim_kind: rank
+value: Duchy
+source_ids: src-wikidata-q649192
+confidence: single_source
+---
+fact_id: fact-q649192-exists
+subject_id: title-q649192
+claim_kind: title_exists
+span: 1281..1802
+value: exists
+source_ids: src-wikidata-q649192
+confidence: single_source
+---
+
+fact_id: fact-q771332-name
+subject_id: title-q771332
+claim_kind: name
+value: Prince-Bishopric of Strasbourg
+source_ids: src-wikidata-q771332
+confidence: single_source
+---
+fact_id: fact-q771332-rank
+subject_id: title-q771332
+claim_kind: rank
+value: Duchy
+source_ids: src-wikidata-q771332
+confidence: single_source
+---
+fact_id: fact-q771332-exists
+subject_id: title-q771332
+claim_kind: title_exists
+span: 982..1803
+value: exists
+source_ids: src-wikidata-q771332
+confidence: single_source
+---
+
+fact_id: fact-q328001-name
+subject_id: title-q328001
+claim_kind: name
+value: Prince-Bishopric of Toul
+source_ids: src-wikidata-q328001
+confidence: single_source
+---
+fact_id: fact-q328001-rank
+subject_id: title-q328001
+claim_kind: rank
+value: Duchy
+source_ids: src-wikidata-q328001
+confidence: single_source
+---
+fact_id: fact-q328001-exists
+subject_id: title-q328001
+claim_kind: title_exists
+span: 1048..1801
+value: exists
+source_ids: src-wikidata-q328001
+confidence: single_source
+---
+
+fact_id: fact-q1231403-name
+subject_id: title-q1231403
+claim_kind: name
+value: Prince-Bishopric of Trent
+source_ids: src-wikidata-q1231403
+confidence: single_source
+---
+fact_id: fact-q1231403-rank
+subject_id: title-q1231403
+claim_kind: rank
+value: Duchy
+source_ids: src-wikidata-q1231403
+confidence: single_source
+---
+fact_id: fact-q1231403-exists
+subject_id: title-q1231403
+claim_kind: title_exists
+span: 1027..1803
+value: exists
+source_ids: src-wikidata-q1231403
+confidence: single_source
+---
+
+fact_id: fact-q707767-name
+subject_id: title-q707767
+claim_kind: name
+value: Prince-Bishopric of Utrecht
+source_ids: src-wikidata-q707767
+confidence: single_source
+---
+fact_id: fact-q707767-rank
+subject_id: title-q707767
+claim_kind: rank
+value: Duchy
+source_ids: src-wikidata-q707767
+confidence: single_source
+---
+fact_id: fact-q707767-exists
+subject_id: title-q707767
+claim_kind: title_exists
+span: 1024..1528
+value: exists
+source_ids: src-wikidata-q707767
+confidence: single_source
+---
+
+fact_id: fact-q17015016-name
+subject_id: title-q17015016
+claim_kind: name
+value: Prince-Bishopric of Verdun
+source_ids: src-wikidata-q17015016
+confidence: single_source
+---
+fact_id: fact-q17015016-rank
+subject_id: title-q17015016
+claim_kind: rank
+value: Duchy
+source_ids: src-wikidata-q17015016
+confidence: single_source
+---
+fact_id: fact-q17015016-exists
+subject_id: title-q17015016
+claim_kind: title_exists
+span: 997..1552
+value: exists
+source_ids: src-wikidata-q17015016
+confidence: single_source
+---
+
+fact_id: fact-q506218-name
+subject_id: title-q506218
+claim_kind: name
+value: Prince-Bishopric of Warmia
+source_ids: src-wikidata-q506218
+confidence: single_source
+---
+fact_id: fact-q506218-rank
+subject_id: title-q506218
+claim_kind: rank
+value: Duchy
+source_ids: src-wikidata-q506218
+confidence: single_source
+---
+fact_id: fact-q506218-exists
+subject_id: title-q506218
+claim_kind: title_exists
+span: 1243..1772
+value: exists
+source_ids: src-wikidata-q506218
+confidence: single_source
+---
+
+fact_id: fact-q187035-name
+subject_id: title-q187035
+claim_kind: name
+value: Principality of Albania
+source_ids: src-wikidata-q187035
+confidence: single_source
+---
+fact_id: fact-q187035-rank
+subject_id: title-q187035
+claim_kind: rank
+value: Duchy
+source_ids: src-wikidata-q187035
+confidence: single_source
+---
+fact_id: fact-q187035-exists
+subject_id: title-q187035
+claim_kind: title_exists
+span: 1914..1925
+value: exists
+source_ids: src-wikidata-q187035
+confidence: single_source
+---
