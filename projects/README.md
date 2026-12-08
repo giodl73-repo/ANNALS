@@ -7,3 +7,5 @@
 | [LEXIS](../projects/lexis/) | [855f2559a839](https://github.com/giodl73-repo/LEXIS/commit/855f2559a83900ce160f523aa610d82d75ac1a47) |
 
 Each workspace preserves its own entry points, license, and evidence. Verify the project's original build, deployment, and downstream consumers before retiring the original repository.
+
+[Open the portfolio workbenches](https://giodl73-repo.github.io/NETWORK/?portfolio=annals) · [Project catalog data](catalog.json)

@@ -1,0 +1,30 @@
+{
+  "schema": "portfolio.project-catalog.v1",
+  "portfolio": "annals",
+  "projects": [
+    {
+      "id": "LUCIA",
+      "label": "Human Chronicle",
+      "path": "projects/lucia",
+      "source": "https://github.com/giodl73-repo/ANNALS/tree/main/projects/lucia",
+      "workbench": "https://giodl73-repo.github.io/LUCIA/",
+      "build": "https://github.com/giodl73-repo/ANNALS/blob/main/projects/lucia/browser/inspector/BUILD.md"
+    },
+    {
+      "id": "DUCHY",
+      "label": "Titles and territorial control",
+      "path": "projects/duchy",
+      "source": "https://github.com/giodl73-repo/ANNALS/tree/main/projects/duchy",
+      "workbench": null,
+      "build": "https://github.com/giodl73-repo/ANNALS/blob/main/projects/duchy/browser/timeline-workbench/BUILD.md"
+    },
+    {
+      "id": "LEXIS",
+      "label": "Language history",
+      "path": "projects/lexis",
+      "source": "https://github.com/giodl73-repo/ANNALS/tree/main/projects/lexis",
+      "workbench": null,
+      "build": "https://github.com/giodl73-repo/ANNALS/blob/main/projects/lexis/browser/lineage-workbench/BUILD.md"
+    }
+  ]
+}
