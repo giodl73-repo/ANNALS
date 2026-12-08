@@ -1,0 +1,2 @@
+import {defineConfig} from '@playwright/test';
+export default defineConfig({testDir:'tests',workers:1,timeout:120000,use:{headless:true,trace:'retain-on-failure'},webServer:process.env.LEXIS_URL?undefined:{command:`python -m http.server 8787 --directory "${process.env.LEXIS_SITE_DIR??'../../target/lineage-prototype'}" --bind 127.0.0.1`,url:'http://127.0.0.1:8787/LEXIS/',reuseExistingServer:false}});

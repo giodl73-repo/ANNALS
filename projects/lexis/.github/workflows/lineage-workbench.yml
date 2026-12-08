@@ -1,0 +1,92 @@
+name: Private lineage workbench artifact qualification
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  core:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      CARGO_TARGET_DIR: ${{ github.workspace }}/target/cargo
+    steps:
+      - name: Require private repository boundary
+        env:
+          REPO_PRIVATE: ${{ github.event.repository.private }}
+        run: test "$REPO_PRIVATE" = true
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+      - uses: dtolnay/rust-toolchain@1.95.0
+        with:
+          targets: wasm32-unknown-unknown
+          components: rustfmt, clippy
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: |
+            . -> target/cargo
+            browser/lineage-workbench -> ../../target/cargo
+      - name: Formatting and strict adapter lint
+        run: |
+          cargo fmt --all --check
+          cargo fmt --manifest-path browser/lineage-workbench/Cargo.toml -- --check
+          cargo clippy --manifest-path browser/lineage-workbench/Cargo.toml --all-targets --locked --no-deps -- -D warnings
+      - name: Current-state policy bridge
+        shell: pwsh
+        run: ./tests/check-current-state-boundary.ps1
+      - name: Install exact WASM tool
+        run: cargo install wasm-bindgen-cli --version 0.2.127 --locked
+      - name: Original native task, admission and actual WASM parity
+        run: python browser/lineage-workbench/build-preview.py --bindgen "$HOME/.cargo/bin/wasm-bindgen"
+      - name: Install pinned browser tools
+        working-directory: browser/lineage-workbench
+        run: |
+          npm ci --ignore-scripts
+          npx playwright install --with-deps chromium
+      - name: Own fixture, native graph and recovery browser checks
+        working-directory: browser/lineage-workbench
+        run: npm run test:browser
+      - name: Package complete exact source and original notices
+        run: |
+          python browser/lineage-workbench/package-private.py
+          python browser/lineage-workbench/verify-package.py
+      - name: Rebuild delivered source outside Git
+        run: python browser/lineage-workbench/verify-source.py --bindgen "$HOME/.cargo/bin/wasm-bindgen"
+      - name: Browser checks against final private package
+        working-directory: browser/lineage-workbench
+        env:
+          LEXIS_SITE_DIR: ../../target/lineage-release
+        run: npm run test:browser
+      - name: Recheck live private access before diagnostic upload
+        if: always()
+        id: delivery_guard
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          test "$(gh api "repos/$GITHUB_REPOSITORY" --jq '.private')" = true
+          echo "allowed=true" >> "$GITHUB_OUTPUT"
+      - uses: actions/upload-artifact@v7
+        with:
+          name: lineage-workbench-private-demo
+          path: target/lineage-release/
+          if-no-files-found: error
+      - uses: actions/upload-artifact@v7
+        if: always() && github.event.repository.private && steps.delivery_guard.outputs.allowed == 'true'
+        with:
+          name: lineage-workbench-core-qualification
+          include-hidden-files: true
+          path: |
+            browser/lineage-workbench/.cache/
+            browser/lineage-workbench/test-results/
+            target/lineage-prototype/LEXIS/
+          if-no-files-found: error

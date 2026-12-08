@@ -1,0 +1,9 @@
+/target/
+
+
+browser/lineage-workbench/.cache/
+**/__pycache__/
+
+browser/lineage-workbench/node_modules/
+browser/lineage-workbench/test-results/
+browser/lineage-workbench/playwright-report/
