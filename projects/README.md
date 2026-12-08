@@ -1,0 +1,9 @@
+# ANNALS project catalog
+
+| Imported project | Pinned source |
+| --- | --- |
+| [LUCIA](../projects/lucia/) | [f813ee7f636c](https://github.com/giodl73-repo/LUCIA/commit/f813ee7f636ca233fa9ab93846b1b93219c1e627) |
+| [DUCHY](../projects/duchy/) | [4b06cb889474](https://github.com/giodl73-repo/DUCHY/commit/4b06cb889474a5e64438c70da1438323128ee258) |
+| [LEXIS](../projects/lexis/) | [855f2559a839](https://github.com/giodl73-repo/LEXIS/commit/855f2559a83900ce160f523aa610d82d75ac1a47) |
+
+Each workspace preserves its own entry points, license, and evidence. Verify the project's original build, deployment, and downstream consumers before retiring the original repository.
