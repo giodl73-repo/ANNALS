@@ -14,7 +14,7 @@ jobs:
   build:
     runs-on: ubuntu-latest
     env:
-      CARGO_TARGET_DIR: ${{ runner.temp }}/lucia-build
+      CARGO_TARGET_DIR: ${{ github.workspace }}/target/lucia-build
     steps:
       - uses: actions/checkout@v4
         with:
@@ -39,7 +39,7 @@ jobs:
           echo '61d4a7dc85acfa0d2354ccc0b8361928c7e52a746d17f28ebaa795ed3dc1614a  /tmp/lucia-bindgen.tar.gz' | sha256sum --check
           tar -xzf /tmp/lucia-bindgen.tar.gz -C /tmp
       - name: Protect foundation and qualify native behavior
-        working-directory: ${ runner.temp }/lucia-source
+        working-directory: ${{ runner.temp }}/lucia-source
         run: |
           python browser/inspector/verify-foundation.py
           cargo fmt --check
@@ -54,7 +54,7 @@ jobs:
           cargo clippy --locked --manifest-path browser/inspector/Cargo.toml --all-targets -- -D warnings
           cargo clippy --locked --manifest-path browser/inspector/Cargo.toml --target wasm32-unknown-unknown --lib -- -D warnings
       - name: Build synthetic prototype and exact native controls
-        working-directory: ${ runner.temp }/lucia-source
+        working-directory: ${{ runner.temp }}/lucia-source
         run: |
           python browser/inspector/build-prototype.py --bindgen /tmp/wasm-bindgen-0.2.127-x86_64-unknown-linux-musl/wasm-bindgen
           python browser/inspector/verify-prototype.py
@@ -67,7 +67,7 @@ jobs:
           npx playwright install --with-deps chromium
           npm run test:pages
       - name: Independently rebuild corresponding software outside Git
-        working-directory: ${ runner.temp }/lucia-source
+        working-directory: ${{ runner.temp }}/lucia-source
         run: python browser/inspector/verify-source.py --site target/history-release/LUCIA --bindgen /tmp/wasm-bindgen-0.2.127-x86_64-unknown-linux-musl/wasm-bindgen
       - name: Preserve scoped synthetic prototype evidence
         if: success()
