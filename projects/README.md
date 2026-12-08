@@ -19,3 +19,11 @@ Each workspace preserves its own entry points, license, and evidence. Verify the
 Each workspace preserves its own entry points, license, and evidence. Verify the project's original build, deployment, and downstream consumers before retiring the original repository.
 
 RUINS validation accepted the complete publication packet and rejected the incomplete fixture.
+
+## Additional project imports
+
+| Imported project | Pinned source |
+| --- | --- |
+| [FONTES](../projects/fontes/) | [057dbb210129](https://github.com/giodl73-repo/FONTES/commit/057dbb21012960adf642c7f42fae45478bd8f075) |
+
+Each workspace preserves its own entry points, license, and evidence. Verify the project's original build, deployment, and downstream consumers before retiring the original repository.
