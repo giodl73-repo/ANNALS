@@ -41,6 +41,7 @@ jobs:
       - name: Protect foundation and qualify native behavior
         working-directory: ${{ runner.temp }}/lucia-source
         run: |
+          git fetch --no-tags https://github.com/giodl73-repo/LUCIA.git 29febdc9f141a32e8c917942e543228c90c7c4d8
           python browser/inspector/verify-foundation.py
           cargo fmt --check
           cargo test --locked --workspace
