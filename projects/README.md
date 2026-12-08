@@ -32,7 +32,7 @@ Each workspace preserves its own entry points, license, and evidence. Verify the
 
 | Project | Scope | Entry point |
 | --- | --- | --- |
-| [LUCIA](../projects/lucia/) | Human Chronicle | [Workbench](https://giodl73-repo.github.io/LUCIA/) |
+| [LUCIA](../projects/lucia/) | Human Chronicle | [Workbench](https://giodl73-repo.github.io/ANNALS/) |
 | [DUCHY](../projects/duchy/) | Titles and territorial control | Source |
 | [LEXIS](../projects/lexis/) | Language history | Source |
 | [RUINS](../projects/ruins/) | Fragmentary evidence and responsible reconstruction | Source |

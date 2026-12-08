@@ -13,3 +13,13 @@ The [review panel](../../../.roles/ROLE.md) owns release and contract decisions.
 ## FONTES intake
 
 Imported [FONTES](../../../projects/fontes/README.md) at source revision `057dbb21012960adf642c7f42fae45478bd8f075` and verified the exact source tree. Its documented identity and fetch-policy checks passed. Parsed 570 JSON files and 1 TOML files. The source catalog and permissions are available from the shared launcher.
+
+## LUCIA release
+
+ANNALS builds the exact imported LUCIA tree at
+`f813ee7f636ca233fa9ab93846b1b93219c1e627`. The build compares the original
+foundation, runs native and browser qualification, and independently
+rebuilds the scoped software outside Git. Both the
+[ANNALS workbench](https://giodl73-repo.github.io/ANNALS/) and the
+[original LUCIA URL](https://giodl73-repo.github.io/LUCIA/) ran WASM and
+exported matching comparison reports using the public example.
