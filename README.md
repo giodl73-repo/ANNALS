@@ -1,5 +1,9 @@
 # ANNALS
 
+**Project portfolio.** Historical research and source custody, including FONTES and RUINS. Projects include LUCIA, DUCHY, LEXIS, RUINS, FONTES. Start with the [project catalog](projects/README.md) for source and workbenches.
+
+[Project integration](PROJECT_INTEGRATION.md) · [Review roles](.roles/ROLE.md) · [License and source rights](LICENSE.md)
+
 Historical research on people, institutions, and language.
 
 Start with the [project catalog](projects/README.md) and [review panel](.roles/ROLE.md).

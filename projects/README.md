@@ -27,3 +27,13 @@ RUINS validation accepted the complete publication packet and rejected the incom
 | [FONTES](../projects/fontes/) | [057dbb210129](https://github.com/giodl73-repo/FONTES/commit/057dbb21012960adf642c7f42fae45478bd8f075) |
 
 Each workspace preserves its own entry points, license, and evidence. Verify the project's original build, deployment, and downstream consumers before retiring the original repository.
+
+## Current project entry points
+
+| Project | Scope | Entry point |
+| --- | --- | --- |
+| [LUCIA](../projects/lucia/) | Human Chronicle | [Workbench](https://giodl73-repo.github.io/LUCIA/) |
+| [DUCHY](../projects/duchy/) | Titles and territorial control | Source |
+| [LEXIS](../projects/lexis/) | Language history | Source |
+| [RUINS](../projects/ruins/) | Fragmentary evidence and responsible reconstruction | Source |
+| [FONTES](../projects/fontes/) | Educational source custody and reuse permissions | Source |
