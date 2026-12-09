@@ -32,3 +32,11 @@ allocations, deferred requirements, and review decisions. LEXIS records
 its existing foundation decisions and status documentation in VTRACE
 format. The same command reports zero structural errors. The historical
 LEXIS release hold and DUCHY deferral triggers remain in force.
+
+## Catalog membership validation
+
+On base eeaee49332b5938e660557a392a9c50b2c708240, the host enabled CHARTER structural membership
+validation. The Rust CLI reported passing membership for all
+5 projects. The host-owned acceptance entries point
+to the project entry points and carry task and recovery expectations.
+Project runtime and readiness evidence remain pending in the new records.
