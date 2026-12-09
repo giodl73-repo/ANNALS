@@ -23,3 +23,12 @@ rebuilds the scoped software outside Git. Both the
 [ANNALS workbench](https://giodl73-repo.github.io/ANNALS/) and the
 [original LUCIA URL](https://giodl73-repo.github.io/LUCIA/) ran WASM and
 exported matching comparison reports using the public example.
+
+## Structural audit follow-up
+
+On baseline 5cad5eb7836f3c1e4aa1887ccc2ade942857aeef, the Rust CHARTER check reported eight structural
+errors across DUCHY and LEXIS. DUCHY now indexes existing specification
+allocations, deferred requirements, and review decisions. LEXIS records
+its existing foundation decisions and status documentation in VTRACE
+format. The same command reports zero structural errors. The historical
+LEXIS release hold and DUCHY deferral triggers remain in force.

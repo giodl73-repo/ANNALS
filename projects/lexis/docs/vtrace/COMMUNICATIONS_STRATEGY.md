@@ -74,3 +74,9 @@ Work packages, pulses, and stage ledgers should communicate:
 COMMUNICATIONS_STRATEGY is settled for the foundation wave. No critical or
 major actionable role finding remains. REQUIREMENTS is the next VTRACE stage.
 
+
+## Documentation surface
+
+| Surface ID | Source IDs | Audience | User Question | Generated Docs | Cadence | Owner | Status |
+|---|---|---|---|---|---|---|---|
+| COMMS-STATUS-001 | MISSION.md / CONOPS.md / REQUIREMENTS.md | Portfolio maintainer | What does LEXIS own and what remains blocked? | [Current state](CURRENT_STATE.md) | On changes to evidence, scope or promotion gates | LEXIS maintainers | Controlled by the foundation communications policy |

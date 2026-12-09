@@ -30,3 +30,14 @@ Status: settled.
 ## Decision
 
 REVIEW_CHECKLISTS is settled for the foundation wave.
+
+## Foundation checkpoint decisions
+
+The checklist above retains the historical release hold. The gate below
+records the completed assessment of that hold.
+
+| Gate | Item | Required | Decision |
+|---|---|---|---|
+| Foundation | Mission, CONOPS, communications and specification | Yes | Pass |
+| Foundation | Draft specs, scenarios, fixtures, source custody, research, design, graph and test planning | Yes | Pass with risk |
+| Foundation | Document the release-readiness decision | Yes | Release hold recorded |
