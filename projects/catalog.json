@@ -35,6 +35,7 @@
     },
     {
       "id": "FONTES",
+      "review_panel": "host",
       "label": "Educational source custody and reuse permissions",
       "path": "projects/fontes",
       "source": "https://github.com/giodl73-repo/ANNALS/tree/main/projects/fontes",
