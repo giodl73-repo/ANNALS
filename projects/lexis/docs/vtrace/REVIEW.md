@@ -170,3 +170,10 @@ planning, not release-ready.
 
 REVIEW is settled for the foundation wave. The foundation VTRACE governance
 spine is complete.
+
+## Foundation review lanes
+
+| Lane | Required | Decision | Evidence |
+|---|---|---|---|
+| Governance and trace | Yes | Foundation trace settled | Foundation decision above and [review checklists](REVIEW_CHECKLISTS.md). |
+| Release-readiness assessment | Yes | Release hold recorded at the foundation checkpoint | Historical checklist and [current implementation status](CURRENT_STATE.md). |

@@ -26,3 +26,11 @@
 | CR-002 | Query answers must expose enough trace to diagnose why the answer was returned. | IF-004 through IF-007. | Tests and role review. |
 | CR-003 | Historical source rows must not copy restricted source data or commercial-game data. | Source-backed fixtures. | Source Custody review. |
 | CR-004 | Core lineage code must not absorb game mechanics without a later VTRACE gate. | Core model and query APIs. | Game Systems review. |
+
+## Deferred requirement trace
+
+| Requirement ID | Disposition | Revisit trigger |
+|---|---|---|
+| REQ-SRC-001 | Deferred to a source-custody work package | Before bulk non-seed European title intake |
+| REQ-MAP-001 | Deferred outside the lineage-query foundation | When visual maps or GIS source handling are needed |
+| REQ-GAME-001 | Deferred outside the lineage-query foundation | When a game consumer needs playable simulation |
