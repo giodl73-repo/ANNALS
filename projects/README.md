@@ -37,3 +37,5 @@ Each workspace preserves its own entry points, license, and evidence. Verify the
 | [LEXIS](../projects/lexis/) | Language history | Source |
 | [RUINS](../projects/ruins/) | Fragmentary evidence and responsible reconstruction | Source |
 | [FONTES](../projects/fontes/) | Educational source custody and reuse permissions | Source |
+
+[Open the ANNALS workflow](https://giodl73-repo.github.io/NETWORK/journeys.html#annals). Compare synthetic history to a profile and trace a finding to a declared record.
