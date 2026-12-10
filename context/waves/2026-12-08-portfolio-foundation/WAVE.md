@@ -40,3 +40,11 @@ validation. The Rust CLI reported passing membership for all
 5 projects. The host-owned acceptance entries point
 to the project entry points and carry task and recovery expectations.
 Project runtime and readiness evidence remain pending in the new records.
+
+## Reader entry points
+
+At base `3257b40a37499b08719940108076c478a1167ae3`, the root README explains
+what each historical project helps a reader investigate. In the public LUCIA
+inspector, chose **Load synthetic examples** and **Compare with profile**.
+The native result passed with one era, one person, one event, two reference
+entries, and zero findings. The screenshot records the browser result.
