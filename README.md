@@ -1,14 +1,33 @@
 # ANNALS
 
-**Project portfolio.** Historical research and source custody, including FONTES and RUINS. Projects include LUCIA, DUCHY, LEXIS, RUINS, FONTES. Start with the [project catalog](projects/README.md) for source and workbenches.
+How do you follow a person, institution, or word through records that were
+written at different times, for different purposes? ANNALS collects research
+projects that make those connections visible and keep a route back to the
+evidence.
 
-[Project integration](PROJECT_INTEGRATION.md) · [Review roles](.roles/ROLE.md) · [License and source rights](LICENSE.md)
+<a href="https://giodl73-repo.github.io/ANNALS/"><img src="docs/images/lucia-history-check.png" alt="LUCIA browser workbench showing a passing native comparison with one person, one event, and two references" width="840"></a>
 
-Historical research on people, institutions, and language.
+*The LUCIA inspector runs a Rust check on the bundled synthetic history.
+Select the image to load the examples and compare the history with a declared profile.*
 
-Start with the [project catalog](projects/README.md) and [review panel](.roles/ROLE.md).
+## Follow the kind of evidence you have
 
-[Common project and workbench contract](PROJECT_INTEGRATION.md)
+[LUCIA](projects/lucia/) works with people, eras, and events. Open the
+[history inspector](https://giodl73-repo.github.io/ANNALS/), choose **Load
+synthetic examples**, then choose **Compare with profile**. Inspect the
+findings and declared relationships. The check describes the record's
+structure, while its sources and historical interpretation remain available
+for separate review.
+
+[DUCHY](projects/duchy/) traces titles and territorial transfers. [LEXIS](projects/lexis/)
+follows language through attestations, borrowings, and shifts in sound and
+meaning. [RUINS](projects/ruins/) asks what can be reconstructed from damaged
+or fragmentary material. [FONTES](projects/fontes/) records where source
+authority comes from and what the terms permit a downstream project to reuse.
+
+The [project catalog](projects/README.md) has the source and workbench
+entry points. [Project integration](PROJECT_INTEGRATION.md) ·
+[Review roles](.roles/ROLE.md) · [License and source rights](LICENSE.md)
 
 ## Licensing
 
