@@ -48,3 +48,12 @@ what each historical project helps a reader investigate. In the public LUCIA
 inspector, chose **Load synthetic examples** and **Compare with profile**.
 The native result passed with one era, one person, one event, two reference
 entries, and zero findings. The screenshot records the browser result.
+
+## CHARTER workbench acceptance pilot
+
+On ANNALS base `28bef74c`, the [integration contract](../../../PROJECT_INTEGRATION.md#workbench-and-research-acceptance)
+adds evidence requirements for browser tasks and research source scope.
+[LUCIA](../../../projects/acceptance/lucia.md) records the unknown actor,
+invalid profile, and exact export recovery. [FONTES](../../../projects/acceptance/fontes.md)
+records the MIT 18.06 course and textbook custody boundary. All five
+projects passed native CHARTER membership and launcher catalog parity.

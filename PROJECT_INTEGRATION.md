@@ -17,3 +17,22 @@ For a cutover, pin the source tree, exercise the original project checks from th
 ## Shared operating rules
 
 Follow the [portfolio project-hosting standard](https://github.com/giodl73-repo/giodl73-repo/blob/main/docs/project-hosting-standard.md). Keep the [project index](projects/README.md), [catalog data](projects/catalog.json), and [review roles](.roles/ROLE.md) in sync. Record the validation command, source revision, result, and outstanding evidence for changed public contracts.
+
+## Workbench and research acceptance
+
+Apply [CHARTER's workbench contract](https://github.com/giodl73-repo/CHARTER/blob/main/contracts/workbenches.md)
+to browser releases. Record the public route, fixture, expected finding,
+tested revision, build receipt, commands, and observed evidence.
+
+- Open the launcher and standalone route at mobile width. Use the keyboard
+  to run a representative validation or comparison with the published runtime.
+- Exercise an invalid input and recovery. Check that stale downloads are
+  unavailable and compare the recovered export with the native result.
+- Record the origin and publication scope of the fixture and output.
+  For a historical claim, trace the relevant citation and reuse terms through
+  the owning source record. Report what the validator established and what
+  remains a matter for source and editorial review.
+
+The [LUCIA record](projects/acceptance/lucia.md) demonstrates the browser
+workflow. For a source-only project, use a reproducible claim, record
+inspection, or artifact build with its owning entry point and source rights.
