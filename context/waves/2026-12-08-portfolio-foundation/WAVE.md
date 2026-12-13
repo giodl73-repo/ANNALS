@@ -68,3 +68,10 @@ same-origin path and keeps existing inputs if the retry fails. A browser
 test forces the empty response before exercising the native comparison.
 ANNALS Pages builds and verifies the exact owned project tree and records
 the corresponding ANNALS source revision in the release receipt.
+
+## Repository acceptance evidence
+
+The [ANNALS acceptance record](../../../ACCEPTANCE.md) links the deployed LUCIA
+empty-response recovery at base `669dfc80` to the source receipt. The locked
+native comparison passed again. The [FONTES record](../../../projects/acceptance/fontes.md)
+records the course custody inspection and its in-memory failure and recovery.
