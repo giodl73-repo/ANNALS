@@ -57,3 +57,14 @@ adds evidence requirements for browser tasks and research source scope.
 invalid profile, and exact export recovery. [FONTES](../../../projects/acceptance/fontes.md)
 records the MIT 18.06 course and textbook custody boundary. All five
 projects passed native CHARTER membership and launcher catalog parity.
+
+## Live synthetic fixture recovery
+
+After ANNALS #5 deployed, the public LUCIA profile returned HTTP 200
+with zero bytes at its normal URL. The verified Pages artifact and the
+equivalent percent-encoded URL both contained the expected fixture.
+The browser retries an empty synthetic response once through the encoded
+same-origin path and keeps existing inputs if the retry fails. A browser
+test forces the empty response before exercising the native comparison.
+ANNALS Pages builds and verifies the exact owned project tree and records
+the corresponding ANNALS source revision in the release receipt.

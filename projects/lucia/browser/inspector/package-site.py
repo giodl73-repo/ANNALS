@@ -1,5 +1,5 @@
 """Stage exact corresponding software and complete notices from clean Git."""
-import hashlib,html,json,pathlib,shutil,subprocess,zipfile
+import hashlib,html,json,os,pathlib,re,shutil,subprocess,zipfile
 B=pathlib.Path(__file__).resolve().parent;R=B.parents[1];S=R/'target/history-release/LUCIA';P=R/'target/history-prototype/LUCIA'
 def run(*args):return subprocess.check_output(args,cwd=R)
 def sha(data):return hashlib.sha256(data).hexdigest()
@@ -47,6 +47,12 @@ for package in packages:
  for notice in package['notices']:legal.append('<p><a href="'+html.escape('../'+notice['path'])+'">'+html.escape(pathlib.PurePosixPath(notice['path']).name)+'</a></p>')
 (S/'licenses/index.html').parent.mkdir(exist_ok=True);(S/'licenses/index.html').write_bytes(('<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>LUCIA licenses</title><body>'+''.join(legal)+'</body></html>').encode())
 proof={'schema':'lucia.history-inspector-release.v1','commit':head,'repository':'https://github.com/giodl73-repo/LUCIA','native_entry':'29febdc9f141a32e8c917942e543228c90c7c4d8','source_scope':'Complete exact buildable software workspace and browser companion; NOT a full repository or chapter/manuscript archive. See SOURCE-SCOPE.md.','source_files':len(source),'source_zip_sha256':sha((S/'source.zip').read_bytes()),'wasm_sha256':sha((S/'pkg/lucia_history_inspector_bg.wasm').read_bytes()),'rustc':run('rustc','+1.95.0','-vV').decode().strip(),'wasm_bindgen':'0.2.127','dependency_groups':len(packages),'rust_notice_files':len(notices),'runtime_files':runtime,'limits':{'request_bytes':2097152,'history_bytes':262144,'compared_profile_bytes':131072,'report_bytes':2097152,'eras':32,'persons':256,'events':512,'reference_entries':2048,'actor_place_entries':4096,'framing_notes':128,'ignored_fields_per_input':1024,'interpreted_string_utf8_bytes':4096,'required_list_entries':512,'framing_patterns':128,'wasm_linear_memory_bytes':67108864},'budgets':{'runtime_bytes':2097152,'optional_source_zip_bytes':10485760,'site_bytes':26214400},'scope':'Declared structural checks only; no source/historical/causal/chapter/manuscript/board/rubric/generic-history approval. Paths remain inert. Native warnings/pass/hold/default/ignored-field behavior remains unchanged.','source_replay':'Rebuild outside Git with first-party paths inside extracted software, compare both complete target outcome sets separately and replay behavior; no cross-directory binary identity claim.'}
+owner=os.environ.get('ANNALS_SOURCE_REVISION')
+if owner:
+ assert re.fullmatch(r'[0-9a-f]{40}',owner),owner
+ tree=run('git','rev-parse','HEAD^{tree}').decode().strip()
+ assert tree==run('git','rev-parse',owner+':projects/lucia').decode().strip(),'ANNALS owner tree differs from staged LUCIA tree'
+ proof.update(annals_revision=owner,source_tree=tree,source='https://github.com/giodl73-repo/ANNALS/tree/'+owner+'/projects/lucia')
 write(S/'provenance.json',proof);files=[{'path':p.relative_to(S).as_posix(),'bytes':p.stat().st_size,'sha256':sha(p.read_bytes())}for p in sorted(S.rglob('*'))if p.is_file()];runtime_bytes=sum((S/p).stat().st_size for p in runtime)
 assert runtime_bytes<=2097152 and (S/'source.zip').stat().st_size<=10485760 and sum(p['bytes']for p in files)<=26214400
 write(S/'inventory.json',{'commit':head,'runtime_bytes':runtime_bytes,'files':files,'bytes_excluding_inventory':sum(p['bytes']for p in files)})
