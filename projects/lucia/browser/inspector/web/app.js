@@ -112,9 +112,24 @@ for(const slot of ["history","profile"]){
   $(slot).ondragover=e=>e.preventDefault();$(slot).ondrop=e=>{e.preventDefault();openFile(slot,e.dataTransfer.files[0]);};
   $(slot).addEventListener("paste",e=>{const field=$(slot),pasted=e.clipboardData?.getData("text/plain")||"",next=field.value.slice(0,field.selectionStart)+pasted+field.value.slice(field.selectionEnd);if(byteLength(next)>limits[slot]){e.preventDefault();say("Browser refusal: "+slot+" paste would exceed its byte limit. Current inputs retained.");}});
 }
+async function readExample(name){
+  const response=await fetch(name);
+  if(!response.ok)throw new Error("Synthetic example unavailable.");
+  let text=await response.text();
+  if(!text.trim()){
+    // The same Pages file can be reachable through an equivalent encoded path
+    // when an edge cache serves an empty response for the normal spelling.
+    const encoded="%"+name.charCodeAt(0).toString(16)+name.slice(1);
+    const retry=await fetch(encoded,{cache:"reload"});
+    if(!retry.ok)throw new Error("Synthetic example unavailable.");
+    text=await retry.text();
+  }
+  if(!text.trim())throw new Error("Synthetic example was empty.");
+  return text;
+}
 async function examples(){
   const token=++exampleToken,rev=revision;reads.history++;reads.profile++;
-  try{const responses=await Promise.all([fetch("example-history.json"),fetch("example-profile.json")]);if(responses.some(r=>!r.ok))throw new Error("Synthetic example unavailable.");const[h,p]=await Promise.all(responses.map(r=>r.text()));if(token!==exampleToken||rev!==revision)return;$("history").value=h;$("profile").value=p;changed();if(ready)say("Synthetic inputs loaded. Inspect or compare them.");}
+  try{const[h,p]=await Promise.all([readExample("example-history.json"),readExample("example-profile.json")]);if(token!==exampleToken||rev!==revision)return;$("history").value=h;$("profile").value=p;changed();if(ready)say("Synthetic inputs loaded. Inspect or compare them.");}
   catch(error){if(token===exampleToken)say(String(error)+" Current inputs retained.");}
 }
 $("restart").onclick=start;$("example").onclick=examples;$("validate").onclick=()=>run("validate");$("compare").onclick=()=>run("compare");$("era").onchange=()=>{if(accepted)showEra(Number($("era").value));};

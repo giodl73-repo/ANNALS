@@ -7,7 +7,10 @@ const profile=JSON.parse(fs.readFileSync(new URL("../web/example-profile.json",i
 async function ready(page){await page.goto("./");await expect(page.locator("#compare")).toBeEnabled();await expect(page.locator("#history")).not.toHaveValue("");await expect(page.locator("#profile")).not.toHaveValue("");}
 
 test("actual worker repeats all native controls with exact input hashes",async({page})=>{
- test.setTimeout(90000);await ready(page);
+ test.setTimeout(90000);
+ await page.route("**/example-profile.json",route=>route.fulfill({status:200,contentType:"application/json",body:""}));
+ await ready(page);
+ expect(JSON.parse(await page.locator("#profile").inputValue())).toEqual(profile);
  const outcomes=await page.evaluate(async(cases)=>{const worker=new Worker(new URL("worker.js",location.href),{type:"module"});await new Promise((resolve,reject)=>{worker.onmessage=({data})=>data.type==="ready"&&resolve();worker.onerror=reject;});let sequence=0;const run=text=>new Promise((resolve,reject)=>{const id=++sequence,timer=setTimeout(()=>reject(new Error("worker deadline")),10000);worker.onmessage=({data})=>{if(data.id!==id)return;clearTimeout(timer);if(data.type!=="result")reject(new Error(data.message));else resolve(data);};worker.postMessage({id,text});});const out=[];for(const c of cases){const a=await run(c.request),b=await run(c.request);if(a.report!==b.report)throw new Error("nonrepeatable output");out.push({request:c.request,response:JSON.parse(a.report),elapsedMs:a.elapsedMs});}worker.terminate();return out;},cases);
  const retained=outcomes.map(({request,response})=>({request,response}));fs.writeFileSync(".cache/wasm-cases.json",JSON.stringify(retained,null,2)+"\n");fs.writeFileSync(".cache/worker-timings.json",JSON.stringify(outcomes.map(({elapsedMs,response})=>({elapsedMs,kind:response.kind})),null,2)+"\n");expect(retained).toEqual(cases);
  if(process.env.LUCIA_BASE_URL)expect(retained).toEqual(JSON.parse(fs.readFileSync(".cache/hosted-wasm-cases.json","utf8")));
