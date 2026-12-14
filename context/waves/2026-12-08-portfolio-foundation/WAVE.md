@@ -75,3 +75,11 @@ The [ANNALS acceptance record](../../../ACCEPTANCE.md) links the deployed LUCIA
 empty-response recovery at base `669dfc80` to the source receipt. The locked
 native comparison passed again. The [FONTES record](../../../projects/acceptance/fontes.md)
 records the course custody inspection and its in-memory failure and recovery.
+
+## LUCIA launcher readiness
+
+The inspector completes a fixed synthetic Rust comparison before reporting
+engine readiness. The probe keeps the reader's inputs and downloads separate.
+The embedded browser check forces startup failure and an empty profile
+response, then verifies retry, comparison, malformed-profile handling, and
+exact report recovery. The source replay gate includes the new check.

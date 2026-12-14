@@ -7,7 +7,7 @@ tree="$(git -C "$root" rev-parse HEAD:projects/lucia)"
 original_tree="$(git -C "$root" rev-parse "$revision^{tree}")"
 
 if [[ "$tree" != "$original_tree" ]]; then
-    expected=$'browser/inspector/package-site.py\nbrowser/inspector/tests/prototype.spec.js\nbrowser/inspector/web/app.js'
+    expected=$'browser/inspector/package-site.py\nbrowser/inspector/tests/launcher-readiness.spec.js\nbrowser/inspector/tests/prototype.spec.js\nbrowser/inspector/verify-source.py\nbrowser/inspector/web/app.js\nbrowser/inspector/web/worker.js'
     changed="$(git -C "$root" diff --name-only "$original_tree" "$tree")"
     if [[ "$changed" != "$expected" ]]; then
         echo "Unexpected files in ANNALS-owned LUCIA tree: $changed" >&2
