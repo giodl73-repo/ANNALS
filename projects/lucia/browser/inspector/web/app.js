@@ -2,6 +2,12 @@ const $=id=>document.getElementById(id);
 const limits={history:262144,profile:131072};
 const originals={history:null,profile:null},reads={history:0,profile:0};
 let worker,generation=0,revision=0,sequence=0,exampleToken=0,ready=false,pending=null,accepted=null,startTimer,requestTimer;
+let launcherState;
+function reportLauncherState(state){
+  if(window.parent===window||launcherState===state)return;
+  launcherState=state;
+  window.parent.postMessage({type:"portfolio.workbench.status.v1",project:"LUCIA",state},location.origin);
+}
 const byteLength=text=>new TextEncoder().encode(text).byteLength;
 const say=text=>{$("status").textContent=text;};
 function buttons(disabled){$("validate").disabled=disabled;$("compare").disabled=disabled;}
@@ -14,7 +20,7 @@ function stop(){
   if(worker){worker.onmessage=null;worker.onerror=null;worker.terminate();}
   worker=null;ready=false;pending=null;buttons(true);
 }
-function fail(message){stop();clearResult();say(message+" Inputs retained. Restart the engine to retry.");}
+function fail(message){stop();clearResult();say(message+" Inputs retained. Restart the engine to retry.");reportLauncherState("error");}
 function start(){
   stop();clearResult();const g=++generation;
   try{worker=new Worker(new URL("worker.js",import.meta.url),{type:"module"});}
@@ -28,7 +34,7 @@ function start(){
     if(data.type==="ready"){
       if(ready||pending)return;
       clearTimeout(startTimer);ready=true;buttons(false);
-      say("Rust engine ready. Inspect supplied records or compare the synthetic examples.");return;
+      say("Rust engine ready. Inspect supplied records or compare the synthetic examples.");reportLauncherState("ready");return;
     }
     if(!pending||data.id!==pending.id||pending.revision!==revision)return;
     clearTimeout(requestTimer);const request=pending;pending=null;buttons(!ready);
