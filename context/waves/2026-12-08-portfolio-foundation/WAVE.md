@@ -83,3 +83,10 @@ engine readiness. The probe keeps the reader's inputs and downloads separate.
 The embedded browser check forces startup failure and an empty profile
 response, then verifies retry, comparison, malformed-profile handling, and
 exact report recovery. The source replay gate includes the new check.
+
+## LUCIA historical citation acceptance
+
+On base `f70b44bd`, the [historical citation replay](../../../projects/acceptance/lucia.md#historical-citation-replay)
+traced the Rosetta Stone to British Museum object EA24 and recorded the
+reuse boundary in LUCIA's regional source notes. The locked native
+synthetic comparison returned a pass with zero findings.

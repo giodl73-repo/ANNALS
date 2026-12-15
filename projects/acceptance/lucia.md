@@ -25,3 +25,13 @@ Decision and open evidence: The locked native and browser-adapter test
 suites passed all seven tests. The fixture demonstrates structural and
 profile checks. Historical source authentication and interpretation remain
 with the research project.
+
+## Historical citation replay
+
+On base `f70b44bd94a64cd3fece1b023f33e3f09d92dbac`, traced the
+[Ptolemaic Egypt overview's Rosetta Stone citation](../lucia/regions/09-egypt-nile/ptolemaic-egypt/SOURCES.md#rosetta-stone-citation-and-reuse)
+to British Museum object EA24 and the museum exhibition guide. The guide
+supports the 196 BCE date, Ptolemy V context, and three-script decree.
+The project record documents the scope of the citation and the museum's
+item-specific reuse terms. The native fixture command above returned
+`status: pass` and an empty findings list for the synthetic input.
