@@ -28,10 +28,23 @@ with the research project.
 
 ## Historical citation replay
 
-On base `f70b44bd94a64cd3fece1b023f33e3f09d92dbac`, traced the
-[Ptolemaic Egypt overview's Rosetta Stone citation](../lucia/regions/09-egypt-nile/ptolemaic-egypt/SOURCES.md#rosetta-stone-citation-and-reuse)
-to British Museum object EA24 and the museum exhibition guide. The guide
-supports the 196 BCE date, Ptolemy V context, and three-script decree.
-The project record documents the scope of the citation and the museum's
-item-specific reuse terms. The native fixture command above returned
-`status: pass` and an empty findings list for the synthetic input.
+On ANNALS base `f70b44bd94a64cd3fece1b023f33e3f09d92dbac`, reviewed the
+[regional source list](../lucia/regions/09-egypt-nile/ptolemaic-egypt/SOURCES.md).
+The native fixture command above returned `status: pass` and an empty
+findings list for the synthetic input. All three locked history-core tests
+passed.
+
+## Rosetta Stone citation and reuse
+
+The British Museum identifies the stone as object EA24. Its exhibition
+guide dates the priestly decree to 196 BCE under Ptolemy V and describes
+its repetition in three scripts. This supports the date and the
+inscription description in the [overview](../lucia/regions/09-egypt-nile/ptolemaic-egypt/00-OVERVIEW.md). The overview's
+reading of the decree's political purpose remains editorial
+interpretation. [Collection record](https://www.britishmuseum.org/collection/object/Y_EA24)
+· [Exhibition guide, p. 43](https://www.britishmuseum.org/sites/default/files/2022-10/Hieroglyphs_unlocking_ancient_Egypt_large_print_guide_The_British_Museum_2.pdf#page=43)
+
+This citation publishes the object identifier, links, and an original
+summary. The museum applies CC BY-NC-SA 4.0 to material marked with that
+license. A future reproduction requires checking the terms for the
+specific image, transcription, or translation. [Museum copyright and permissions](https://www.britishmuseum.org/terms-use/copyright-and-permissions)

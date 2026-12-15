@@ -88,5 +88,5 @@ exact report recovery. The source replay gate includes the new check.
 
 On base `f70b44bd`, the [historical citation replay](../../../projects/acceptance/lucia.md#historical-citation-replay)
 traced the Rosetta Stone to British Museum object EA24 and recorded the
-reuse boundary in LUCIA's regional source notes. The locked native
+reuse boundary in LUCIA's host acceptance record. The locked native
 synthetic comparison returned a pass with zero findings.
