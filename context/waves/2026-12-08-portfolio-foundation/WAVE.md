@@ -90,3 +90,11 @@ On base `f70b44bd`, the [historical citation replay](../../../projects/acceptanc
 traced the Rosetta Stone to British Museum object EA24 and recorded the
 reuse boundary in LUCIA's host acceptance record. The locked native
 synthetic comparison returned a pass with zero findings.
+
+## DUCHY and LEXIS native archive replay
+
+At ANNALS `cca249e0`, [DUCHY](../../../projects/acceptance/duchy.md) replayed
+manifest inspection against the retained example and recovered after a missing
+path. [LEXIS](../../../projects/acceptance/lexis.md) generated and validated
+the accepted scribere fixture, reported the 115 retained invalid candidates,
+and recovered after attempting an absent fixture directory.
