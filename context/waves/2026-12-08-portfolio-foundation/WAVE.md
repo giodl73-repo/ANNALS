@@ -98,3 +98,14 @@ manifest inspection against the retained example and recovered after a missing
 path. [LEXIS](../../../projects/acceptance/lexis.md) generated and validated
 the accepted scribere fixture, reported the 115 retained invalid candidates,
 and recovered after attempting an absent fixture directory.
+
+## RUINS package and LUCIA delivery replay
+
+At `904dff54`, the [RUINS replay](../../../projects/acceptance/ruins.md)
+accepted the complete method package and rejected the incomplete fixture
+with 11 missing-file findings. Repeating the complete check reproduced
+the original JSON. The [LUCIA replay](../../../projects/acceptance/lucia.md)
+passed at mobile and desktop widths. Its WASM and scoped source archive
+matched the published receipt and all 34 scoped files matched the exact
+Git tree. All five ANNALS membership checks passed and CHARTER cleared
+four missing acceptance items.

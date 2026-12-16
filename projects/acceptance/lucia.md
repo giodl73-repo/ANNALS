@@ -48,3 +48,12 @@ This citation publishes the object identifier, links, and an original
 summary. The museum applies CC BY-NC-SA 4.0 to material marked with that
 license. A future reproduction requires checking the terms for the
 specific image, transcription, or translation. [Museum copyright and permissions](https://www.britishmuseum.org/terms-use/copyright-and-permissions)
+
+## Published runtime replay
+
+At ANNALS `904dff54e62e0818fb29a0e5d56ca05805294d26`, the
+[published receipt](https://giodl73-repo.github.io/ANNALS/provenance.json)
+identified the exact LUCIA tree. The live source ZIP and WASM matched the
+receipt digests. All 34 files in the declared software scope matched
+their Git blobs byte for byte. The public workflow passed at 390 × 844
+and 1280 × 900 CSS pixels using TRACKER's `scripts/check-workbench-ux.cjs`.
