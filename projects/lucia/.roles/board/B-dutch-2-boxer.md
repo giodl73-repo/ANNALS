@@ -1,5 +1,7 @@
 ---
 name: cr-boxer
+slug: b-dutch-2-boxer
+tier: board
 role: board
 culture: dutch-empire
 era: 01-de-gouden-eeuw, 02-rampjaar

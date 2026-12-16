@@ -1,5 +1,7 @@
 ---
 name: chapurukha-kusimba
+slug: b-swahili-3-kusimba
+tier: board
 version: "1.0"
 archetype: structural
 role: board

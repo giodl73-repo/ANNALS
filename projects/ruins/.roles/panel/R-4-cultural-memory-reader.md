@@ -1,3 +1,9 @@
+---
+name: "R-4 Cultural Memory Reader"
+slug: r-4-cultural-memory-reader
+tier: panel
+---
+
 # R-4 Cultural Memory Reader
 
 ## Lens

@@ -1,5 +1,7 @@
 ---
 name: diouf
+slug: b-wolof-3-diouf
+tier: board
 version: "1.0"
 archetype: structural
 role: board

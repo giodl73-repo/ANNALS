@@ -1,5 +1,7 @@
 ---
 name: beckman
+slug: b-hittite-2-beckman
+tier: board
 version: "1.0"
 archetype: structural
 role: board

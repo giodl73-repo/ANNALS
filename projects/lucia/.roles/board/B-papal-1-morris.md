@@ -1,5 +1,7 @@
 ---
 name: colin-morris
+slug: b-papal-1-morris
+tier: board
 version: "1.0"
 archetype: structural
 role: board

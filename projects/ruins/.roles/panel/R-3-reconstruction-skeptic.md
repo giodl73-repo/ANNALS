@@ -1,3 +1,9 @@
+---
+name: "R-3 Reconstruction Skeptic"
+slug: r-3-reconstruction-skeptic
+tier: panel
+---
+
 # R-3 Reconstruction Skeptic
 
 ## Lens

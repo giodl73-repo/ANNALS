@@ -1,5 +1,7 @@
 ---
 name: judgment-auditor
+slug: e-1-judgment-auditor
+tier: editorial
 version: "1.0"
 archetype: structural
 role: editorial

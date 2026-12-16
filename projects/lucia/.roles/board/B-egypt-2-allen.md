@@ -1,5 +1,7 @@
 ---
 name: james-allen
+slug: b-egypt-2-allen
+tier: board
 version: "1.0"
 archetype: structural
 role: board

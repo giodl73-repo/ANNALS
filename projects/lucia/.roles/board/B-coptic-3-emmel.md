@@ -1,5 +1,7 @@
 ---
 name: stephen-emmel
+slug: b-coptic-3-emmel
+tier: board
 version: "1.0"
 archetype: philological
 role: board

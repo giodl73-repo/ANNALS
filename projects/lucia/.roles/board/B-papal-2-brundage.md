@@ -1,5 +1,7 @@
 ---
 name: james-brundage
+slug: b-papal-2-brundage
+tier: board
 version: "1.0"
 archetype: structural
 role: board

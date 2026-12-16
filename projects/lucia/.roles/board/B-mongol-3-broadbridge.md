@@ -1,5 +1,7 @@
 ---
 name: anne-broadbridge
+slug: b-mongol-3-broadbridge
+tier: board
 version: "1.0"
 archetype: structural
 role: board

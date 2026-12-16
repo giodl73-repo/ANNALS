@@ -1,5 +1,7 @@
 ---
 name: piotrovsky
+slug: b-urartu-3-piotrovsky
+tier: board
 version: "1.0"
 archetype: structural
 role: board

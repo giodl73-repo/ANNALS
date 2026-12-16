@@ -1,5 +1,7 @@
 ---
 name: jerome-lewis
+slug: b-forest-2-lewis
+tier: board
 version: "1.0"
 archetype: domain
 role: board

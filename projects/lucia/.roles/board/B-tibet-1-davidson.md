@@ -1,5 +1,7 @@
 ---
 name: ronald-davidson
+slug: b-tibet-1-davidson
+tier: board
 version: "1.0"
 archetype: structural
 role: board

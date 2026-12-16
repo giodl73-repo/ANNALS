@@ -1,5 +1,7 @@
 ---
 name: keith-hopkins
+slug: b-roman-2-hopkins
+tier: board
 version: "1.0"
 archetype: structural
 role: board

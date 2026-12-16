@@ -1,5 +1,7 @@
 ---
 name: coe-archaeologist
+slug: b-maya-2-coe
+tier: board
 version: "1.0"
 archetype: structural
 role: board

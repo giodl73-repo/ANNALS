@@ -1,5 +1,7 @@
 ---
 name: amanda-podany
+slug: b-mitanni-1-podany
+tier: board
 version: "1.0"
 archetype: structural
 role: board

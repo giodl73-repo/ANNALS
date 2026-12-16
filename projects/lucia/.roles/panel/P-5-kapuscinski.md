@@ -1,5 +1,7 @@
 ---
 name: ryszard-kapuscinski
+slug: p-5-kapuscinski
+tier: panel
 version: "1.0"
 archetype: experiential
 role: panel

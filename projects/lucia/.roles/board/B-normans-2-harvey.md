@@ -1,5 +1,7 @@
 ---
 name: sally-harvey
+slug: b-normans-2-harvey
+tier: board
 chapter: norman-kingdoms-02-la-conquete
 role: board
 domain: Domesday Book, Norman land tenure, medieval survey methods

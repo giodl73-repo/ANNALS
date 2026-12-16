@@ -1,5 +1,7 @@
 ---
 name: valerie-hansen
+slug: b-3-silk-road
+tier: board
 version: "1.0"
 archetype: structural
 role: board

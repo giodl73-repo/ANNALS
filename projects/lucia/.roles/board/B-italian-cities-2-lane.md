@@ -1,5 +1,7 @@
 ---
 name: frederic-c-lane
+slug: b-italian-cities-2-lane
+tier: board
 version: "1.0"
 archetype: structural
 role: board

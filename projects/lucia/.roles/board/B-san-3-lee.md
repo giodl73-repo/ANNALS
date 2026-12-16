@@ -1,5 +1,7 @@
 ---
 name: lee
+slug: b-san-3-lee
+tier: board
 version: "1.0"
 archetype: structural
 role: board

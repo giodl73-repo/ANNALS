@@ -1,5 +1,7 @@
 ---
 name: laszlo-torok
+slug: b-meroe-2-torok
+tier: board
 version: "1.0"
 archetype: structural
 role: board

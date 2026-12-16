@@ -1,5 +1,7 @@
 ---
 name: ri-moore
+slug: b-hre-3-moore
+tier: board
 culture: holy-roman-empire
 era: investiture-controversy
 specialty: popular-reform-social-history

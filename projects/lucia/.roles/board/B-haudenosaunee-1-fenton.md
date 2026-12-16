@@ -1,5 +1,7 @@
 ---
 name: william-fenton
+slug: b-haudenosaunee-1-fenton
+tier: board
 version: "1.0"
 archetype: domain
 role: board

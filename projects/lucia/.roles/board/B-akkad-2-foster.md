@@ -1,5 +1,7 @@
 ---
 name: foster
+slug: b-akkad-2-foster
+tier: board
 version: "1.0"
 archetype: structural
 role: board

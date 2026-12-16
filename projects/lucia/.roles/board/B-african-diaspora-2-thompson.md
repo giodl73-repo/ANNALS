@@ -1,5 +1,7 @@
 ---
 name: robert-farris-thompson
+slug: b-african-diaspora-2-thompson
+tier: board
 role: board
 culture: african-diaspora
 expertise: African art and aesthetics in the Americas, Yoruba and Kongo cultural survivals, visual and performative traditions

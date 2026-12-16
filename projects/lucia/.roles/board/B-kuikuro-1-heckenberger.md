@@ -1,5 +1,7 @@
 ---
 name: michael-heckenberger
+slug: b-kuikuro-1-heckenberger
+tier: board
 version: "1.0"
 archetype: archaeological
 role: board

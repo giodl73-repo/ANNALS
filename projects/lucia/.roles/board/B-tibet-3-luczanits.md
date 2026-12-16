@@ -1,5 +1,7 @@
 ---
 name: christian-luczanits
+slug: b-tibet-3-luczanits
+tier: board
 version: "1.0"
 archetype: structural
 role: board

@@ -1,5 +1,7 @@
 ---
 name: westenholz
+slug: b-akkad-1-westenholz
+tier: board
 version: "1.0"
 archetype: structural
 role: board

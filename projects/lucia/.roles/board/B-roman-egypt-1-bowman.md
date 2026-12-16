@@ -1,5 +1,7 @@
 ---
 name: alan-bowman
+slug: b-roman-egypt-1-bowman
+tier: board
 version: "1.0"
 archetype: structural
 role: board

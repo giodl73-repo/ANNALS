@@ -1,5 +1,7 @@
 ---
 name: eileen-lustig
+slug: b-khmer-2-lustig
+tier: board
 version: "1.0"
 archetype: structural
 role: board

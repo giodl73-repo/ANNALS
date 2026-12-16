@@ -1,5 +1,7 @@
 ---
 name: willard-hanna
+slug: b-dutch-3-hanna
+tier: board
 role: board
 culture: dutch-empire
 era: 01-de-gouden-eeuw

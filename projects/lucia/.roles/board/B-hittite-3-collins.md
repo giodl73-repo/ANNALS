@@ -1,5 +1,7 @@
 ---
 name: collins
+slug: b-hittite-3-collins
+tier: board
 version: "1.0"
 archetype: structural
 role: board

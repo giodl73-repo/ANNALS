@@ -1,5 +1,7 @@
 ---
 name: halivni
+slug: b-jewish-1-halivni
+tier: board
 version: "1.0"
 archetype: structural
 role: board

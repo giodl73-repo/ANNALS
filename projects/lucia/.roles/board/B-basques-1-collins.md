@@ -1,5 +1,7 @@
 ---
 name: roger-collins
+slug: b-basques-1-collins
+tier: board
 version: "1.0"
 archetype: structural
 role: board

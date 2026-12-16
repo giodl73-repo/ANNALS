@@ -1,5 +1,7 @@
 ---
 name: lynne-guitar
+slug: b-taino-2-guitar
+tier: board
 version: "1.0"
 archetype: domain
 role: board

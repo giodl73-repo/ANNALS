@@ -1,5 +1,7 @@
 ---
 name: bahadur
+slug: b-girmit-2-bahadur
+tier: board
 version: "1.0"
 archetype: experiential
 role: board

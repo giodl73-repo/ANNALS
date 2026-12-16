@@ -1,5 +1,7 @@
 ---
 name: barry-kemp
+slug: b-egypt-3-kemp
+tier: board
 version: "1.0"
 archetype: structural
 role: board

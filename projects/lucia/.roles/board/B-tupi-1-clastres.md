@@ -1,5 +1,7 @@
 ---
 name: helene-clastres
+slug: b-tupi-1-clastres
+tier: board
 culture: tupi-guarani
 domain: prophetism, cosmology, Yvy Maraey tradition
 status: scholar

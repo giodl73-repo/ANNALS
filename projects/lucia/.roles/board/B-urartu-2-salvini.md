@@ -1,5 +1,7 @@
 ---
 name: salvini
+slug: b-urartu-2-salvini
+tier: board
 version: "1.0"
 archetype: structural
 role: board

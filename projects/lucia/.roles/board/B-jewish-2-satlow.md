@@ -1,5 +1,7 @@
 ---
 name: satlow
+slug: b-jewish-2-satlow
+tier: board
 version: "1.0"
 archetype: structural
 role: board

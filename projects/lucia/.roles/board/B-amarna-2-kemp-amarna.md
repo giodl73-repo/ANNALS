@@ -1,5 +1,7 @@
 ---
 name: barry-kemp-amarna
+slug: b-amarna-2-kemp-amarna
+tier: board
 version: "1.0"
 archetype: structural
 role: board

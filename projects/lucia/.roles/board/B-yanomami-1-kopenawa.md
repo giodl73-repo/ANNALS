@@ -1,5 +1,7 @@
 ---
 name: davi-kopenawa-albert
+slug: b-yanomami-1-kopenawa
+tier: board
 version: "1.0"
 archetype: domain
 role: board

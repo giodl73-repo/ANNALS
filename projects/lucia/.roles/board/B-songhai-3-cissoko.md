@@ -1,5 +1,7 @@
 ---
 name: cissoko
+slug: b-songhai-3-cissoko
+tier: board
 version: "1.0"
 archetype: structural
 role: board

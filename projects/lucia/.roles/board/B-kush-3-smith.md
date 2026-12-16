@@ -1,5 +1,7 @@
 ---
 name: stuart-tyson-smith
+slug: b-kush-3-smith
+tier: board
 version: "1.0"
 archetype: structural
 role: board

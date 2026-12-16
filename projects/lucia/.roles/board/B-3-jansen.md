@@ -1,5 +1,7 @@
 ---
 name: jansen
+slug: b-3-jansen
+tier: board
 version: "1.0"
 archetype: structural
 role: board

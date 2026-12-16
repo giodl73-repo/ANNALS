@@ -1,5 +1,7 @@
 ---
 name: susan-keech-mcintosh
+slug: b-soninke-3-mcintosh
+tier: board
 version: "1.0"
 archetype: structural
 role: board

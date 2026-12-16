@@ -1,5 +1,7 @@
 ---
 name: jose-polo-acuna
+slug: b-wayuu-1-polo-acuna
+tier: board
 role: board
 culture: wayuu
 era: great-cattle-era

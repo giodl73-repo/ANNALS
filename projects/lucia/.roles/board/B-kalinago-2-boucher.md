@@ -1,5 +1,7 @@
 ---
 name: philip-boucher
+slug: b-kalinago-2-boucher
+tier: board
 version: "1.0"
 archetype: domain
 role: board

@@ -1,5 +1,7 @@
 ---
 name: bruce-albert
+slug: b-yanomami-2-albert
+tier: board
 version: "1.0"
 archetype: domain
 role: board

@@ -1,5 +1,7 @@
 ---
 name: james-pritchett
+slug: b-lunda-3-pritchett
+tier: board
 version: "1.0"
 archetype: structural
 role: board

@@ -1,5 +1,7 @@
 ---
 name: timothy-may
+slug: b-mongol-1-may
+tier: board
 version: "1.0"
 archetype: structural
 role: board

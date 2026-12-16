@@ -1,5 +1,7 @@
 ---
 name: dorothy-thompson
+slug: b-ptolemaic-3-thompson
+tier: board
 version: "1.0"
 archetype: social-economic
 role: board

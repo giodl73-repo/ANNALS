@@ -1,5 +1,7 @@
 ---
 name: bryce
+slug: b-hittite-1-bryce
+tier: board
 version: "1.0"
 archetype: structural
 role: board

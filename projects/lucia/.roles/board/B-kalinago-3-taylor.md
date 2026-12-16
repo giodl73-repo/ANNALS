@@ -1,5 +1,7 @@
 ---
 name: douglas-taylor
+slug: b-kalinago-3-taylor
+tier: board
 version: "1.0"
 archetype: domain
 role: board

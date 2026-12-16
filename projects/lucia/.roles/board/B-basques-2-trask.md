@@ -1,5 +1,7 @@
 ---
 name: rl-trask
+slug: b-basques-2-trask
+tier: board
 version: "1.0"
 archetype: structural
 role: board

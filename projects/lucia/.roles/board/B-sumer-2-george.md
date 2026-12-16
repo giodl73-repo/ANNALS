@@ -1,5 +1,7 @@
 ---
 name: george
+slug: b-sumer-2-george
+tier: board
 version: "1.0"
 archetype: structural
 role: board

@@ -1,5 +1,7 @@
 ---
 name: gutas
+slug: b-abbasid-1-gutas
+tier: board
 version: "1.0"
 archetype: structural
 role: board

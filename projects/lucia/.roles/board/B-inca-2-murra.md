@@ -1,5 +1,7 @@
 ---
 name: john-murra
+slug: b-inca-2-murra
+tier: board
 version: "1.0"
 archetype: structural
 role: board

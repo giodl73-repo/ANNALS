@@ -1,5 +1,7 @@
 ---
 name: romila-thapar
+slug: b-maurya-1-thapar
+tier: board
 version: "1.0"
 archetype: structural
 role: board

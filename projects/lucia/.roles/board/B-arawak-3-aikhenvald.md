@@ -1,5 +1,7 @@
 ---
 name: alexandra-aikhenvald
+slug: b-arawak-3-aikhenvald
+tier: board
 status: living
 domain: Arawak linguistics, Amazonian language families
 era: All Arawak eras (linguistic evidence spans the full range)

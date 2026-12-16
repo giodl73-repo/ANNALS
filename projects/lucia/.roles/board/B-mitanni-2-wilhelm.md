@@ -1,5 +1,7 @@
 ---
 name: gernot-wilhelm
+slug: b-mitanni-2-wilhelm
+tier: board
 version: "1.0"
 archetype: structural
 role: board

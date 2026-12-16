@@ -1,5 +1,7 @@
 ---
 name: mary-beard
+slug: b-roman-1-beard
+tier: board
 version: "1.0"
 archetype: structural
 role: board

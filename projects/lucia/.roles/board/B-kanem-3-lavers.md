@@ -1,5 +1,7 @@
 ---
 name: lavers
+slug: b-kanem-3-lavers
+tier: board
 version: "1.0"
 archetype: structural
 role: board

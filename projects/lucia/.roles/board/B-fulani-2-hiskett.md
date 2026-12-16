@@ -1,5 +1,7 @@
 ---
 name: mervyn-hiskett
+slug: b-fulani-2-hiskett
+tier: board
 version: "1.0"
 archetype: structural
 role: board

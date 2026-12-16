@@ -1,5 +1,7 @@
 ---
 name: voice-keeper
+slug: e-2-voice-keeper
+tier: editorial
 version: "1.0"
 archetype: craft
 role: editorial

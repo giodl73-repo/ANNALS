@@ -1,5 +1,7 @@
 ---
 name: postgate
+slug: b-sumer-3-postgate
+tier: board
 version: "1.0"
 archetype: structural
 role: board

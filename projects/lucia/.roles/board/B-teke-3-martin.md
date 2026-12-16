@@ -1,5 +1,7 @@
 ---
 name: phyllis-martin
+slug: b-teke-3-martin
+tier: board
 role: board
 culture: teke
 expertise: loango-coast-atlantic-trade

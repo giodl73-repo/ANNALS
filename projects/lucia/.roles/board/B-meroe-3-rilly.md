@@ -1,5 +1,7 @@
 ---
 name: claude-rilly
+slug: b-meroe-3-rilly
+tier: board
 version: "1.0"
 archetype: structural
 role: board

@@ -1,5 +1,7 @@
 ---
 name: lewis-williams
+slug: b-san-1-lewis-williams
+tier: board
 version: "1.0"
 archetype: structural
 role: board

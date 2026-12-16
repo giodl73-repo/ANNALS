@@ -1,5 +1,7 @@
 ---
 name: angela-schottenhammer
+slug: b-chinese-overseas-3-schottenhammer
+tier: board
 version: "1.0"
 archetype: material
 role: board

@@ -1,5 +1,7 @@
 ---
 name: peter-brown
+slug: b-roman-3-brown
+tier: board
 version: "1.0"
 archetype: structural
 role: board

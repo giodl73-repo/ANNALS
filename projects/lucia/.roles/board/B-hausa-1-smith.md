@@ -1,5 +1,7 @@
 ---
 name: mg-smith
+slug: b-hausa-1-smith
+tier: board
 version: "1.0"
 archetype: structural
 role: board

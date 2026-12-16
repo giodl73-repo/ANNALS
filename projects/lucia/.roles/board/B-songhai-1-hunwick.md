@@ -1,5 +1,7 @@
 ---
 name: hunwick
+slug: b-songhai-1-hunwick
+tier: board
 version: "1.0"
 archetype: structural
 role: board

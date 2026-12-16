@@ -1,5 +1,7 @@
 ---
 name: charpin
+slug: b-babylon-1-charpin
+tier: board
 version: "1.0"
 archetype: structural
 role: board

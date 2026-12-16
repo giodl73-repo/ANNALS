@@ -1,5 +1,7 @@
 ---
 name: weh-stanner
+slug: b-aboriginal-1-stanner
+tier: board
 version: "1.0"
 archetype: structural
 role: board

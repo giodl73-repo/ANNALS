@@ -1,5 +1,7 @@
 ---
 name: femke-gaastra
+slug: b-dutch-1-gaastra
+tier: board
 role: board
 culture: dutch-empire
 era: all

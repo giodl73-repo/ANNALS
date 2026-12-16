@@ -1,5 +1,7 @@
 ---
 name: ewa-wipszycka
+slug: b-coptic-1-wipszycka
+tier: board
 version: "1.0"
 archetype: institutional
 role: board

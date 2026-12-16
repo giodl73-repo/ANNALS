@@ -1,5 +1,7 @@
 ---
 name: conrad
+slug: b-2-conrad
+tier: board
 version: "1.0"
 archetype: structural
 role: board

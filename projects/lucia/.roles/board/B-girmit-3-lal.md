@@ -1,5 +1,7 @@
 ---
 name: lal
+slug: b-girmit-3-lal
+tier: board
 version: "1.0"
 archetype: regional
 role: board

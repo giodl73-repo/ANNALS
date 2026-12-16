@@ -1,5 +1,7 @@
 ---
 name: barbara-tuchman
+slug: p-1-tuchman
+tier: panel
 version: "1.0"
 archetype: craft
 role: panel

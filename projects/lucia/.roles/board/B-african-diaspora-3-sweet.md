@@ -1,5 +1,7 @@
 ---
 name: james-sweet
+slug: b-african-diaspora-3-sweet
+tier: board
 role: board
 culture: african-diaspora
 expertise: African cultural practices in colonial Brazil, Candomblé origins, African healing traditions in the Americas

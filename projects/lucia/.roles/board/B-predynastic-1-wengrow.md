@@ -1,5 +1,7 @@
 ---
 name: david-wengrow
+slug: b-predynastic-1-wengrow
+tier: board
 version: "1.0"
 archetype: structural
 role: board

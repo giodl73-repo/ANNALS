@@ -109,3 +109,14 @@ passed at mobile and desktop widths. Its WASM and scoped source archive
 matched the published receipt and all 34 scoped files matched the exact
 Git tree. All five ANNALS membership checks passed and CHARTER cleared
 four missing acceptance items.
+
+## ANNALS role metadata qualification
+
+At `69d00bf4`, the role audit cleared 409 LUCIA and five RUINS
+advisories. Two hundred six LUCIA cards use the existing filename and
+folder identities. Five RUINS panel cards use the existing panel tier.
+The role diff contains only added metadata and frontmatter delimiters.
+The reviewed LUCIA tree is
+`7f3263e9afef224c49694992fed4ef15192a7185`. Pages stages that exact
+tree. Release source scope still follows the existing software allowlist.
+One LEXIS requirement-format advisory remains.

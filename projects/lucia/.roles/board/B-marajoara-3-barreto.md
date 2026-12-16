@@ -1,5 +1,7 @@
 ---
 name: cristiana-barreto
+slug: b-marajoara-3-barreto
+tier: board
 version: "1.0"
 archetype: structural
 role: board

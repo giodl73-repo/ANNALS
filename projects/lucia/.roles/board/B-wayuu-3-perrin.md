@@ -1,5 +1,7 @@
 ---
 name: michel-perrin
+slug: b-wayuu-3-perrin
+tier: board
 role: board
 culture: wayuu
 era: great-cattle-era

@@ -1,5 +1,7 @@
 ---
 name: mark-edward-lewis
+slug: b-1-tang-historian
+tier: board
 version: "1.0"
 archetype: structural
 role: board

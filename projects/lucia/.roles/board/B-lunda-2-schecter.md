@@ -1,5 +1,7 @@
 ---
 name: robert-schecter
+slug: b-lunda-2-schecter
+tier: board
 version: "1.0"
 archetype: structural
 role: board

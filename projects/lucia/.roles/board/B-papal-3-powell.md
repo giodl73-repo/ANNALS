@@ -1,5 +1,7 @@
 ---
 name: james-powell
+slug: b-papal-3-powell
+tier: board
 version: "1.0"
 archetype: structural
 role: board

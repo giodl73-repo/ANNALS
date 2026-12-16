@@ -1,5 +1,7 @@
 ---
 name: anna-roosevelt
+slug: b-marajoara-2-roosevelt
+tier: board
 version: "1.0"
 archetype: structural
 role: board

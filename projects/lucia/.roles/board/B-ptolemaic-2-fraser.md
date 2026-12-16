@@ -1,5 +1,7 @@
 ---
 name: peter-fraser
+slug: b-ptolemaic-2-fraser
+tier: board
 version: "1.0"
 archetype: cultural-intellectual
 role: board

@@ -1,5 +1,7 @@
 ---
 name: chinua-achebe
+slug: p-3-achebe
+tier: panel
 version: "1.0"
 archetype: craft
 role: panel

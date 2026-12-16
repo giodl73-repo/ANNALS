@@ -1,5 +1,7 @@
 ---
 name: barry
+slug: b-wolof-2-barry
+tier: board
 version: "1.0"
 archetype: structural
 role: board

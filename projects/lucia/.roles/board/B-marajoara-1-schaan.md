@@ -1,5 +1,7 @@
 ---
 name: denise-schaan
+slug: b-marajoara-1-schaan
+tier: board
 version: "1.0"
 archetype: structural
 role: board

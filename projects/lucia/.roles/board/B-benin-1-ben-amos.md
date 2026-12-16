@@ -1,5 +1,7 @@
 ---
 name: paula-girshick-ben-amos
+slug: b-benin-1-ben-amos
+tier: board
 version: "1.0"
 archetype: structural
 role: board

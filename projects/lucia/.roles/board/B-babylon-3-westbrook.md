@@ -1,5 +1,7 @@
 ---
 name: westbrook
+slug: b-babylon-3-westbrook
+tier: board
 version: "1.0"
 archetype: structural
 role: board

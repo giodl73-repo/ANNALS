@@ -1,5 +1,7 @@
 ---
 name: matras
+slug: b-romani-2-matras
+tier: board
 version: "1.0"
 archetype: structural
 role: board

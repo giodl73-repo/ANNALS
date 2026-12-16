@@ -1,5 +1,7 @@
 ---
 name: michalowski
+slug: b-akkad-3-michalowski
+tier: board
 version: "1.0"
 archetype: structural
 role: board

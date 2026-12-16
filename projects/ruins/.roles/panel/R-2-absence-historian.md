@@ -1,3 +1,9 @@
+---
+name: "R-2 Absence Historian"
+slug: r-2-absence-historian
+tier: panel
+---
+
 # R-2 Absence Historian
 
 ## Lens

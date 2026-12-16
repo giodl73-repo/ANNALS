@@ -1,5 +1,7 @@
 ---
 name: david-edwards
+slug: b-kush-2-edwards
+tier: board
 version: "1.0"
 archetype: structural
 role: board

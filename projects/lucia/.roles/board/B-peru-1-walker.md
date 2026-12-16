@@ -1,5 +1,7 @@
 ---
 name: charles-walker
+slug: b-peru-1-walker
+tier: board
 version: "1.0"
 archetype: narrative-historical
 role: board

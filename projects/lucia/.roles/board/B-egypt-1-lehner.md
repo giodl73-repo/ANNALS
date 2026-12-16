@@ -1,5 +1,7 @@
 ---
 name: mark-lehner
+slug: b-egypt-1-lehner
+tier: board
 version: "1.0"
 archetype: structural
 role: board

@@ -1,5 +1,7 @@
 ---
 name: compression-editor
+slug: e-3-compression-editor
+tier: editorial
 version: "1.0"
 archetype: craft
 role: editorial

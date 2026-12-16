@@ -1,5 +1,7 @@
 ---
 name: levtzion-ghana
+slug: b-ghana-1-levtzion
+tier: board
 version: "1.0"
 archetype: structural
 role: board

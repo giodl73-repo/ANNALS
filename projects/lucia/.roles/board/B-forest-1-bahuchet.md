@@ -1,5 +1,7 @@
 ---
 name: serge-bahuchet
+slug: b-forest-1-bahuchet
+tier: board
 version: "1.0"
 archetype: domain
 role: board

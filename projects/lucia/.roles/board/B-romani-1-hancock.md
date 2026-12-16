@@ -1,5 +1,7 @@
 ---
 name: hancock
+slug: b-romani-1-hancock
+tier: board
 version: "1.0"
 archetype: structural
 role: board

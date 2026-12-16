@@ -1,5 +1,7 @@
 ---
 name: peter-sharrock
+slug: b-khmer-3-sharrock
+tier: board
 version: "1.0"
 archetype: structural
 role: board

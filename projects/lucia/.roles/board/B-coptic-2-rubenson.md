@@ -1,5 +1,7 @@
 ---
 name: samuel-rubenson
+slug: b-coptic-2-rubenson
+tier: board
 version: "1.0"
 archetype: theological
 role: board
