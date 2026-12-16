@@ -1,5 +1,7 @@
 ---
 name: saliba
+slug: b-abbasid-2-saliba
+tier: board
 version: "1.0"
 archetype: structural
 role: board

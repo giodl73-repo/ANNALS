@@ -1,5 +1,7 @@
 ---
 name: skotnes
+slug: b-san-2-skotnes
+tier: board
 version: "1.0"
 archetype: structural
 role: board

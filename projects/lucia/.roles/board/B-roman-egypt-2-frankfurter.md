@@ -1,5 +1,7 @@
 ---
 name: david-frankfurter
+slug: b-roman-egypt-2-frankfurter
+tier: board
 version: "1.0"
 archetype: structural
 role: board

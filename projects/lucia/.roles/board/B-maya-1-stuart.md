@@ -1,5 +1,7 @@
 ---
 name: stuart-epigrapher
+slug: b-maya-1-stuart
+tier: board
 version: "1.0"
 archetype: structural
 role: board

@@ -1,5 +1,7 @@
 ---
 name: david-chandler
+slug: b-khmer-1-chandler
+tier: board
 version: "1.0"
 archetype: structural
 role: board

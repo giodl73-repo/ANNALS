@@ -1,5 +1,7 @@
 ---
 name: stan-hendrickx
+slug: b-predynastic-2-hendrickx
+tier: board
 version: "1.0"
 archetype: analytical
 role: board

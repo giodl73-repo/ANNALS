@@ -1,5 +1,7 @@
 ---
 name: daniel-richter
+slug: b-haudenosaunee-2-richter
+tier: board
 version: "1.0"
 archetype: domain
 role: board

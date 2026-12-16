@@ -1,5 +1,7 @@
 ---
 name: bill-gammage
+slug: b-aboriginal-2-gammage
+tier: board
 version: "1.0"
 archetype: structural
 role: board

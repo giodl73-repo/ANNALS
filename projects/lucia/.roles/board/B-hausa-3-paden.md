@@ -1,5 +1,7 @@
 ---
 name: john-paden
+slug: b-hausa-3-paden
+tier: board
 version: "1.0"
 archetype: experiential
 role: board

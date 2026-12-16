@@ -1,5 +1,7 @@
 ---
 name: jan-vansina
+slug: b-teke-1-vansina
+tier: board
 role: board
 culture: teke
 expertise: central-african-political-culture

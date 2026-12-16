@@ -1,5 +1,7 @@
 ---
 name: ramon-pane-scholar
+slug: b-taino-3-pane
+tier: board
 version: "1.0"
 archetype: domain
 role: board

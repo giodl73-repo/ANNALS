@@ -1,5 +1,7 @@
 ---
 name: conrad-ghana
+slug: b-ghana-3-conrad
+tier: board
 version: "1.0"
 archetype: structural
 role: board

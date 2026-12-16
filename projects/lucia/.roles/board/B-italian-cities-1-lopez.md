@@ -1,5 +1,7 @@
 ---
 name: robert-s-lopez
+slug: b-italian-cities-1-lopez
+tier: board
 version: "1.0"
 archetype: structural
 role: board

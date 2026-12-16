@@ -1,5 +1,7 @@
 ---
 name: stephanie-smallwood
+slug: b-african-diaspora-1-smallwood
+tier: board
 role: board
 culture: african-diaspora
 expertise: Atlantic slave trade, Middle Passage, transformation of African captives into commodities

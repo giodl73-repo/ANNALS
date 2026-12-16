@@ -1,3 +1,9 @@
+---
+name: "R-1 Fragment Custodian"
+slug: r-1-fragment-custodian
+tier: panel
+---
+
 # R-1 Fragment Custodian
 
 ## Lens

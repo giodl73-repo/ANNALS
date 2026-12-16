@@ -1,5 +1,7 @@
 ---
 name: eduardo-viveiros-de-castro
+slug: b-tupi-2-viveiros-de-castro
+tier: board
 culture: tupi-guarani, tupinamba, amazonian peoples
 domain: Amerindian perspectivism, predation, identity transformation, cannibalism
 status: scholar

@@ -1,5 +1,7 @@
 ---
 name: wang-gungwu
+slug: b-chinese-overseas-1-wang
+tier: board
 version: "1.0"
 archetype: structural
 role: board

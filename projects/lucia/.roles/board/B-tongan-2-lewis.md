@@ -1,5 +1,7 @@
 ---
 name: david-lewis
+slug: b-tongan-2-lewis
+tier: board
 version: "1.0"
 archetype: experiential
 role: board

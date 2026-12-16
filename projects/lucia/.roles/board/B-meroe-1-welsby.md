@@ -1,5 +1,7 @@
 ---
 name: derek-welsby
+slug: b-meroe-1-welsby
+tier: board
 version: "1.0"
 archetype: structural
 role: board

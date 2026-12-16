@@ -1,5 +1,7 @@
 ---
 name: k-lawson-younger
+slug: b-aramean-1-younger
+tier: board
 version: "1.0"
 archetype: structural
 role: board

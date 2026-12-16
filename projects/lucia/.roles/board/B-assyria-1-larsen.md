@@ -1,5 +1,7 @@
 ---
 name: larsen-model
+slug: b-assyria-1-larsen
+tier: board
 version: "1.0"
 archetype: structural
 role: board

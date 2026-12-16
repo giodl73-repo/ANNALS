@@ -1,5 +1,7 @@
 ---
 name: sam-van-schaik
+slug: b-tibet-2-van-schaik
+tier: board
 version: "1.0"
 archetype: structural
 role: board

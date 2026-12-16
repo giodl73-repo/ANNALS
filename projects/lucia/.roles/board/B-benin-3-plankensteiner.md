@@ -1,5 +1,7 @@
 ---
 name: barbara-plankensteiner
+slug: b-benin-3-plankensteiner
+tier: board
 version: "1.0"
 archetype: structural
 role: board

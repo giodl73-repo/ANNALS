@@ -1,5 +1,7 @@
 ---
 name: wade-davis
+slug: p-4-davis
+tier: panel
 version: "1.0"
 archetype: experiential
 role: panel

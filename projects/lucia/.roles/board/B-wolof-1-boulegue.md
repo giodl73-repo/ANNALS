@@ -1,5 +1,7 @@
 ---
 name: boulegue
+slug: b-wolof-1-boulegue
+tier: board
 version: "1.0"
 archetype: structural
 role: board

@@ -1,5 +1,7 @@
 ---
 name: bruna-franchetto
+slug: b-kuikuro-2-franchetto
+tier: board
 version: "1.0"
 archetype: linguistic-ethnographic
 role: board

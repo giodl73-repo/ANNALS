@@ -1,5 +1,7 @@
 ---
 name: judith-jesch
+slug: b-norse-2-jesch
+tier: board
 version: "1.0"
 archetype: structural
 role: board

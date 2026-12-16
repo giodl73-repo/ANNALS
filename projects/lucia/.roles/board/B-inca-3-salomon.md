@@ -1,5 +1,7 @@
 ---
 name: frank-salomon
+slug: b-inca-3-salomon
+tier: board
 version: "1.0"
 archetype: structural
 role: board

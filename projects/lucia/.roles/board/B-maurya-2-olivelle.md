@@ -1,5 +1,7 @@
 ---
 name: patrick-olivelle
+slug: b-maurya-2-olivelle
+tier: board
 version: "1.0"
 archetype: structural
 role: board

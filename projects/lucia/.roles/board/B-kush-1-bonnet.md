@@ -1,5 +1,7 @@
 ---
 name: charles-bonnet
+slug: b-kush-1-bonnet
+tier: board
 version: "1.0"
 archetype: structural
 role: board

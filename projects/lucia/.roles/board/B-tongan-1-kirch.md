@@ -1,5 +1,7 @@
 ---
 name: patrick-kirch
+slug: b-tongan-1-kirch
+tier: board
 version: "1.0"
 archetype: structural
 role: board

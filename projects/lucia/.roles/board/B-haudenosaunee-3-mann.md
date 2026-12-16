@@ -1,5 +1,7 @@
 ---
 name: barbara-mann
+slug: b-haudenosaunee-3-mann
+tier: board
 version: "1.0"
 archetype: domain
 role: board

@@ -1,5 +1,7 @@
 ---
 name: insoll-ghana
+slug: b-ghana-2-insoll
+tier: board
 version: "1.0"
 archetype: structural
 role: board

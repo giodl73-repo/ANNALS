@@ -1,5 +1,7 @@
 ---
 name: arie-boomert
+slug: b-arawak-2-boomert
+tier: board
 status: living
 domain: Trinidad and Orinoco archaeology, Caribbean interaction spheres
 era: The Island Expansion (Orinoco-Caribbean interface)

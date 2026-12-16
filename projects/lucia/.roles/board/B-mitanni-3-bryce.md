@@ -1,5 +1,7 @@
 ---
 name: trevor-bryce
+slug: b-mitanni-3-bryce
+tier: board
 version: "1.0"
 archetype: structural
 role: board

@@ -1,5 +1,7 @@
 ---
 name: jan-vansina
+slug: b-lunda-1-vansina
+tier: board
 version: "1.0"
 archetype: structural
 role: board

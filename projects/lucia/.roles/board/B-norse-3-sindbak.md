@@ -1,5 +1,7 @@
 ---
 name: soren-sindbak
+slug: b-norse-3-sindbak
+tier: board
 version: "1.0"
 archetype: structural
 role: board

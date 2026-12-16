@@ -1,5 +1,7 @@
 ---
 name: barjamovic-model
+slug: b-assyria-3-barjamovic
+tier: board
 version: "1.0"
 archetype: structural
 role: board

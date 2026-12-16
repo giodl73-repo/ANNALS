@@ -1,5 +1,7 @@
 ---
 name: fraser
+slug: b-romani-3-fraser
+tier: board
 version: "1.0"
 archetype: structural
 role: board

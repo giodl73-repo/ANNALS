@@ -1,5 +1,7 @@
 ---
 name: robert-harms
+slug: b-teke-2-harms
+tier: board
 role: board
 culture: teke
 expertise: central-zaire-trade-slave-ivory

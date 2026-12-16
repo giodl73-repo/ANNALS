@@ -1,5 +1,7 @@
 ---
 name: enid-schildkrout
+slug: b-mangbetu-1-schildkrout
+tier: board
 version: "1.0"
 archetype: art-history
 role: board

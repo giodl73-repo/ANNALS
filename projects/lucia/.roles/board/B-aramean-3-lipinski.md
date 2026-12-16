@@ -1,5 +1,7 @@
 ---
 name: edward-lipinski
+slug: b-aramean-3-lipinski
+tier: board
 version: "1.0"
 archetype: structural
 role: board

@@ -1,5 +1,7 @@
 ---
 name: neil-whitehead
+slug: b-kalinago-1-whitehead
+tier: board
 version: "1.0"
 archetype: domain
 role: board

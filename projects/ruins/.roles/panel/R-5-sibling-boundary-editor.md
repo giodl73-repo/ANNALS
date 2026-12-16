@@ -1,3 +1,9 @@
+---
+name: "R-5 Sibling Boundary Editor"
+slug: r-5-sibling-boundary-editor
+tier: panel
+---
+
 # R-5 Sibling Boundary Editor
 
 ## Lens

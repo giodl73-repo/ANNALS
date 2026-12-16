@@ -1,5 +1,7 @@
 ---
 name: christopher-atwood
+slug: b-mongol-2-atwood
+tier: board
 version: "1.0"
 archetype: structural
 role: board

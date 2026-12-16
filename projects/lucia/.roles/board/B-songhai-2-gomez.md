@@ -1,5 +1,7 @@
 ---
 name: gomez
+slug: b-songhai-2-gomez
+tier: board
 version: "1.0"
 archetype: structural
 role: board

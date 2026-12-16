@@ -1,5 +1,7 @@
 ---
 name: william-murnane
+slug: b-amarna-3-murnane
+tier: board
 version: "1.0"
 archetype: structural
 role: board

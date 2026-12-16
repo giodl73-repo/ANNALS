@@ -1,5 +1,7 @@
 ---
 name: david-conrad
+slug: b-soninke-2-conrad
+tier: board
 version: "1.0"
 archetype: structural
 role: board

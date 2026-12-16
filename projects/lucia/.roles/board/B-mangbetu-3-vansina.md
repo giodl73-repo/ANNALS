@@ -1,5 +1,7 @@
 ---
 name: jan-vansina
+slug: b-mangbetu-3-vansina
+tier: board
 version: "1.0"
 archetype: methodology
 role: board

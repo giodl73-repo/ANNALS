@@ -1,5 +1,7 @@
 ---
 name: irving-rouse
+slug: b-taino-1-rouse
+tier: board
 version: "1.0"
 archetype: domain
 role: board

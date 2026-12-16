@@ -1,5 +1,7 @@
 ---
 name: ibn-khaldun
+slug: p-2-ibn-khaldun
+tier: panel
 version: "1.0"
 archetype: structural
 role: panel

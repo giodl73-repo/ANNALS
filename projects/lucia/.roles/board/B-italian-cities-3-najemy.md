@@ -1,5 +1,7 @@
 ---
 name: john-m-najemy
+slug: b-italian-cities-3-najemy
+tier: board
 version: "1.0"
 archetype: structural
 role: board

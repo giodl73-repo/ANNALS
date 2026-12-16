@@ -1,5 +1,7 @@
 ---
 name: pierre-de-maret
+slug: b-luba-1-de-maret
+tier: board
 role: board
 culture: luba-empire
 expertise: central-african-archaeology

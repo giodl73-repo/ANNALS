@@ -1,5 +1,7 @@
 ---
 name: claire-spottiswoode
+slug: b-forest-3-spottiswoode
+tier: board
 version: "1.0"
 archetype: domain
 role: board

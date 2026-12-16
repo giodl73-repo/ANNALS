@@ -1,5 +1,7 @@
 ---
 name: zimansky
+slug: b-urartu-1-zimansky
+tier: board
 version: "1.0"
 archetype: structural
 role: board

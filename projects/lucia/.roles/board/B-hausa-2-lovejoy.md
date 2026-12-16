@@ -1,5 +1,7 @@
 ---
 name: paul-lovejoy
+slug: b-hausa-2-lovejoy
+tier: board
 version: "1.0"
 archetype: structural
 role: board

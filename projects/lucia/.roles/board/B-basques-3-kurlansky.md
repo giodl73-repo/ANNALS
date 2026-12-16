@@ -1,5 +1,7 @@
 ---
 name: mark-kurlansky
+slug: b-basques-3-kurlansky
+tier: board
 version: "1.0"
 archetype: structural
 role: board

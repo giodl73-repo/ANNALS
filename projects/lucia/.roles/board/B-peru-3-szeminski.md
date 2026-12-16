@@ -1,5 +1,7 @@
 ---
 name: jan-szeminski
+slug: b-peru-3-szeminski
+tier: board
 version: "1.0"
 archetype: linguistic-cosmological
 role: board

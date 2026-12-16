@@ -1,5 +1,7 @@
 ---
 name: steven-sidebotham
+slug: b-roman-egypt-3-sidebotham
+tier: board
 version: "1.0"
 archetype: structural
 role: board

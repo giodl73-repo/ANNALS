@@ -1,5 +1,7 @@
 ---
 name: alfred-metraux
+slug: b-tupi-3-metraux
+tier: board
 culture: tupi-guarani, tupinamba, south american indigenous peoples
 domain: migration history, social organization, ethnography
 status: scholar

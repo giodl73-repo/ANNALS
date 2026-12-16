@@ -1,5 +1,7 @@
 ---
 name: jacques-lizot
+slug: b-yanomami-3-lizot
+tier: board
 version: "1.0"
 archetype: domain
 role: board

@@ -1,5 +1,7 @@
 ---
 name: thomas-reefe
+slug: b-luba-3-reefe
+tier: board
 role: board
 culture: luba-empire
 expertise: luba-political-history

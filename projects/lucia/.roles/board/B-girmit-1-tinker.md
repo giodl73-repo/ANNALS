@@ -1,5 +1,7 @@
 ---
 name: tinker
+slug: b-girmit-1-tinker
+tier: board
 version: "1.0"
 archetype: structural
 role: board

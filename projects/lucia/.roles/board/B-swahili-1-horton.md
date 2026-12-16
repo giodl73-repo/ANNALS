@@ -1,5 +1,7 @@
 ---
 name: mark-horton
+slug: b-swahili-1-horton
+tier: board
 version: "1.0"
 archetype: structural
 role: board

@@ -1,5 +1,7 @@
 ---
 name: gary-urton
+slug: b-inca-1-urton
+tier: board
 version: "1.0"
 archetype: structural
 role: board

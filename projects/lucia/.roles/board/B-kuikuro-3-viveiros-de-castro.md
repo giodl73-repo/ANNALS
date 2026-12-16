@@ -1,5 +1,7 @@
 ---
 name: eduardo-viveiros-de-castro
+slug: b-kuikuro-3-viveiros-de-castro
+tier: board
 version: "1.0"
 archetype: anthropological-theory
 role: board

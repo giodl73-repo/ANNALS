@@ -1,5 +1,7 @@
 ---
 name: curtis-keim
+slug: b-mangbetu-2-keim
+tier: board
 version: "1.0"
 archetype: history
 role: board

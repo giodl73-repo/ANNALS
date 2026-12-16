@@ -1,5 +1,7 @@
 ---
 name: neil-price
+slug: b-norse-1-price
+tier: board
 version: "1.0"
 archetype: structural
 role: board

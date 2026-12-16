@@ -1,5 +1,7 @@
 ---
 name: anthony-reid
+slug: b-chinese-overseas-2-reid
+tier: board
 version: "1.0"
 archetype: contextual
 role: board

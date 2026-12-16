@@ -1,5 +1,7 @@
 ---
 name: boyarin
+slug: b-jewish-3-boyarin
+tier: board
 version: "1.0"
 archetype: structural
 role: board

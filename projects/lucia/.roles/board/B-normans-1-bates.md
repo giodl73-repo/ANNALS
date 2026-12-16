@@ -1,5 +1,7 @@
 ---
 name: david-bates
+slug: b-normans-1-bates
+tier: board
 chapter: norman-kingdoms-02-la-conquete
 role: board
 domain: Norman history, Domesday studies, Anglo-Norman governance

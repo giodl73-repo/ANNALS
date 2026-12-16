@@ -1,5 +1,7 @@
 ---
 name: nissen
+slug: b-sumer-1-nissen
+tier: board
 version: "1.0"
 archetype: structural
 role: board

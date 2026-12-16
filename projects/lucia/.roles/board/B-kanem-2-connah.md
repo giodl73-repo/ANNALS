@@ -1,5 +1,7 @@
 ---
 name: connah
+slug: b-kanem-2-connah
+tier: board
 version: "1.0"
 archetype: structural
 role: board

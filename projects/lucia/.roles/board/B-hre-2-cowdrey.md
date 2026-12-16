@@ -1,5 +1,7 @@
 ---
 name: hej-cowdrey
+slug: b-hre-2-cowdrey
+tier: board
 culture: holy-roman-empire
 era: investiture-controversy
 specialty: gregorian-reform-papacy

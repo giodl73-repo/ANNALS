@@ -1,5 +1,7 @@
 ---
 name: harry-falk
+slug: b-maurya-3-falk
+tier: board
 version: "1.0"
 archetype: structural
 role: board

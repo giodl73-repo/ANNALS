@@ -1,5 +1,7 @@
 ---
 name: donald-redford
+slug: b-amarna-1-redford
+tier: board
 version: "1.0"
 archetype: structural
 role: board

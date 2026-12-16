@@ -1,5 +1,7 @@
 ---
 name: helene-sader
+slug: b-aramean-2-sader
+tier: board
 version: "1.0"
 archetype: structural
 role: board

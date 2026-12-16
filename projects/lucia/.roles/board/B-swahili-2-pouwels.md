@@ -1,5 +1,7 @@
 ---
 name: randall-pouwels
+slug: b-swahili-2-pouwels
+tier: board
 version: "1.0"
 archetype: structural
 role: board

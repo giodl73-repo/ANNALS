@@ -1,5 +1,7 @@
 ---
 name: mary-nooter-roberts
+slug: b-luba-2-roberts
+tier: board
 role: board
 culture: luba-empire
 expertise: luba-art-political-history

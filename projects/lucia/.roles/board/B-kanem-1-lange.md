@@ -1,5 +1,7 @@
 ---
 name: lange
+slug: b-kanem-1-lange
+tier: board
 version: "1.0"
 archetype: structural
 role: board

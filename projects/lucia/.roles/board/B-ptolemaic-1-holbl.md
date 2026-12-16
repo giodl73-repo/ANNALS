@@ -1,5 +1,7 @@
 ---
 name: gunther-holbl
+slug: b-ptolemaic-1-holbl
+tier: board
 version: "1.0"
 archetype: political-institutional
 role: board

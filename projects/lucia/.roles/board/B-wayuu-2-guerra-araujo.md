@@ -1,5 +1,7 @@
 ---
 name: weildler-guerra-araujo
+slug: b-wayuu-2-guerra-araujo
+tier: board
 role: board
 culture: wayuu
 era: great-cattle-era

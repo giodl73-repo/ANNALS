@@ -1,5 +1,7 @@
 ---
 name: lambert
+slug: b-babylon-2-lambert
+tier: board
 version: "1.0"
 archetype: structural
 role: board

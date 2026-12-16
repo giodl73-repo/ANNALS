@@ -1,5 +1,7 @@
 ---
 name: marjorie-chibnall
+slug: b-normans-3-chibnall
+tier: board
 chapter: norman-kingdoms-02-la-conquete
 role: board
 domain: Orderic Vitalis, Norman chronicles, Anglo-Norman church

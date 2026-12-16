@@ -1,5 +1,7 @@
 ---
 name: beverly-mack
+slug: b-fulani-3-mack
+tier: board
 version: "1.0"
 archetype: structural
 role: board

@@ -1,5 +1,7 @@
 ---
 name: horst-fuhrmann
+slug: b-hre-1-fuhrmann
+tier: board
 culture: holy-roman-empire
 era: investiture-controversy
 specialty: high-medieval-germany

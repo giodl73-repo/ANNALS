@@ -1,5 +1,7 @@
 ---
 name: epeli-hauofa
+slug: b-tongan-3-hauofa
+tier: board
 version: "1.0"
 archetype: craft
 role: board

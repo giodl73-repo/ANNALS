@@ -1,5 +1,7 @@
 ---
 name: howard-morphy
+slug: b-aboriginal-3-morphy
+tier: board
 version: "1.0"
 archetype: structural
 role: board

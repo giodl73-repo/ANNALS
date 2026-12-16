@@ -1,5 +1,7 @@
 ---
 name: michel-model
+slug: b-assyria-2-michel
+tier: board
 version: "1.0"
 archetype: structural
 role: board

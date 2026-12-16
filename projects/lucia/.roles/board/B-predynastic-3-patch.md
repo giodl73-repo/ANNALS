@@ -1,5 +1,7 @@
 ---
 name: diana-craig-patch
+slug: b-predynastic-3-patch
+tier: board
 version: "1.0"
 archetype: experiential
 role: board

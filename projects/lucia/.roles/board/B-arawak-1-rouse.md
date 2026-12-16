@@ -1,5 +1,7 @@
 ---
 name: irving-rouse
+slug: b-arawak-1-rouse
+tier: board
 status: historical
 domain: Caribbean archaeology, Arawak migration
 era: The Island Expansion (Saladoid tradition)

@@ -1,5 +1,7 @@
 ---
 name: vogt-ethnographer
+slug: b-maya-3-vogt
+tier: board
 version: "1.0"
 archetype: structural
 role: board

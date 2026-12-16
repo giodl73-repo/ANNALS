@@ -1,5 +1,7 @@
 ---
 name: alberto-flores-galindo
+slug: b-peru-2-flores-galindo
+tier: board
 version: "1.0"
 archetype: interpretive
 role: board

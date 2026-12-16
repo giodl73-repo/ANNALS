@@ -1,5 +1,7 @@
 ---
 name: graham-connah
+slug: b-benin-2-connah
+tier: board
 version: "1.0"
 archetype: structural
 role: board
