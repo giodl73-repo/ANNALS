@@ -51,3 +51,28 @@ remain future work.
 
 TRACE is settled for the foundation wave. No critical or major actionable role
 finding remains. REVIEW is the next VTRACE stage.
+
+## Requirement ID crosswalk
+
+These links index the settled foundation requirements against the areas
+above. [Current-state evidence](CURRENT_STATE.md) records the later Rust
+implementation and its promotion gates.
+
+| Requirement | Foundation trace area |
+|---|---|
+| LEXIS-FR-001 | Scoped language-history question, scenario readiness |
+| LEXIS-FR-002 | Claim posture, source-record contract |
+| LEXIS-FR-003 | Relationship separation, diagnostic model |
+| LEXIS-FR-004 | Relationship separation, domain entity backlog |
+| LEXIS-FR-005 | Chronicle output, planned scenarios |
+| LEXIS-EV-001 | Source custody, source-record contract |
+| LEXIS-EV-002 | Source custody, planned source-custody decisions |
+| LEXIS-EV-003 | Claim posture, evidence ledger |
+| LEXIS-EV-004 | Claim posture, chronicle output |
+| LEXIS-GR-001 | RLINE boundary, relationship separation |
+| LEXIS-GR-002 | RLINE boundary, implementation-facing specs |
+| LEXIS-GR-003 | Relationship separation, fixture model |
+| LEXIS-GR-004 | RLINE boundary, change control |
+| LEXIS-OUT-001 | Chronicle output, evidence ledger |
+| LEXIS-OUT-002 | Publisher planning, source basis |
+| LEXIS-OUT-003 | Claim posture, review lanes |
