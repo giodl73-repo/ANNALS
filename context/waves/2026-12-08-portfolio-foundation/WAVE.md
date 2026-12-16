@@ -120,3 +120,13 @@ The reviewed LUCIA tree is
 `9233be976857e820b5dd6d448b679aed3a20a20b`. Pages stages that exact
 tree. Release source scope still follows the existing software allowlist.
 One LEXIS requirement-format advisory remains.
+
+## LEXIS requirement trace crosswalk
+
+At `aa314266`, 16 exact foundation IDs were indexed against the settled
+trace areas. The historical tables and evidence dispositions remain in
+the foundation record. The locked LEXIS workspace passed 56 tests.
+The accepted scribere fixture validated, the negative borrowing fixture
+was rejected with custody and relationship diagnostics, and the accepted
+fixture validated again. The CHARTER replay detected a substituted
+near-match ID and cleared the warning after the exact link was restored.
