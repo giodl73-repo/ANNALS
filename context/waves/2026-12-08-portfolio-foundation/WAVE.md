@@ -130,3 +130,12 @@ The accepted scribere fixture validated, the negative borrowing fixture
 was rejected with custody and relationship diagnostics, and the accepted
 fixture validated again. The CHARTER replay detected a substituted
 near-match ID and cleared the warning after the exact link was restored.
+
+## LUCIA BICK crate role review
+
+On ANNALS base 98710604, the history validator is an implementation and the
+CLI and standalone inspector are entry points. Both workspaces passed BICK
+enforcement and all seven locked offline tests. The inspector's local path
+dependency is reviewed in the native workspace. HistoryEvent remains a
+contract candidate. The source staging guard admits the exact reviewed tree.
+The native foundation guard permits only the two exact manifest role additions.
