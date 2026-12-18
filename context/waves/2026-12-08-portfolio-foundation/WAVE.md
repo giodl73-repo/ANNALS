@@ -153,3 +153,13 @@ while retaining the native source and frozen control hashes.
 
 The WASM target check passed, the foundation verifier matched 1,345
 protected bodies, and the oracle reproduced all 584 frozen values twice.
+
+## DUCHY native role for the pinned foundation
+
+At ANNALS base eae3c63e, the DUCHY native library owns the timeline
+implementation used by the browser and oracle. Declare the implementation
+role in bick-roles.json so the original Cargo manifest remains byte-identical.
+
+All 79 locked offline native tests passed. The example manifest command
+reported three candidates, and the foundation verifier matched all 1,345
+protected bodies. BICK discovery passed every tracked ANNALS workspace.
