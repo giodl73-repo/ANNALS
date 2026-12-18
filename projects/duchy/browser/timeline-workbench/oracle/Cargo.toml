@@ -7,3 +7,6 @@ license = "MIT"
 [workspace]
 [dependencies]
 duchy = { path = "../../.." }
+
+[package.metadata.bick]
+role = "binary"

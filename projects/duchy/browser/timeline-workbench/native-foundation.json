@@ -7979,13 +7979,13 @@
       "path": "docs/vtrace/REVIEW.md",
       "mode": "100644",
       "sha256": "c534831b765161a0750bfe3f9d35c1df645edcabfcafbd5ff4c77278c108a144",
-      "normalized_sha256": "c534831b765161a0750bfe3f9d35c1df645edcabfcafbd5ff4c77278c108a144"
+      "normalized_sha256": "378ffdc8d0ed53d6ac7b29e5f054e33f7724ee7e5f352c9dd155674a55d25a46"
     },
     {
       "path": "docs/vtrace/TRACE.md",
       "mode": "100644",
       "sha256": "f0b10a1951d0c7c9484999efaacf212cbc12d50b698246b86b6665075a4db72b",
-      "normalized_sha256": "f0b10a1951d0c7c9484999efaacf212cbc12d50b698246b86b6665075a4db72b"
+      "normalized_sha256": "c2f40925ab95d18b5a36de5c94e9775430ce4263d2ce54afce0131636a6b9a96"
     },
     {
       "path": "docs/vtrace/VALIDATION.md",

@@ -139,3 +139,17 @@ enforcement and all seven locked offline tests. The inspector's local path
 dependency is reviewed in the native workspace. HistoryEvent remains a
 contract candidate. The source staging guard admits the exact reviewed tree.
 The native foundation guard permits only the two exact manifest role additions.
+
+## DUCHY browser and oracle crate roles
+
+At ANNALS 20198b68, the browser adapter and original native oracle are
+independent workspaces. Both compose the retained native historical
+model. Declare their entry point roles and run BICK enforcement in both.
+
+The original native Cargo manifest remains byte-pinned and retains an
+undeclared-role finding. The foundation check exposed two stale pins
+for VTRACE documents updated by ANNALS #1. Refresh those document pins
+while retaining the native source and frozen control hashes.
+
+The WASM target check passed, the foundation verifier matched 1,345
+protected bodies, and the oracle reproduced all 584 frozen values twice.
