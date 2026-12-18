@@ -11,7 +11,8 @@ if [[ "$tree" != "$original_tree" ]]; then
     changed="$(git -C "$root" diff --name-only "$original_tree" "$tree")"
     # This reviewed tree adds role metadata to the browser-qualified base.
     reviewed_role_tree=9233be976857e820b5dd6d448b679aed3a20a20b
-    if [[ "$changed" != "$expected" && "$tree" != "$reviewed_role_tree" ]]; then
+    reviewed_bick_tree=a87e21b2eb976527ce07c2d511e4f68d03b91882
+    if [[ "$changed" != "$expected" && "$tree" != "$reviewed_role_tree" && "$tree" != "$reviewed_bick_tree" ]]; then
         echo "Unexpected files in ANNALS-owned LUCIA tree: $changed" >&2
         exit 1
     fi

@@ -11,3 +11,6 @@ path = "src/main.rs"
 [dependencies]
 lucia-history-core = { path = "../lucia-history-core" }
 serde_json.workspace = true
+
+[package.metadata.bick]
+role = "binary"
